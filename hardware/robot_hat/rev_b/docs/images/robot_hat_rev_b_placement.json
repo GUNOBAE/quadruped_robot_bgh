@@ -1,0 +1,1982 @@
+{
+  "source_file": "robot_hat_rev_b.kicad_pcb",
+  "source_sha256": "eeeceb920d5cfa37a9331faa7a6eb1a2f85b8ad674011e4e6a4a34e542653ec3",
+  "kicad_version": "9.0.2+dfsg-1",
+  "board_bounds_mm": {
+    "xmin": 100.0,
+    "ymin": 100.0,
+    "xmax": 175.0,
+    "ymax": 156.5,
+    "width": 75.0,
+    "height": 56.5
+  },
+  "cutouts": {
+    "camera": {
+      "anchor": [
+        152.5,
+        140.0
+      ],
+      "width_mm": 10.0,
+      "height_mm": 16.5
+    },
+    "pcie": {
+      "anchor": [
+        105.0,
+        126.75
+      ],
+      "width_mm": 5.0,
+      "height_mm": 17.5
+    }
+  },
+  "footprint_count": 178,
+  "geometry": "Edge.Cuts outline; effective top-copper pad polygons; actual drills; F.Fab component geometry; B.Fab ghosted",
+  "omitted": [
+    "copper routing",
+    "copper zones",
+    "dense reference and value text"
+  ],
+  "callouts": [
+    {
+      "reference": "J1",
+      "anchor_mm": [
+        132.5,
+        104.0
+      ],
+      "label": "40-pin Pi header"
+    },
+    {
+      "reference": "J5",
+      "anchor_mm": [
+        129.8,
+        110.125
+      ],
+      "label": "Face OLED"
+    },
+    {
+      "reference": "J6",
+      "anchor_mm": [
+        143.5,
+        110.125
+      ],
+      "label": "Status OLED"
+    },
+    {
+      "reference": "J7",
+      "anchor_mm": [
+        104.5,
+        112.6
+      ],
+      "label": "USB-C service"
+    },
+    {
+      "reference": "U10",
+      "anchor_mm": [
+        124.0,
+        123.0
+      ],
+      "label": "RP2354A MCU"
+    },
+    {
+      "reference": "U11",
+      "anchor_mm": [
+        114.0,
+        143.0
+      ],
+      "label": "Leg PWM controller"
+    },
+    {
+      "reference": "U12",
+      "anchor_mm": [
+        134.5,
+        141.0
+      ],
+      "label": "Expression PWM"
+    },
+    {
+      "reference": "J8",
+      "anchor_mm": [
+        106.275,
+        140.5
+      ],
+      "label": "Programming / debug"
+    },
+    {
+      "reference": "J11",
+      "anchor_mm": [
+        171.925,
+        106.3
+      ],
+      "label": "Battery sense"
+    },
+    {
+      "reference": "U13",
+      "anchor_mm": [
+        139.0,
+        120.5
+      ],
+      "label": "BNO085 IMU"
+    },
+    {
+      "reference": "U1",
+      "anchor_mm": [
+        157.0,
+        122.0
+      ],
+      "label": "Onboard 5.1 V buck"
+    },
+    {
+      "reference": "U4",
+      "anchor_mm": [
+        144.0,
+        130.5
+      ],
+      "label": "Battery monitor"
+    },
+    {
+      "reference": "U5",
+      "anchor_mm": [
+        159.7,
+        143.0
+      ],
+      "label": "I\u00b2S audio amplifier"
+    },
+    {
+      "reference": "J12",
+      "anchor_mm": [
+        170.60000000000002,
+        141.5
+      ],
+      "label": "Speaker output"
+    },
+    {
+      "reference": "J10",
+      "anchor_mm": [
+        169.28,
+        151.9
+      ],
+      "label": "Battery input"
+    },
+    {
+      "reference": "J2",
+      "anchor_mm": [
+        113.0,
+        152.725
+      ],
+      "label": "Front legs"
+    },
+    {
+      "reference": "J3",
+      "anchor_mm": [
+        126.0,
+        152.725
+      ],
+      "label": "Head / neck / ears"
+    },
+    {
+      "reference": "J4",
+      "anchor_mm": [
+        139.0,
+        152.725
+      ],
+      "label": "Rear legs + tail"
+    },
+    {
+      "reference": "pcie",
+      "anchor_mm": [
+        105.0,
+        126.75
+      ],
+      "label": "PCIe cable opening"
+    },
+    {
+      "reference": "camera",
+      "anchor_mm": [
+        152.5,
+        140.0
+      ],
+      "label": "Camera cable opening"
+    }
+  ],
+  "footprints": [
+    {
+      "reference": "C1",
+      "value": "10u 35V X7R",
+      "position_mm": [
+        151.5,
+        121.63
+      ],
+      "rotation_degrees": -90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C10",
+      "value": "150p 50V C0G",
+      "position_mm": [
+        157.0,
+        131.1
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C100",
+      "value": "4.7u",
+      "position_mm": [
+        126.0,
+        118.39
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C101",
+      "value": "4.7u",
+      "position_mm": [
+        126.0,
+        117.45
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C102",
+      "value": "4.7u",
+      "position_mm": [
+        128.199999,
+        117.95
+      ],
+      "rotation_degrees": -90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C103",
+      "value": "100n",
+      "position_mm": [
+        117.52,
+        122.0
+      ],
+      "rotation_degrees": 180.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C104",
+      "value": "100n",
+      "position_mm": [
+        124.8,
+        129.88
+      ],
+      "rotation_degrees": -90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C105",
+      "value": "100n",
+      "position_mm": [
+        131.079999,
+        122.4
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C106",
+      "value": "100n",
+      "position_mm": [
+        121.9,
+        115.6
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C107",
+      "value": "100n",
+      "position_mm": [
+        117.515,
+        119.6
+      ],
+      "rotation_degrees": 180.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C108",
+      "value": "100n",
+      "position_mm": [
+        131.085,
+        123.4
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C109",
+      "value": "100n",
+      "position_mm": [
+        117.515,
+        124.4
+      ],
+      "rotation_degrees": 180.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C11",
+      "value": "100n 50V",
+      "position_mm": [
+        157.5,
+        136.5
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C110",
+      "value": "100n",
+      "position_mm": [
+        129.685,
+        127.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C111",
+      "value": "100n",
+      "position_mm": [
+        130.485,
+        120.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C112",
+      "value": "100n",
+      "position_mm": [
+        122.2,
+        129.079999
+      ],
+      "rotation_degrees": -90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C113",
+      "value": "15p",
+      "position_mm": [
+        122.6,
+        132.0
+      ],
+      "rotation_degrees": 180.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C114",
+      "value": "15p",
+      "position_mm": [
+        125.58,
+        132.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C115",
+      "value": "10u",
+      "position_mm": [
+        133.0,
+        124.5
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C116",
+      "value": "100n",
+      "position_mm": [
+        107.15,
+        126.25
+      ],
+      "rotation_degrees": 180.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C117",
+      "value": "100n",
+      "position_mm": [
+        113.85,
+        125.75
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C118",
+      "value": "100n",
+      "position_mm": [
+        114.8,
+        115.7
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C12",
+      "value": "100n 50V",
+      "position_mm": [
+        159.5,
+        132.699999
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C13",
+      "value": "100n 50V",
+      "position_mm": [
+        166.0,
+        135.2
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C130",
+      "value": "100n",
+      "position_mm": [
+        114.0,
+        138.3
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C131",
+      "value": "100n",
+      "position_mm": [
+        134.5,
+        136.3
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C132",
+      "value": "1u",
+      "position_mm": [
+        111.7,
+        138.3
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C133",
+      "value": "1u",
+      "position_mm": [
+        136.7,
+        136.3
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C14",
+      "value": "22u 25V X7R",
+      "position_mm": [
+        171.2,
+        135.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C15",
+      "value": "4.7u 10V X7R",
+      "position_mm": [
+        147.0,
+        119.5
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C150",
+      "value": "100n",
+      "position_mm": [
+        135.0,
+        120.25
+      ],
+      "rotation_degrees": 180.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C151",
+      "value": "100n",
+      "position_mm": [
+        137.25,
+        117.2
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C152",
+      "value": "100n",
+      "position_mm": [
+        138.25,
+        124.0
+      ],
+      "rotation_degrees": -90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C153",
+      "value": "4.7u",
+      "position_mm": [
+        135.0,
+        122.0
+      ],
+      "rotation_degrees": 180.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C16",
+      "value": "4.7u 10V X7R",
+      "position_mm": [
+        143.5,
+        122.35
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C160",
+      "value": "100n",
+      "position_mm": [
+        115.2,
+        107.625
+      ],
+      "rotation_degrees": 180.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C161",
+      "value": "1u",
+      "position_mm": [
+        138.6,
+        115.05
+      ],
+      "rotation_degrees": 180.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C162",
+      "value": "1u",
+      "position_mm": [
+        144.0,
+        115.05
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C2",
+      "value": "10u 35V X7R",
+      "position_mm": [
+        151.5,
+        126.8
+      ],
+      "rotation_degrees": -90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C20",
+      "value": "100n 50V",
+      "position_mm": [
+        148.5,
+        130.0
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C21",
+      "value": "100n 50V",
+      "position_mm": [
+        144.0,
+        135.8
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C22",
+      "value": "100n 50V",
+      "position_mm": [
+        148.5,
+        133.199999
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C23",
+      "value": "1u 10V",
+      "position_mm": [
+        148.5,
+        136.5
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C3",
+      "value": "100n 50V",
+      "position_mm": [
+        154.0,
+        121.63
+      ],
+      "rotation_degrees": -90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C30",
+      "value": "10u 10V X7R",
+      "position_mm": [
+        159.7,
+        148.3
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C31",
+      "value": "100n 50V",
+      "position_mm": [
+        159.7,
+        146.2
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C5",
+      "value": "10n 50V",
+      "position_mm": [
+        156.3,
+        118.4
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C6",
+      "value": "47n 50V",
+      "position_mm": [
+        157.7,
+        125.2
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C7",
+      "value": "100n 50V",
+      "position_mm": [
+        158.4,
+        118.3
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C8",
+      "value": "22u 25V X7R",
+      "position_mm": [
+        170.3,
+        120.2
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "C9",
+      "value": "22u 25V X7R",
+      "position_mm": [
+        170.3,
+        116.5
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "D1",
+      "value": "12V gate clamp",
+      "position_mm": [
+        147.8,
+        116.1
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "D2",
+      "value": "SMAJ15A",
+      "position_mm": [
+        171.5,
+        125.5
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "D20",
+      "value": "MCU STATUS GREEN",
+      "position_mm": [
+        113.0,
+        117.0
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "F1",
+      "value": "6.3A / 125V fast",
+      "position_mm": [
+        152.0,
+        135.0
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "FB1",
+      "value": "600ohm@100MHz",
+      "position_mm": [
+        134.4,
+        118.5
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "H1",
+      "value": "M2.5 / NPTH 2.75",
+      "position_mm": [
+        103.5,
+        104.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "H2",
+      "value": "M2.5 / NPTH 2.75",
+      "position_mm": [
+        161.5,
+        104.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "H3",
+      "value": "M2.5 / NPTH 2.75",
+      "position_mm": [
+        103.5,
+        153.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "H4",
+      "value": "M2.5 / NPTH 2.75",
+      "position_mm": [
+        161.5,
+        153.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "J1",
+      "value": "Raspberry Pi5 40pin HAT",
+      "position_mm": [
+        108.37,
+        105.27
+      ],
+      "rotation_degrees": -90.0,
+      "layer": "B.Cu"
+    },
+    {
+      "reference": "J10",
+      "value": "BATTERY 3S INPUT",
+      "position_mm": [
+        167.3,
+        150.5
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "J11",
+      "value": "BATTERY KELVIN SENSE",
+      "position_mm": [
+        171.5,
+        106.3
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "J12",
+      "value": "SPEAKER BTL",
+      "position_mm": [
+        170.0,
+        141.5
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "J2",
+      "value": "FRONT PWM ONLY",
+      "position_mm": [
+        113.0,
+        152.3
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "J3",
+      "value": "HEAD PWM ONLY",
+      "position_mm": [
+        126.0,
+        152.3
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "J4",
+      "value": "REAR PWM ONLY",
+      "position_mm": [
+        139.0,
+        152.3
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "J5",
+      "value": "FACE OLED SPI",
+      "position_mm": [
+        129.8,
+        110.5
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "J6",
+      "value": "STATUS OLED SPI",
+      "position_mm": [
+        143.5,
+        110.5
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "J7",
+      "value": "USB-C USB2.0 DEVICE ONLY",
+      "position_mm": [
+        104.5,
+        112.6
+      ],
+      "rotation_degrees": -90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "J8",
+      "value": "SWD 3P",
+      "position_mm": [
+        106.7,
+        140.5
+      ],
+      "rotation_degrees": -90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "L1",
+      "value": "4.7uH shielded",
+      "position_mm": [
+        163.6,
+        122.2
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "L10",
+      "value": "3.3uH 2.1A POLARITY MARKED",
+      "position_mm": [
+        126.0,
+        115.8
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "L2",
+      "value": "220R@100MHz 2A",
+      "position_mm": [
+        163.2,
+        145.8
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "L3",
+      "value": "220R@100MHz 2A",
+      "position_mm": [
+        163.2,
+        142.0
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "Q1",
+      "value": "AO4407A",
+      "position_mm": [
+        155.0,
+        111.8
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "Q10",
+      "value": "MMBT3904",
+      "position_mm": [
+        114.0,
+        121.0
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "Q2",
+      "value": "AOSP36326C",
+      "position_mm": [
+        165.0,
+        131.5
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R1",
+      "value": "100k",
+      "position_mm": [
+        157.7,
+        115.6
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R100",
+      "value": "33",
+      "position_mm": [
+        128.199999,
+        116.1
+      ],
+      "rotation_degrees": -90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R101",
+      "value": "1k",
+      "position_mm": [
+        123.6,
+        129.9
+      ],
+      "rotation_degrees": -90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R102",
+      "value": "10k",
+      "position_mm": [
+        114.5,
+        124.5
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R103",
+      "value": "1k",
+      "position_mm": [
+        112.5,
+        124.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R104",
+      "value": "10k",
+      "position_mm": [
+        115.0,
+        118.0
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R105",
+      "value": "27",
+      "position_mm": [
+        123.9,
+        115.6
+      ],
+      "rotation_degrees": -90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R106",
+      "value": "27",
+      "position_mm": [
+        122.9,
+        115.6
+      ],
+      "rotation_degrees": -90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R107",
+      "value": "5.1k",
+      "position_mm": [
+        111.0,
+        116.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R108",
+      "value": "5.1k",
+      "position_mm": [
+        111.0,
+        117.5
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R109",
+      "value": "100k",
+      "position_mm": [
+        109.5,
+        119.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R110",
+      "value": "100k",
+      "position_mm": [
+        110.0,
+        121.0
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R111",
+      "value": "10k",
+      "position_mm": [
+        115.5,
+        112.05
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R112",
+      "value": "1k",
+      "position_mm": [
+        110.5,
+        123.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R115",
+      "value": "10k",
+      "position_mm": [
+        111.5,
+        120.5
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R116",
+      "value": "10k",
+      "position_mm": [
+        122.5,
+        113.0
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R130",
+      "value": "2.2k",
+      "position_mm": [
+        120.5,
+        138.5
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R131",
+      "value": "2.2k",
+      "position_mm": [
+        118.5,
+        138.5
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R132",
+      "value": "2.2k",
+      "position_mm": [
+        126.0,
+        138.5
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R133",
+      "value": "2.2k",
+      "position_mm": [
+        128.0,
+        138.5
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R134",
+      "value": "10k",
+      "position_mm": [
+        122.5,
+        138.5
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R135",
+      "value": "10k",
+      "position_mm": [
+        127.0,
+        140.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R140",
+      "value": "100",
+      "position_mm": [
+        115.5,
+        147.5
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R141",
+      "value": "100",
+      "position_mm": [
+        113.5,
+        148.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R142",
+      "value": "100",
+      "position_mm": [
+        118.5,
+        146.0
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R143",
+      "value": "100",
+      "position_mm": [
+        118.5,
+        144.0
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R144",
+      "value": "100",
+      "position_mm": [
+        111.5,
+        148.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R145",
+      "value": "100",
+      "position_mm": [
+        121.5,
+        148.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R146",
+      "value": "100",
+      "position_mm": [
+        129.5,
+        148.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R147",
+      "value": "100",
+      "position_mm": [
+        131.5,
+        148.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R148",
+      "value": "100",
+      "position_mm": [
+        130.5,
+        146.5
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R149",
+      "value": "100",
+      "position_mm": [
+        131.5,
+        150.0
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R150",
+      "value": "100",
+      "position_mm": [
+        132.5,
+        146.5
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R151",
+      "value": "100",
+      "position_mm": [
+        129.5,
+        145.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R152",
+      "value": "100",
+      "position_mm": [
+        125.0,
+        146.5
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R153",
+      "value": "100",
+      "position_mm": [
+        125.5,
+        148.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R154",
+      "value": "100",
+      "position_mm": [
+        127.0,
+        146.5
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R155",
+      "value": "100",
+      "position_mm": [
+        126.0,
+        145.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R156",
+      "value": "100",
+      "position_mm": [
+        139.5,
+        145.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R160",
+      "value": "100k",
+      "position_mm": [
+        117.5,
+        148.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R161",
+      "value": "100k",
+      "position_mm": [
+        119.5,
+        148.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R162",
+      "value": "100k",
+      "position_mm": [
+        120.0,
+        146.0
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R163",
+      "value": "100k",
+      "position_mm": [
+        120.0,
+        150.0
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R164",
+      "value": "100k",
+      "position_mm": [
+        120.0,
+        152.0
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R165",
+      "value": "100k",
+      "position_mm": [
+        122.0,
+        146.5
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R166",
+      "value": "100k",
+      "position_mm": [
+        134.5,
+        148.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R167",
+      "value": "100k",
+      "position_mm": [
+        136.5,
+        148.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R168",
+      "value": "100k",
+      "position_mm": [
+        135.5,
+        146.5
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R169",
+      "value": "100k",
+      "position_mm": [
+        138.5,
+        148.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R170",
+      "value": "100k",
+      "position_mm": [
+        137.5,
+        146.5
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R171",
+      "value": "100k",
+      "position_mm": [
+        139.5,
+        146.5
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R172",
+      "value": "100k",
+      "position_mm": [
+        123.5,
+        148.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R173",
+      "value": "100k",
+      "position_mm": [
+        123.5,
+        145.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R174",
+      "value": "100k",
+      "position_mm": [
+        127.5,
+        148.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R175",
+      "value": "100k",
+      "position_mm": [
+        124.5,
+        143.5
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R176",
+      "value": "100k",
+      "position_mm": [
+        140.5,
+        148.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R180",
+      "value": "10k",
+      "position_mm": [
+        133.5,
+        116.5
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R181",
+      "value": "4.7k",
+      "position_mm": [
+        133.5,
+        114.5
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R182",
+      "value": "10k",
+      "position_mm": [
+        144.0,
+        116.5
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R183",
+      "value": "10k",
+      "position_mm": [
+        143.5,
+        118.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R184",
+      "value": "10k",
+      "position_mm": [
+        143.5,
+        119.5
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R185",
+      "value": "4.7k",
+      "position_mm": [
+        141.25,
+        124.0
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R186",
+      "value": "4.7k",
+      "position_mm": [
+        140.0,
+        125.6
+      ],
+      "rotation_degrees": 180.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R190",
+      "value": "3.9k",
+      "position_mm": [
+        135.5,
+        114.5
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R191",
+      "value": "3.9k",
+      "position_mm": [
+        122.5,
+        108.5
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R192",
+      "value": "1k",
+      "position_mm": [
+        122.5,
+        110.5
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R2",
+      "value": "49.9k 1%",
+      "position_mm": [
+        153.8,
+        115.7
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R20",
+      "value": "10R 0.1%",
+      "position_mm": [
+        145.3,
+        126.6
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R21",
+      "value": "10R 0.1%",
+      "position_mm": [
+        143.3,
+        124.9
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R22",
+      "value": "100R",
+      "position_mm": [
+        144.0,
+        134.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R23",
+      "value": "10k",
+      "position_mm": [
+        140.0,
+        127.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R24",
+      "value": "10k",
+      "position_mm": [
+        139.0,
+        134.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R3",
+      "value": "6.49k 1%",
+      "position_mm": [
+        153.8,
+        117.5
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R30",
+      "value": "33R",
+      "position_mm": [
+        143.5,
+        138.2
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R31",
+      "value": "33R",
+      "position_mm": [
+        143.5,
+        140.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R32",
+      "value": "33R",
+      "position_mm": [
+        143.5,
+        141.8
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R33",
+      "value": "2k",
+      "position_mm": [
+        143.5,
+        143.6
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R4",
+      "value": "30.1k 1%",
+      "position_mm": [
+        154.15,
+        124.8
+      ],
+      "rotation_degrees": -90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R5",
+      "value": "75k 0.1%",
+      "position_mm": [
+        155.0,
+        127.3
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R6",
+      "value": "10k 0.1%",
+      "position_mm": [
+        155.0,
+        129.199999
+      ],
+      "rotation_degrees": 180.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R7",
+      "value": "100k",
+      "position_mm": [
+        155.5,
+        133.199999
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "R8",
+      "value": "0",
+      "position_mm": [
+        155.55,
+        125.05
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "SW1",
+      "value": "RESET",
+      "position_mm": [
+        109.0,
+        133.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "SW2",
+      "value": "BOOTSEL",
+      "position_mm": [
+        114.0,
+        133.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "TP101",
+      "value": "IMU_BOOT",
+      "position_mm": [
+        135.5,
+        116.5
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "TP102",
+      "value": "EEPROM_WP",
+      "position_mm": [
+        115.0,
+        110.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "U1",
+      "value": "TPS56838RPAR",
+      "position_mm": [
+        157.0,
+        122.0
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "U10",
+      "value": "RP2354A",
+      "position_mm": [
+        124.0,
+        123.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "U11",
+      "value": "PCA9685BS",
+      "position_mm": [
+        114.0,
+        143.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "U12",
+      "value": "PCA9685BS",
+      "position_mm": [
+        134.5,
+        141.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "U13",
+      "value": "BNO085",
+      "position_mm": [
+        139.0,
+        120.5
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "U14",
+      "value": "24LC32A",
+      "position_mm": [
+        119.0,
+        110.1
+      ],
+      "rotation_degrees": 90.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "U15",
+      "value": "TXU0202",
+      "position_mm": [
+        110.5,
+        126.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "U16",
+      "value": "TPS22919",
+      "position_mm": [
+        141.3,
+        115.7
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "U17",
+      "value": "USBLC6-2SC6",
+      "position_mm": [
+        112.1,
+        113.25
+      ],
+      "rotation_degrees": 180.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "U2",
+      "value": "LM74700QDBVRQ1",
+      "position_mm": [
+        162.0,
+        137.5
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "U3",
+      "value": "TLV76733DRVR",
+      "position_mm": [
+        147.0,
+        123.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "U4",
+      "value": "INA229AIDGSR",
+      "position_mm": [
+        144.0,
+        130.5
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "U5",
+      "value": "MAX98357AETE+T",
+      "position_mm": [
+        159.7,
+        143.0
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    },
+    {
+      "reference": "Y1",
+      "value": "12MHz",
+      "position_mm": [
+        124.0,
+        135.4
+      ],
+      "rotation_degrees": 0.0,
+      "layer": "F.Cu"
+    }
+  ]
+}

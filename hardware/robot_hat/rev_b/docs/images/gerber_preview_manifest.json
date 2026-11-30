@@ -1,0 +1,50 @@
+{
+  "source": "Gerbonara parsed Gerber/Excellon only; no KiCad graphics used",
+  "board_centerline_dimensions_mm": [
+    75.0,
+    56.5
+  ],
+  "pixels_per_mm": 30,
+  "raw_drills_shown_before_fill": true,
+  "warnings": [
+    "quadruped_robot_bgh/hardware/robot_hat/rev_b/manufacturing/gerbers/robot_hat_rev_b-NPTH.drl:14 \"G90\": G90 header statement found after end of header",
+    "quadruped_robot_bgh/hardware/robot_hat/rev_b/manufacturing/gerbers/robot_hat_rev_b-PTH.drl:22 \"G90\": G90 header statement found after end of header"
+  ],
+  "source_sha256": {
+    "robot_hat_rev_b-B_Cu.gbl": "9fd54f1fa22d1bc478838b96ea94b0a1baf6bb9cfa3a0fb429fa67fe7f855a63",
+    "robot_hat_rev_b-B_Mask.gbs": "e85a0ecdb4f71dc9031547f659fc36e38170f54743d246ba5c09d5ee7514ea26",
+    "robot_hat_rev_b-B_Paste.gbp": "baf701f25885fdcdc42b97e1f46cc22b79bc575a73f8648cb09410e0246d5f74",
+    "robot_hat_rev_b-B_Silkscreen.gbo": "1cb5b09d4fe03d157e243b09c9a94ad043d64b782d3b780b0595dfd514838362",
+    "robot_hat_rev_b-Edge_Cuts.gm1": "4447a7da829b7c551d7d171c49ec060b1363b8e8500148a147ecc040879f63fb",
+    "robot_hat_rev_b-F_Cu.gtl": "4228bd8b2446efa1128df5d1cdc5e7e68070e9efddb6bae2cfdc9aa03e8211c0",
+    "robot_hat_rev_b-F_Mask.gts": "fe05cac1fd567bd07cebc913ffd3ce6bf0e3624769be81b51052b65ce8a3cb0a",
+    "robot_hat_rev_b-F_Paste.gtp": "a9d227bb12a6939c7c200ea4ff3489fc157c513947c0d41cc0ddf6d019629ca6",
+    "robot_hat_rev_b-F_Silkscreen.gto": "be8f1c6c494b4d2a49469a86fea021681017f23ea8cb006d47644fe04166936b",
+    "robot_hat_rev_b-In1_Cu.g1": "f234a31429d122d5beecfdc8b1df7e75379d7f97a5b348656792afe1c74a732c",
+    "robot_hat_rev_b-In2_Cu.g2": "42934e76310b7645a14976a79c6c5e2437a621db3031a3286feb7c568139bb2f",
+    "robot_hat_rev_b-NPTH.drl": "19914210a0d0f703a721afc2099e6934302c90b4968891f88111bc88211cf78d",
+    "robot_hat_rev_b-PTH.drl": "31226395552f7cbb46522b1c26c6efc4f542083b0265ed69556af6261a9a5d00",
+    "robot_hat_rev_b-job.gbrjob": "fe9dd26215e607d1a7abff2de0b19631d80eb3121c39d9d7c581140642452635"
+  },
+  "outputs": {
+    "top": {
+      "png": "gerber_top.png",
+      "svg": "gerber_top.svg",
+      "png_pixels": [
+        2490,
+        2235
+      ],
+      "view": "top"
+    },
+    "bottom": {
+      "png": "gerber_bottom.png",
+      "svg": "gerber_bottom.svg",
+      "png_pixels": [
+        2490,
+        2235
+      ],
+      "view": "bottom mirrored"
+    }
+  },
+  "canonical_board_sha256": "eeeceb920d5cfa37a9331faa7a6eb1a2f85b8ad674011e4e6a4a34e542653ec3"
+}

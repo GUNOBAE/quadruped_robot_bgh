@@ -1,0 +1,2035 @@
+(kicad_sch
+  (version 20250114)
+  (generator "robot_hat_source")
+  (generator_version "1.0")
+  (uuid "ed5492da-05cb-5f94-aaa0-09fe38286bcb")
+  (paper "A3")
+  (title_block
+    (title "Robot HAT — Pwm Rear")
+    (date "2026-11-30")
+    (rev "B.0")
+    (company "Quadruped Robot Dog")
+    (comment 1 "See validation/VALIDATION.md before fabrication"))
+  (lib_symbols
+    (symbol "Connector_Generic:Conn_01x07"
+      (pin_names
+        (offset 1.016)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "J"
+        (at 0 10.16 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "Conn_01x07"
+        (at 0 -10.16 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Description" "Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "ki_keywords" "connector"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "ki_fp_filters" "Connector*:*_1x??_*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "Conn_01x07_1_1"
+        (rectangle
+          (start -1.27 8.89)
+          (end 1.27 -8.89)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background)))
+        (rectangle
+          (start -1.27 7.747)
+          (end 0 7.493)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start -1.27 5.207)
+          (end 0 4.953)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start -1.27 2.667)
+          (end 0 2.413)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start -1.27 0.127)
+          (end 0 -0.127)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start -1.27 -2.413)
+          (end 0 -2.667)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start -1.27 -4.953)
+          (end 0 -5.207)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start -1.27 -7.493)
+          (end 0 -7.747)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 7.62 0)
+          (length 3.81)
+          (name "Pin_1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -5.08 5.08 0)
+          (length 3.81)
+          (name "Pin_2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -5.08 2.54 0)
+          (length 3.81)
+          (name "Pin_3"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 3.81)
+          (name "Pin_4"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -5.08 -2.54 0)
+          (length 3.81)
+          (name "Pin_5"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "5"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -5.08 -5.08 0)
+          (length 3.81)
+          (name "Pin_6"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "6"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -5.08 -7.62 0)
+          (length 3.81)
+          (name "Pin_7"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "7"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "Device:R"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 2.032 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "R"
+        (at 0 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at -1.778 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Description" "Resistor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "ki_keywords" "R res resistor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "ki_fp_filters" "R_*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "R_0_1"
+        (rectangle
+          (start -1.016 -2.54)
+          (end 1.016 2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "R_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 1.27)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 1.27)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no)))
+  (text "PWM REAR"
+    (at 15 15 0)
+    (effects
+      (font
+        (size 3 3))
+      (justify left top))
+    (uuid "6068997d-84b7-5d1d-8eff-2b3f479068a6"))
+  (symbol
+    (lib_id "Device:R")
+    (at 58.42 46.99 90)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bf9a6395-ec86-59d6-8e5d-a52bea507863")
+    (property "Reference" "R146"
+      (at 58.42 39.370000000000005 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Value" "100"
+      (at 58.42 41.910000000000004 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+      (at 58.42 46.99 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 58.42 46.99 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "MPN" "RC0402FR-07100RL"
+      (at 58.42 46.99 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Manufacturer" "Yageo"
+      (at 58.42 46.99 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "LCSC" "C106232"
+      (at 58.42 46.99 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Assembly" "top_smt"
+      (at 58.42 46.99 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (pin "1"
+      (uuid "7051592d-5b53-5fcb-bef3-91b93dd4b4aa"))
+    (pin "2"
+      (uuid "87146043-48a4-5f03-a301-35dac9af8452"))
+    (instances
+      (project "robot_hat_rev_b"
+        (path "/25da7323-3f52-5766-9b03-2b8eebbdf184/5e689bfb-269f-5f58-86cf-876ced0ff39a"
+          (reference "R146")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 54.61 46.99)
+      (xy 49.53 46.99))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "abc1daf3-901c-510a-a328-118a55fad34e"))
+  (global_label "RAW_PWM_RL_COXA"
+    (shape passive)
+    (at 49.53 46.99 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "a8da15f0-1f10-5aae-9f63-3607c5cb3fa6")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 49.53 46.99 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 62.23 46.99)
+      (xy 67.31 46.99))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "7970fa5c-38ab-503a-ba13-cbdc4b917302"))
+  (global_label "PWM_RL_COXA"
+    (shape passive)
+    (at 67.31 46.99 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "4dc2b465-f650-54e9-9dfe-bb24ca6c34f9")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 67.31 46.99 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (symbol
+    (lib_id "Device:R")
+    (at 58.42 77.47 90)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "8b30b711-47b8-51ca-b11d-2bd3f7dcc293")
+    (property "Reference" "R166"
+      (at 58.42 69.85 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Value" "100k"
+      (at 58.42 72.39 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+      (at 58.42 77.47 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 58.42 77.47 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "MPN" "RC0402FR-07100KL"
+      (at 58.42 77.47 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Manufacturer" "Yageo"
+      (at 58.42 77.47 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "LCSC" "C60491"
+      (at 58.42 77.47 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Assembly" "top_smt"
+      (at 58.42 77.47 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (pin "1"
+      (uuid "a8ef68fa-6358-5898-a97f-803e81859417"))
+    (pin "2"
+      (uuid "11313d15-4a68-5eca-8076-59cff886c1b0"))
+    (instances
+      (project "robot_hat_rev_b"
+        (path "/25da7323-3f52-5766-9b03-2b8eebbdf184/5e689bfb-269f-5f58-86cf-876ced0ff39a"
+          (reference "R166")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 54.61 77.47)
+      (xy 49.53 77.47))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "57360f8f-0d6a-542a-8b79-f21b8b6df3c1"))
+  (global_label "PWM_RL_COXA"
+    (shape passive)
+    (at 49.53 77.47 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "10b2394f-6b33-5741-be78-c9219da63eb1")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 49.53 77.47 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 62.23 77.47)
+      (xy 67.31 77.47))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a2386b61-1c0d-5e1f-975d-dd47aed1a027"))
+  (global_label "GND"
+    (shape passive)
+    (at 67.31 77.47 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "a2610769-efd5-5b60-8bc2-3089ae20ba15")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 67.31 77.47 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (symbol
+    (lib_id "Device:R")
+    (at 58.42 107.95 90)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "b6ddeaa4-7282-5b38-9162-f82904097069")
+    (property "Reference" "R147"
+      (at 58.42 100.33 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Value" "100"
+      (at 58.42 102.87 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+      (at 58.42 107.95 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 58.42 107.95 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "MPN" "RC0402FR-07100RL"
+      (at 58.42 107.95 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Manufacturer" "Yageo"
+      (at 58.42 107.95 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "LCSC" "C106232"
+      (at 58.42 107.95 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Assembly" "top_smt"
+      (at 58.42 107.95 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (pin "1"
+      (uuid "a24d9b67-c580-5c4f-9fae-5980f4cf8052"))
+    (pin "2"
+      (uuid "6720000b-63ba-532f-a77d-6db08f62b7d5"))
+    (instances
+      (project "robot_hat_rev_b"
+        (path "/25da7323-3f52-5766-9b03-2b8eebbdf184/5e689bfb-269f-5f58-86cf-876ced0ff39a"
+          (reference "R147")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 54.61 107.95)
+      (xy 49.53 107.95))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "7c9b7e46-fdeb-50e8-a5d1-9474e2c14bc6"))
+  (global_label "RAW_PWM_RL_FEMUR"
+    (shape passive)
+    (at 49.53 107.95 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "886636c8-95a5-581e-a802-2ad7de104f2f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 49.53 107.95 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 62.23 107.95)
+      (xy 67.31 107.95))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4b00d5f0-e428-5070-a6da-07f14a6b3181"))
+  (global_label "PWM_RL_FEMUR"
+    (shape passive)
+    (at 67.31 107.95 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "82ce9783-909e-5ff8-9fd2-db362a9d3c0e")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 67.31 107.95 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (symbol
+    (lib_id "Device:R")
+    (at 58.42 138.43 90)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "1b178e32-240d-5b14-9bf4-e696afdea686")
+    (property "Reference" "R167"
+      (at 58.42 130.81 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Value" "100k"
+      (at 58.42 133.35 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+      (at 58.42 138.43 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 58.42 138.43 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "MPN" "RC0402FR-07100KL"
+      (at 58.42 138.43 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Manufacturer" "Yageo"
+      (at 58.42 138.43 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "LCSC" "C60491"
+      (at 58.42 138.43 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Assembly" "top_smt"
+      (at 58.42 138.43 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (pin "1"
+      (uuid "0080f29f-5588-5f8d-be03-7baa546a0e88"))
+    (pin "2"
+      (uuid "97018a52-e725-5aff-92b3-7b1976e1965e"))
+    (instances
+      (project "robot_hat_rev_b"
+        (path "/25da7323-3f52-5766-9b03-2b8eebbdf184/5e689bfb-269f-5f58-86cf-876ced0ff39a"
+          (reference "R167")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 54.61 138.43)
+      (xy 49.53 138.43))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "40459bf5-4062-58bd-b242-b53b3c2c8b7d"))
+  (global_label "PWM_RL_FEMUR"
+    (shape passive)
+    (at 49.53 138.43 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "45ca450b-6250-5de1-8d26-b64c294ea602")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 49.53 138.43 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 62.23 138.43)
+      (xy 67.31 138.43))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f0462e18-de9f-5671-a4ca-c117d2ea5790"))
+  (global_label "GND"
+    (shape passive)
+    (at 67.31 138.43 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "b7406c85-bba4-5e8b-8d8e-eb0f6392d55f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 67.31 138.43 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (symbol
+    (lib_id "Device:R")
+    (at 58.42 168.91 90)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "fd0f286f-3155-51d3-99eb-8be0774d84c6")
+    (property "Reference" "R148"
+      (at 58.42 161.29 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Value" "100"
+      (at 58.42 163.82999999999998 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+      (at 58.42 168.91 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 58.42 168.91 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "MPN" "RC0402FR-07100RL"
+      (at 58.42 168.91 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Manufacturer" "Yageo"
+      (at 58.42 168.91 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "LCSC" "C106232"
+      (at 58.42 168.91 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Assembly" "top_smt"
+      (at 58.42 168.91 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (pin "1"
+      (uuid "3e79359a-5292-5578-a521-228f69ee2d7f"))
+    (pin "2"
+      (uuid "b5275108-6fda-5371-93b7-2f84c2bb7f1f"))
+    (instances
+      (project "robot_hat_rev_b"
+        (path "/25da7323-3f52-5766-9b03-2b8eebbdf184/5e689bfb-269f-5f58-86cf-876ced0ff39a"
+          (reference "R148")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 54.61 168.91)
+      (xy 49.53 168.91))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d51586ef-8553-54cb-8a19-7730a6c39e90"))
+  (global_label "RAW_PWM_RL_TIBIA"
+    (shape passive)
+    (at 49.53 168.91 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "5e131a5c-fb12-5049-a9e6-ed25b172d415")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 49.53 168.91 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 62.23 168.91)
+      (xy 67.31 168.91))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0274b49f-8a4f-5cdf-8957-5fac8d62c22a"))
+  (global_label "PWM_RL_TIBIA"
+    (shape passive)
+    (at 67.31 168.91 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "2b21b4ef-5ca4-5d71-a489-771bb4716fef")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 67.31 168.91 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (symbol
+    (lib_id "Device:R")
+    (at 58.42 199.39 90)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "38484b54-f866-546d-a3f7-ac98a0122d13")
+    (property "Reference" "R168"
+      (at 58.42 191.76999999999998 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Value" "100k"
+      (at 58.42 194.30999999999997 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+      (at 58.42 199.39 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 58.42 199.39 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "MPN" "RC0402FR-07100KL"
+      (at 58.42 199.39 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Manufacturer" "Yageo"
+      (at 58.42 199.39 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "LCSC" "C60491"
+      (at 58.42 199.39 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Assembly" "top_smt"
+      (at 58.42 199.39 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (pin "1"
+      (uuid "1388fe19-c421-57e6-b3e1-8b4e9177ce1d"))
+    (pin "2"
+      (uuid "0fd41f5a-5093-5d7a-b01d-c8e2b61e0e0a"))
+    (instances
+      (project "robot_hat_rev_b"
+        (path "/25da7323-3f52-5766-9b03-2b8eebbdf184/5e689bfb-269f-5f58-86cf-876ced0ff39a"
+          (reference "R168")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 54.61 199.39)
+      (xy 49.53 199.39))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "608f45f9-2d61-53a9-a032-e29d56f5cf55"))
+  (global_label "PWM_RL_TIBIA"
+    (shape passive)
+    (at 49.53 199.39 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "31f09056-cef3-5922-a2a1-9cfffe0804e8")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 49.53 199.39 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 62.23 199.39)
+      (xy 67.31 199.39))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "063112db-b0e9-5fa6-8599-ee67d460ca65"))
+  (global_label "GND"
+    (shape passive)
+    (at 67.31 199.39 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "70d3ba9e-6da4-50f0-ad80-2858fa2b252b")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 67.31 199.39 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (symbol
+    (lib_id "Device:R")
+    (at 58.42 229.86999999999998 90)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "54d12593-c14b-5d54-a7b1-663f7e2acd2a")
+    (property "Reference" "R149"
+      (at 58.42 222.24999999999997 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Value" "100"
+      (at 58.42 224.78999999999996 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+      (at 58.42 229.86999999999998 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 58.42 229.86999999999998 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "MPN" "RC0402FR-07100RL"
+      (at 58.42 229.86999999999998 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Manufacturer" "Yageo"
+      (at 58.42 229.86999999999998 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "LCSC" "C106232"
+      (at 58.42 229.86999999999998 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Assembly" "top_smt"
+      (at 58.42 229.86999999999998 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (pin "1"
+      (uuid "9ea89099-579a-56c7-96ee-6c274bd0c0b3"))
+    (pin "2"
+      (uuid "ddfef7be-f771-5cc0-b356-6f4660386c3c"))
+    (instances
+      (project "robot_hat_rev_b"
+        (path "/25da7323-3f52-5766-9b03-2b8eebbdf184/5e689bfb-269f-5f58-86cf-876ced0ff39a"
+          (reference "R149")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 54.61 229.87)
+      (xy 49.53 229.87))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "749eecb4-c18f-55e7-8938-1e77966dd502"))
+  (global_label "RAW_PWM_RR_COXA"
+    (shape passive)
+    (at 49.53 229.87 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "49792570-f521-548e-b85a-e7dc7ab71923")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 49.53 229.87 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 62.23 229.87)
+      (xy 67.31 229.87))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8562c0b7-6c58-5733-ba60-92472a80375d"))
+  (global_label "PWM_RR_COXA"
+    (shape passive)
+    (at 67.31 229.87 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "90310c97-09cc-5ae4-b1ce-7c85f56dfb4b")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 67.31 229.87 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (symbol
+    (lib_id "Device:R")
+    (at 154.94 46.99 90)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "a6facd74-43ac-544e-a6e7-af6c18c096a2")
+    (property "Reference" "R169"
+      (at 154.94 39.370000000000005 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Value" "100k"
+      (at 154.94 41.910000000000004 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+      (at 154.94 46.99 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 154.94 46.99 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "MPN" "RC0402FR-07100KL"
+      (at 154.94 46.99 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Manufacturer" "Yageo"
+      (at 154.94 46.99 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "LCSC" "C60491"
+      (at 154.94 46.99 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Assembly" "top_smt"
+      (at 154.94 46.99 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (pin "1"
+      (uuid "e5eb710f-d7dd-5d08-acb8-83b6a3d105d3"))
+    (pin "2"
+      (uuid "5be1631b-ef41-5464-88d5-482a37ce0aba"))
+    (instances
+      (project "robot_hat_rev_b"
+        (path "/25da7323-3f52-5766-9b03-2b8eebbdf184/5e689bfb-269f-5f58-86cf-876ced0ff39a"
+          (reference "R169")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 151.13 46.99)
+      (xy 146.05 46.99))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d37e591f-994b-57d3-a752-4fbe33a7d38d"))
+  (global_label "PWM_RR_COXA"
+    (shape passive)
+    (at 146.05 46.99 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "15db12b1-1dbd-52f8-a47d-ff882bc3800e")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 146.05 46.99 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 158.75 46.99)
+      (xy 163.83 46.99))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d8d6f566-80bb-5138-9daa-83eda49a2931"))
+  (global_label "GND"
+    (shape passive)
+    (at 163.83 46.99 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "6ba8d891-e666-5665-958c-2ab9f22b93b4")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 163.83 46.99 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (symbol
+    (lib_id "Device:R")
+    (at 154.94 77.47 90)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "45b35374-ba56-52ef-aeed-6f63101b9d93")
+    (property "Reference" "R150"
+      (at 154.94 69.85 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Value" "100"
+      (at 154.94 72.39 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+      (at 154.94 77.47 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 154.94 77.47 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "MPN" "RC0402FR-07100RL"
+      (at 154.94 77.47 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Manufacturer" "Yageo"
+      (at 154.94 77.47 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "LCSC" "C106232"
+      (at 154.94 77.47 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Assembly" "top_smt"
+      (at 154.94 77.47 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (pin "1"
+      (uuid "cb2fdc46-5ff2-5cf4-8394-f730784b1d97"))
+    (pin "2"
+      (uuid "968b2ab3-931d-5376-906b-10de52cdaa10"))
+    (instances
+      (project "robot_hat_rev_b"
+        (path "/25da7323-3f52-5766-9b03-2b8eebbdf184/5e689bfb-269f-5f58-86cf-876ced0ff39a"
+          (reference "R150")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 151.13 77.47)
+      (xy 146.05 77.47))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "79acd3e5-2ffa-5554-b820-81abcbf656fb"))
+  (global_label "RAW_PWM_RR_FEMUR"
+    (shape passive)
+    (at 146.05 77.47 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "ac55cfa8-d9cd-5bf5-bf58-5c96da4cfb67")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 146.05 77.47 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 158.75 77.47)
+      (xy 163.83 77.47))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e723eac2-d58f-5145-aecc-5ce41bc6a3ef"))
+  (global_label "PWM_RR_FEMUR"
+    (shape passive)
+    (at 163.83 77.47 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "cba76484-fc22-521b-a263-3c7a1fc9e903")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 163.83 77.47 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (symbol
+    (lib_id "Device:R")
+    (at 154.94 107.95 90)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "118ce900-6a72-5763-b305-d33e4396ed46")
+    (property "Reference" "R170"
+      (at 154.94 100.33 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Value" "100k"
+      (at 154.94 102.87 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+      (at 154.94 107.95 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 154.94 107.95 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "MPN" "RC0402FR-07100KL"
+      (at 154.94 107.95 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Manufacturer" "Yageo"
+      (at 154.94 107.95 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "LCSC" "C60491"
+      (at 154.94 107.95 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Assembly" "top_smt"
+      (at 154.94 107.95 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (pin "1"
+      (uuid "d4203787-6edb-515a-9f4e-63b29afed209"))
+    (pin "2"
+      (uuid "1a11c781-d4ab-50c4-bb35-fab66bb38686"))
+    (instances
+      (project "robot_hat_rev_b"
+        (path "/25da7323-3f52-5766-9b03-2b8eebbdf184/5e689bfb-269f-5f58-86cf-876ced0ff39a"
+          (reference "R170")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 151.13 107.95)
+      (xy 146.05 107.95))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f4af845e-a72c-5378-9c3f-19223de87709"))
+  (global_label "PWM_RR_FEMUR"
+    (shape passive)
+    (at 146.05 107.95 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "7b1b8d21-348f-5f78-9490-a9e3dc1be7e5")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 146.05 107.95 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 158.75 107.95)
+      (xy 163.83 107.95))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4213ab73-3a7a-59c4-bd99-408ded4c613e"))
+  (global_label "GND"
+    (shape passive)
+    (at 163.83 107.95 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "afe76ded-1c6e-59e5-bbc7-6441daa943a0")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 163.83 107.95 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (symbol
+    (lib_id "Device:R")
+    (at 154.94 138.43 90)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "88d028e5-d6c2-5971-996c-1131308f8998")
+    (property "Reference" "R151"
+      (at 154.94 130.81 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Value" "100"
+      (at 154.94 133.35 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+      (at 154.94 138.43 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 154.94 138.43 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "MPN" "RC0402FR-07100RL"
+      (at 154.94 138.43 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Manufacturer" "Yageo"
+      (at 154.94 138.43 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "LCSC" "C106232"
+      (at 154.94 138.43 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Assembly" "top_smt"
+      (at 154.94 138.43 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (pin "1"
+      (uuid "2683c34a-9d40-5891-b182-b1b16f258ec5"))
+    (pin "2"
+      (uuid "7fcb0b54-414a-5ecd-be25-8d09fee3af06"))
+    (instances
+      (project "robot_hat_rev_b"
+        (path "/25da7323-3f52-5766-9b03-2b8eebbdf184/5e689bfb-269f-5f58-86cf-876ced0ff39a"
+          (reference "R151")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 151.13 138.43)
+      (xy 146.05 138.43))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d92cc7a8-4592-5d03-9cd2-b8be4695483e"))
+  (global_label "RAW_PWM_RR_TIBIA"
+    (shape passive)
+    (at 146.05 138.43 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "56fb866f-2771-51c3-bca3-f733927e64fa")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 146.05 138.43 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 158.75 138.43)
+      (xy 163.83 138.43))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "43470aae-b81c-5d41-8ab9-7ecd7026a032"))
+  (global_label "PWM_RR_TIBIA"
+    (shape passive)
+    (at 163.83 138.43 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "1cc7414f-ae11-5f8d-820b-c2b317375d1e")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 163.83 138.43 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (symbol
+    (lib_id "Device:R")
+    (at 154.94 168.91 90)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "f46cc183-3976-5be2-a8b3-5c0caa7551df")
+    (property "Reference" "R171"
+      (at 154.94 161.29 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Value" "100k"
+      (at 154.94 163.82999999999998 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+      (at 154.94 168.91 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 154.94 168.91 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "MPN" "RC0402FR-07100KL"
+      (at 154.94 168.91 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Manufacturer" "Yageo"
+      (at 154.94 168.91 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "LCSC" "C60491"
+      (at 154.94 168.91 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Assembly" "top_smt"
+      (at 154.94 168.91 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (pin "1"
+      (uuid "6601f48b-b22b-5fcd-a5b7-172a25ff4734"))
+    (pin "2"
+      (uuid "7cf59596-6e59-51dd-9bcb-9284d036221f"))
+    (instances
+      (project "robot_hat_rev_b"
+        (path "/25da7323-3f52-5766-9b03-2b8eebbdf184/5e689bfb-269f-5f58-86cf-876ced0ff39a"
+          (reference "R171")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 151.13 168.91)
+      (xy 146.05 168.91))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0c93f165-fe86-541f-a6ae-6ea480d4f0ab"))
+  (global_label "PWM_RR_TIBIA"
+    (shape passive)
+    (at 146.05 168.91 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "35366d2d-1ed3-55e8-bb7f-a1472f2f98cc")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 146.05 168.91 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 158.75 168.91)
+      (xy 163.83 168.91))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a36ab55a-7efd-57c1-a5a1-30756ecfb46d"))
+  (global_label "GND"
+    (shape passive)
+    (at 163.83 168.91 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "8356ee66-9f17-5e75-9bb0-4c582c9c91cf")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 163.83 168.91 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (symbol
+    (lib_id "Device:R")
+    (at 154.94 199.39 90)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bbe9b407-c3cc-5e9d-93fe-e77c4209027d")
+    (property "Reference" "R156"
+      (at 154.94 191.76999999999998 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Value" "100"
+      (at 154.94 194.30999999999997 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+      (at 154.94 199.39 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 154.94 199.39 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "MPN" "RC0402FR-07100RL"
+      (at 154.94 199.39 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Manufacturer" "Yageo"
+      (at 154.94 199.39 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "LCSC" "C106232"
+      (at 154.94 199.39 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Assembly" "top_smt"
+      (at 154.94 199.39 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (pin "1"
+      (uuid "6e52d99b-b4ce-5b7c-84df-489a4a18771e"))
+    (pin "2"
+      (uuid "8486aeb2-d921-554b-9e4f-ae6a2f405f6a"))
+    (instances
+      (project "robot_hat_rev_b"
+        (path "/25da7323-3f52-5766-9b03-2b8eebbdf184/5e689bfb-269f-5f58-86cf-876ced0ff39a"
+          (reference "R156")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 151.13 199.39)
+      (xy 146.05 199.39))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "fa940bed-cc2a-5278-aab3-e9a9f6cbab3b"))
+  (global_label "RAW_PWM_TAIL"
+    (shape passive)
+    (at 146.05 199.39 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "ebb03740-e469-5706-864b-10ff419db2bc")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 146.05 199.39 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 158.75 199.39)
+      (xy 163.83 199.39))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8894cda3-0e6a-509a-b535-e0c0b487b89e"))
+  (global_label "PWM_TAIL"
+    (shape passive)
+    (at 163.83 199.39 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "29200417-a4bb-5d8e-8de3-1c512e03f1b2")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 163.83 199.39 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (symbol
+    (lib_id "Device:R")
+    (at 154.94 229.86999999999998 90)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "95ee3a14-dea0-5782-82af-dc1fa690e340")
+    (property "Reference" "R176"
+      (at 154.94 222.24999999999997 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Value" "100k"
+      (at 154.94 224.78999999999996 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+      (at 154.94 229.86999999999998 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 154.94 229.86999999999998 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "MPN" "RC0402FR-07100KL"
+      (at 154.94 229.86999999999998 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Manufacturer" "Yageo"
+      (at 154.94 229.86999999999998 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "LCSC" "C60491"
+      (at 154.94 229.86999999999998 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Assembly" "top_smt"
+      (at 154.94 229.86999999999998 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (pin "1"
+      (uuid "bf2bcae8-971c-50f1-9c60-68e63e97be35"))
+    (pin "2"
+      (uuid "eabc8ad5-76fd-5b14-a1d6-c087e65cf090"))
+    (instances
+      (project "robot_hat_rev_b"
+        (path "/25da7323-3f52-5766-9b03-2b8eebbdf184/5e689bfb-269f-5f58-86cf-876ced0ff39a"
+          (reference "R176")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 151.13 229.87)
+      (xy 146.05 229.87))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "075b5aa8-5cd5-5485-a9d2-21cade63bec6"))
+  (global_label "PWM_TAIL"
+    (shape passive)
+    (at 146.05 229.87 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "8b15ff7d-a8f1-50d6-9df2-cfa655c0e53b")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 146.05 229.87 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 158.75 229.87)
+      (xy 163.83 229.87))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4fa11c0d-5014-5e8c-b106-70ac4a275236"))
+  (global_label "GND"
+    (shape passive)
+    (at 163.83 229.87 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "0df94aaf-c171-5df0-9743-fe8ac41a0706")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 163.83 229.87 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (symbol
+    (lib_id "Connector_Generic:Conn_01x07")
+    (at 251.45999999999998 50.8 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "26bfad0c-3403-5bb3-a48d-3bf3169c6d78")
+    (property "Reference" "J4"
+      (at 251.45999999999998 35.56 0)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Value" "REAR PWM ONLY"
+      (at 251.45999999999998 38.1 0)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Footprint" "Connector_JST:JST_GH_SM07B-GHS-TB_1x07-1MP_P1.25mm_Horizontal"
+      (at 251.45999999999998 50.8 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 251.45999999999998 50.8 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "MPN" "SM07B-GHS-TB(LF)(SN)"
+      (at 251.45999999999998 50.8 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Manufacturer" "JST"
+      (at 251.45999999999998 50.8 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "LCSC" "C495552"
+      (at 251.45999999999998 50.8 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Assembly" "top_smt"
+      (at 251.45999999999998 50.8 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (pin "1"
+      (uuid "64db1de9-c257-5876-be5f-9356c0b1106d"))
+    (pin "2"
+      (uuid "a565ea76-9abb-56ac-84b1-5c638ebbfab3"))
+    (pin "3"
+      (uuid "f22c7a43-0ec1-5a8d-a716-22395a96d0d0"))
+    (pin "4"
+      (uuid "806a4f26-0665-5a6f-aaac-7be7f6e0db5e"))
+    (pin "5"
+      (uuid "916785a3-c482-5b0d-a66b-5e8d9a7a5c6e"))
+    (pin "6"
+      (uuid "afd2f8d4-fa16-5b39-8b20-49814e316699"))
+    (pin "7"
+      (uuid "f44724a3-479f-520a-a684-51cf46320339"))
+    (instances
+      (project "robot_hat_rev_b"
+        (path "/25da7323-3f52-5766-9b03-2b8eebbdf184/5e689bfb-269f-5f58-86cf-876ced0ff39a"
+          (reference "J4")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 246.38 43.18)
+      (xy 241.3 43.18))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d8609611-93b5-5eb8-b881-c26da418929c"))
+  (global_label "PWM_RL_COXA"
+    (shape passive)
+    (at 241.3 43.18 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "0f54c1f1-b282-5d4e-9afc-361ce241ffd8")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 241.3 43.18 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 246.38 45.72)
+      (xy 241.3 45.72))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4b724ae9-983f-59e3-823b-fac909e762f1"))
+  (global_label "PWM_RL_FEMUR"
+    (shape passive)
+    (at 241.3 45.72 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "4555bb8f-131c-545c-9d2e-e1425355cc4e")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 241.3 45.72 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 246.38 48.26)
+      (xy 241.3 48.26))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "7ef7f071-6631-553e-9484-9bcffbc22b80"))
+  (global_label "PWM_RL_TIBIA"
+    (shape passive)
+    (at 241.3 48.26 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "3f5d0147-e04b-5913-9d34-e62cc9407ff7")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 241.3 48.26 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 246.38 50.8)
+      (xy 241.3 50.8))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4f6f6413-8490-5347-8db6-42d3ba0f8695"))
+  (global_label "PWM_RR_COXA"
+    (shape passive)
+    (at 241.3 50.8 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "88bf5c96-51a0-52c7-8e7d-91e8e3487ee8")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 241.3 50.8 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 246.38 53.34)
+      (xy 241.3 53.34))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a6514f8b-d6a7-5746-ae40-13c4bd61c92e"))
+  (global_label "PWM_RR_FEMUR"
+    (shape passive)
+    (at 241.3 53.34 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "bccf4ec1-8d38-5988-984c-ebbe6397792b")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 241.3 53.34 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 246.38 55.88)
+      (xy 241.3 55.88))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d482852a-1250-5530-8509-a809642fb879"))
+  (global_label "PWM_RR_TIBIA"
+    (shape passive)
+    (at 241.3 55.88 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "8c86cd60-1248-520b-b080-1f793e3cb0be")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 241.3 55.88 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 246.38 58.42)
+      (xy 241.3 58.42))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "2bc8cfc2-52c4-5db6-bd50-3f810c903dfa"))
+  (global_label "PWM_TAIL"
+    (shape passive)
+    (at 241.3 58.42 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "298471ff-1fb9-5d2c-bbbc-d49a5245df40")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 241.3 58.42 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (sheet_instances
+    (path "/"
+      (page "9")))
+  (embedded_fonts no))

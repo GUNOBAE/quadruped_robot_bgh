@@ -1,0 +1,162 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-30T19:37:43+0900",
+    "kicad_version": "9.0.2",
+    "schematic_parity": [],
+    "source": "robot_hat_rev_b.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [3V3_LOGIC] on F.Cu, length 0.0071 mm",
+                    "pos": {
+                        "x": 130.005,
+                        "y": 119.605
+                    },
+                    "uuid": "46587671-3194-457e-9ccb-12349c49e8c2"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [3V3_LOGIC] on F.Cu, length 0.9899 mm",
+                    "pos": {
+                        "x": 122.2,
+                        "y": 128.6
+                    },
+                    "uuid": "c7220b73-a651-49fa-ab91-e60e8c014189"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [3V3_LOGIC] on F.Cu, length 0.7502 mm",
+                    "pos": {
+                        "x": 127.142,
+                        "y": 116.912
+                    },
+                    "uuid": "e1d7f1a3-9f98-4e3f-b925-e535f5ab2680"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [BAT_PROT] on B.Cu, length 0.8485 mm",
+                    "pos": {
+                        "x": 149.4,
+                        "y": 121.208
+                    },
+                    "uuid": "47c3f9a2-ae7b-4228-968a-bf671294762c"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 175.0,
+                        "y": 153.5
+                    },
+                    "uuid": "261264d7-893f-4387-8c01-281b908ce49f"
+                },
+                {
+                    "description": "Segment of J10 on F.Silkscreen",
+                    "pos": {
+                        "x": 173.32,
+                        "y": 148.39
+                    },
+                    "uuid": "fb3eea60-d532-4c58-9603-47fc79c191b5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Segment on Edge.Cuts",
+                    "pos": {
+                        "x": 175.0,
+                        "y": 153.5
+                    },
+                    "uuid": "261264d7-893f-4387-8c01-281b908ce49f"
+                },
+                {
+                    "description": "Segment of J10 on F.Silkscreen",
+                    "pos": {
+                        "x": 173.32,
+                        "y": 155.41
+                    },
+                    "uuid": "cad863dd-cf1e-489b-8e32-e6e08acaa183"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of U13 on F.Silkscreen",
+                    "pos": {
+                        "x": 136.29,
+                        "y": 122.51
+                    },
+                    "uuid": "e2d1da06-f974-4bce-8838-32d17e881b82"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of U13 on F.Silkscreen",
+                    "pos": {
+                        "x": 141.71,
+                        "y": 118.49
+                    },
+                    "uuid": "dccbe7aa-f79e-43c8-8fe6-c5f164bf4545"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Segment of U13 on F.Silkscreen",
+                    "pos": {
+                        "x": 141.71,
+                        "y": 122.51
+                    },
+                    "uuid": "3483406c-df98-4563-8956-3d19bc05305d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        }
+    ]
+}

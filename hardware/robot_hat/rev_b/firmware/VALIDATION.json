@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-30",
+  "scope": "Cross-compiled permanently-disabled diagnostic firmware; not physically tested",
+  "pico_sdk": {
+    "version": "2.2.0",
+    "commit": "a1438dff1d38bd9c65dbd693f0e5db4b9ae91779"
+  },
+  "toolchain": {
+    "name": "Arm GNU Toolchain 13.2.Rel1",
+    "gcc": "13.2.1",
+    "download_sha256": "6cd1bbc1d9ae57312bcd169ae283153a9572bd6a8e4eeae2fedfbc33b115fdbb",
+    "hash_reference": "pico-sdk 2.2.0 MODULE.bazel",
+    "cmake": "4.4.5",
+    "target": "rp2350-arm-s",
+    "board": "robot_hat_rev_b",
+    "flash_bytes": 2097152,
+    "compile_flags": [
+      "-Wall",
+      "-Wextra",
+      "-Werror"
+    ]
+  },
+  "results": {
+    "cross_build": "PASS",
+    "native_c_protocol_and_units": "PASS",
+    "address_sanitizer": "PASS with detect_leaks=0 due ptrace environment",
+    "undefined_behavior_sanitizer": "PASS",
+    "python_frame_and_unpack_vectors": "PASS",
+    "hello_seq_1234_hex": "a55a010134120000fa2a",
+    "elf_text_bytes": 17320,
+    "elf_data_bytes": 0,
+    "elf_bss_bytes": 860,
+    "hardware_execution": "NOT_RUN",
+    "output_enable_path": "ABSENT",
+    "usb_cdc": "NOT_IMPLEMENTED",
+    "servo_calibration": "NOT_SUPPLIED",
+    "current_power_energy_soc": "NOT_IMPLEMENTED"
+  },
+  "source_sha256": {
+    "CMakeLists.txt": "cc42420a18d92cd2f19e0223042f0696b6c03119852f125cd93de95f8b16de02",
+    "boards/robot_hat_rev_b.h": "924a9c1002d1a7a007a4ecf4abdae39ce73c8190c73fee0e92a7aa922c34f992",
+    "include/ina229_units.h": "37308deb47b08cfdc926697f9f8c463508a7ff6381c49c951696db8079119d2a",
+    "include/peripherals.h": "e3e42198ae7fe171af2c8afd11be0188f48ef84ddb606167528a1d415a75b9d5",
+    "include/protocol.h": "6839f99fdd677a5d501c4af10e7581aed2f46dc0311f656f6fd9f63847be8e9a",
+    "pico_sdk_import.cmake": "8487a38ed07af12cd8908fd6766bf0e045896fc60f855e8d06ace3b93abfc514",
+    "src/main.c": "07921a142edb20f35fb94548ef54283ab040e3368feb07c5619f8744f3c80b16",
+    "src/peripherals.c": "60735263f685282237b184863d60045bb008f82391923a45a02753c6417a4906",
+    "src/protocol.c": "0c5f01f8e9450bf306002a933f43e082373c389b92948dcaf8da3b056b7dd40c",
+    "tests/test_protocol.c": "5e899714a61abc6d3d476c22dc40f9a8866d25ee479f37cae2fb8135ca01f409",
+    "third_party/pico_sdk_LICENSE.txt": "483f865953435b66c443dee7558debe3cc3cf8fcbb6a112fd9fc6a795d53f1f6",
+    "tools/uart_probe.py": "420ca470a88cce8f27180e811720e1fdb7d0ece899ae2232c6a8cb115f2b9521"
+  },
+  "artifacts": {
+    "robot_hat_bringup.bin": {
+      "size_bytes": 13224,
+      "sha256": "ac746ec932787b859a5936fd8385e401278630f24cfb25e6a7f63d14f7c62efe"
+    },
+    "robot_hat_bringup.elf": {
+      "size_bytes": 480936,
+      "sha256": "e7ee022700ab37b70f666abb4d69fed871c1b79a8bae183ba9171e9e99739da3"
+    },
+    "robot_hat_bringup.hex": {
+      "size_bytes": 37276,
+      "sha256": "dd712c1d638894e3fe4d791c0e1f8c8c25493d38c2513e66c82cb894513681a9"
+    }
+  }
+}

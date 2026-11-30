@@ -1,0 +1,3625 @@
+{
+  "revision": "B.0",
+  "status": "engineering candidate; consult validation report",
+  "date": "2026-11-30",
+  "board": {
+    "width_mm": 75,
+    "height_mm": 56.5,
+    "layers": 4,
+    "thickness_mm": 1.6
+  },
+  "components": [
+    {
+      "ref": "J10",
+      "value": "BATTERY 3S INPUT",
+      "symbol": "Connector_Generic:Conn_01x02",
+      "footprint": "Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical",
+      "pins": {
+        "1": "BAT_IN",
+        "2": "GND"
+      },
+      "mpn": "B2P-VH(LF)(SN)",
+      "manufacturer": "JST",
+      "block": "power",
+      "lcsc": "C160315",
+      "datasheet": "",
+      "note": "Through-hole; fit manually or specify selective assembly. Correct mating housing VHR-2N. HAT branch only.",
+      "dnp": false,
+      "sheet": "battery_input",
+      "notes": "Through-hole; fit manually or specify selective assembly. Correct mating housing VHR-2N. HAT branch only.",
+      "supplier_url": "https://www.lcsc.com/product-detail/Wire-To-Board-Connector_JST-B2P-VH-LF-SN_C160315.html",
+      "assembly": "hand"
+    },
+    {
+      "ref": "F1",
+      "value": "6.3A / 125V fast",
+      "symbol": "Device:Fuse",
+      "footprint": "RobotHAT:Littelfuse_451_453_6.1x2.69mm",
+      "pins": {
+        "1": "BAT_IN",
+        "2": "BAT_FUSED"
+      },
+      "mpn": "045106.3MRL",
+      "manufacturer": "Littelfuse",
+      "block": "power",
+      "lcsc": "C178982",
+      "datasheet": "https://www.littelfuse.com/~/media/electronics/datasheets/fuses/littelfuse_fuse_451_453_datasheet.pdf.pdf",
+      "note": "300A interrupt rating at32VDC; prospective battery fault current and upstream fuse coordination still require validation.",
+      "dnp": false,
+      "sheet": "battery_input",
+      "notes": "400 A interrupt rating at 32 V DC; prospective battery fault current and upstream fuse coordination still require validation.",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "Q1",
+      "value": "AO4407A",
+      "symbol": "RobotHAT:AO4407A",
+      "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+      "pins": {
+        "1": "BAT_PROT",
+        "2": "BAT_PROT",
+        "3": "BAT_PROT",
+        "4": "BAT_PGATE",
+        "5": "BAT_FUSED",
+        "6": "BAT_FUSED",
+        "7": "BAT_FUSED",
+        "8": "BAT_FUSED"
+      },
+      "mpn": "AO4407A",
+      "manufacturer": "Alpha & Omega Semiconductor",
+      "block": "power",
+      "lcsc": "C16072",
+      "datasheet": "https://www.aosmd.com/sites/default/files/res/datasheets/AO4407A.pdf",
+      "note": "Reverse-polarity PMOS: D=input, S=protected output. This is intentional body-diode orientation.",
+      "dnp": false,
+      "sheet": "battery_input",
+      "notes": "Reverse-polarity PMOS: D=input, S=protected output. This is intentional body-diode orientation.",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R1",
+      "value": "100k",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pins": {
+        "1": "BAT_PGATE",
+        "2": "GND"
+      },
+      "mpn": "RC0603FR-07100KL",
+      "manufacturer": "Yageo",
+      "block": "power",
+      "lcsc": "C14675",
+      "datasheet": "",
+      "note": "",
+      "dnp": false,
+      "sheet": "battery_input",
+      "notes": "",
+      "supplier_url": "https://www.lcsc.com/product-detail/Chip-Resistor-Surface-Mount_YAGEO-RC0603FR-07100KL_C14675.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "D1",
+      "value": "12V gate clamp",
+      "symbol": "Device:D_Zener",
+      "footprint": "Diode_SMD:D_SOD-123",
+      "pins": {
+        "1": "BAT_PROT",
+        "2": "BAT_PGATE"
+      },
+      "mpn": "BZT52C12-7-F",
+      "manufacturer": "Diodes Incorporated",
+      "block": "power",
+      "lcsc": "C124196",
+      "datasheet": "",
+      "note": "Pin1 cathode to PMOS source; pin2 anode to gate.",
+      "dnp": false,
+      "sheet": "battery_input",
+      "notes": "Pin 1 (cathode) connects to the PMOS source; pin 2 (anode) connects to its gate.",
+      "supplier_url": "https://www.lcsc.com/ko/product-detail/zener-diodes_diodes-incorporated-bzt52c12-7-f_C124196.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "D2",
+      "value": "SMAJ15A",
+      "symbol": "Device:D_TVS",
+      "footprint": "Diode_SMD:D_SMA",
+      "pins": {
+        "1": "BAT_PROT",
+        "2": "GND"
+      },
+      "mpn": "SMAJ15A",
+      "manufacturer": "Littelfuse",
+      "block": "power",
+      "lcsc": "C148216",
+      "datasheet": "https://www.lcsc.com/product-detail/C148216.html",
+      "note": "15V standoff, 24.4V clamp rating; pulse energy and wiring-induced ringing require measurement.",
+      "dnp": false,
+      "sheet": "battery_input",
+      "notes": "15V standoff, 24.4V clamp rating; pulse energy and wiring-induced ringing require measurement.",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C1",
+      "value": "10u 35V X7R",
+      "symbol": "Device:C",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "pins": {
+        "1": "BAT_PROT",
+        "2": "GND"
+      },
+      "mpn": "GRM32ER7YA106KA12L",
+      "manufacturer": "Murata",
+      "block": "power",
+      "lcsc": "C97973",
+      "datasheet": "",
+      "note": "",
+      "dnp": false,
+      "sheet": "battery_input",
+      "notes": "",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C2",
+      "value": "10u 35V X7R",
+      "symbol": "Device:C",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "pins": {
+        "1": "BAT_PROT",
+        "2": "GND"
+      },
+      "mpn": "GRM32ER7YA106KA12L",
+      "manufacturer": "Murata",
+      "block": "power",
+      "lcsc": "C97973",
+      "datasheet": "",
+      "note": "",
+      "dnp": false,
+      "sheet": "battery_input",
+      "notes": "",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C3",
+      "value": "100n 50V",
+      "symbol": "Device:C",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "pins": {
+        "1": "BAT_PROT",
+        "2": "GND"
+      },
+      "mpn": "GRM188R71H104KA93D",
+      "manufacturer": "Murata",
+      "block": "power",
+      "lcsc": "C77055",
+      "datasheet": "",
+      "note": "Place directly across U1 VIN/PGND, lowest possible loop area.",
+      "dnp": false,
+      "sheet": "battery_input",
+      "notes": "Place directly across U1 VIN/PGND, lowest possible loop area.",
+      "supplier_url": "https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_muRata-GRM188R71H104KA93D_C77055.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "U1",
+      "value": "TPS56838RPAR",
+      "symbol": "RobotHAT:TPS56838RPAR",
+      "footprint": "RobotHAT:TI_RPA0010A_3x3mm",
+      "pins": {
+        "1": "BUCK_EN",
+        "2": "BUCK_FB",
+        "3": "AGND_BUCK",
+        "4": "BUCK_PG",
+        "5": "BUCK_SS",
+        "6": "BUCK_SW",
+        "7": "BUCK_BOOT",
+        "8": "BAT_PROT",
+        "9": "GND",
+        "10": "BUCK_MODE"
+      },
+      "mpn": "TPS56838RPAR",
+      "manufacturer": "Texas Instruments",
+      "block": "power",
+      "lcsc": "C37533416",
+      "datasheet": "https://www.ti.com/lit/ds/symlink/tps56837.pdf",
+      "note": "500kHz forced-continuous variant. IC8A rating is not the verified board continuous rating.",
+      "dnp": false,
+      "sheet": "buck_converter",
+      "notes": "500 kHz forced-continuous variant. The IC's 8 A rating is not a verified continuous-current rating for this board.",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R2",
+      "value": "49.9k 1%",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pins": {
+        "1": "BAT_PROT",
+        "2": "BUCK_EN"
+      },
+      "mpn": "RC0603FR-0749K9L",
+      "manufacturer": "Yageo",
+      "block": "power",
+      "lcsc": "C114624",
+      "datasheet": "",
+      "note": "WithR3 gives nominal start10.20V/stop9.10V using datasheet typical EN threshold/current values; not per-cell protection.",
+      "dnp": false,
+      "sheet": "buck_converter",
+      "notes": "With R3, sets nominal start and stop thresholds of 10.20 V and 9.10 V using the datasheet's typical EN threshold and current values. This does not provide individual-cell protection.",
+      "supplier_url": "https://jlcpcb.com/partdetail/YAGEO-RC0603FR0749K9L/C114624",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R3",
+      "value": "6.49k 1%",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pins": {
+        "1": "BUCK_EN",
+        "2": "AGND_BUCK"
+      },
+      "mpn": "RC0603FR-076K49L",
+      "manufacturer": "Yageo",
+      "block": "power",
+      "lcsc": "C163421",
+      "datasheet": "",
+      "note": "",
+      "dnp": false,
+      "sheet": "buck_converter",
+      "notes": "",
+      "supplier_url": "https://www.lcsc.com/pl/product-detail/C163421.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C5",
+      "value": "10n 50V",
+      "symbol": "Device:C",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "pins": {
+        "1": "BUCK_EN",
+        "2": "AGND_BUCK"
+      },
+      "mpn": "GRM188R71H103KA01D",
+      "manufacturer": "Murata",
+      "block": "power",
+      "lcsc": "C77053",
+      "datasheet": "",
+      "note": "",
+      "dnp": false,
+      "sheet": "buck_converter",
+      "notes": "",
+      "supplier_url": "https://www.lcsc.com/product-detail/C77053.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R4",
+      "value": "30.1k 1%",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pins": {
+        "1": "BUCK_MODE",
+        "2": "AGND_BUCK"
+      },
+      "mpn": "RC0603FR-0730K1L",
+      "manufacturer": "Yageo",
+      "block": "power",
+      "lcsc": "C137745",
+      "datasheet": "",
+      "note": "500kHz;9.6A typical valley current limit perTPS5683xTable6-1.",
+      "dnp": false,
+      "sheet": "buck_converter",
+      "notes": "500 kHz switching frequency; 9.6 A typical valley current limit, per TPS5683x Table 6-1.",
+      "supplier_url": "https://www.lcsc.com/product-detail/C137745.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C6",
+      "value": "47n 50V",
+      "symbol": "Device:C",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "pins": {
+        "1": "BUCK_SS",
+        "2": "AGND_BUCK"
+      },
+      "mpn": "GRM188R71H473KA61D",
+      "manufacturer": "Murata",
+      "block": "power",
+      "lcsc": "C86027",
+      "datasheet": "",
+      "note": "",
+      "dnp": false,
+      "sheet": "buck_converter",
+      "notes": "",
+      "supplier_url": "https://www.lcsc.com/product-detail/C86027.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C7",
+      "value": "100n 50V",
+      "symbol": "Device:C",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "pins": {
+        "1": "BUCK_BOOT",
+        "2": "BUCK_SW"
+      },
+      "mpn": "GRM188R71H104KA93D",
+      "manufacturer": "Murata",
+      "block": "power",
+      "lcsc": "C77055",
+      "datasheet": "",
+      "note": "Bootstrap cap; do not connect either pin to GND.",
+      "dnp": false,
+      "sheet": "buck_converter",
+      "notes": "Bootstrap cap; do not connect either pin to GND.",
+      "supplier_url": "https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_muRata-GRM188R71H104KA93D_C77055.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "L1",
+      "value": "4.7uH shielded",
+      "symbol": "Device:L",
+      "footprint": "Inductor_SMD:L_Coilcraft_XAL7030-472",
+      "pins": {
+        "1": "BUCK_SW",
+        "2": "5V_RAW"
+      },
+      "mpn": "XAL7030-472MEC",
+      "manufacturer": "Coilcraft",
+      "block": "power",
+      "lcsc": "C19191671",
+      "datasheet": "https://www.coilcraft.com/getmedia/0d05a05e-d55d-4a0c-911d-46bd73686633/xal7030.pdf",
+      "note": "4.7uH follows datasheet next-higher-rail LC guidance for5.1V; maxDCR30mohm, Isat10.1A typ at30%drop, Irms6.9A at20C/9A at40Crise. Thermal/current-limit corner validation required.",
+      "dnp": false,
+      "sheet": "buck_converter",
+      "notes": "4.7 uH follows the datasheet's next-higher-rail LC guidance for 5.1 V. Maximum DCR: 30 milliohms. Typical Isat: 10.1 A at a 30% inductance drop. Irms: 6.9 A at a 20 C temperature rise, or 9 A at a 40 C rise. Thermal and current-limit corner validation is required.",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C8",
+      "value": "22u 25V X7R",
+      "symbol": "Device:C",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "pins": {
+        "1": "5V_RAW",
+        "2": "GND"
+      },
+      "mpn": "GRM32ER71E226KE15L",
+      "manufacturer": "Murata",
+      "block": "power",
+      "lcsc": "C21397",
+      "datasheet": "",
+      "note": "",
+      "dnp": false,
+      "sheet": "buck_converter",
+      "notes": "",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C9",
+      "value": "22u 25V X7R",
+      "symbol": "Device:C",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "pins": {
+        "1": "5V_RAW",
+        "2": "GND"
+      },
+      "mpn": "GRM32ER71E226KE15L",
+      "manufacturer": "Murata",
+      "block": "power",
+      "lcsc": "C21397",
+      "datasheet": "",
+      "note": "",
+      "dnp": false,
+      "sheet": "buck_converter",
+      "notes": "",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R5",
+      "value": "75k 0.1%",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pins": {
+        "1": "5V_RAW",
+        "2": "BUCK_FB"
+      },
+      "mpn": "RT0603BRD0775KL",
+      "manufacturer": "Yageo",
+      "block": "power",
+      "lcsc": "C723587",
+      "datasheet": "",
+      "note": "0.6*(1+75000/10000)=5.100V nominal. Verify resistor tolerance and operating-temp reference tolerance.",
+      "dnp": false,
+      "sheet": "buck_converter",
+      "notes": "0.6*(1+75000/10000)=5.100V nominal. Verify resistor tolerance and operating-temp reference tolerance.",
+      "supplier_url": "https://jlcpcb.com/partdetail/YAGEO-RT0603BRD0775KL/C723587",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R6",
+      "value": "10k 0.1%",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pins": {
+        "1": "BUCK_FB",
+        "2": "AGND_BUCK"
+      },
+      "mpn": "RT0603BRD0710KL",
+      "manufacturer": "Yageo",
+      "block": "power",
+      "lcsc": "C95204",
+      "datasheet": "",
+      "note": "",
+      "dnp": false,
+      "sheet": "buck_converter",
+      "notes": "",
+      "supplier_url": "https://www.lcsc.com/ko/product-detail/C95204.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C10",
+      "value": "150p 50V C0G",
+      "symbol": "Device:C",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "pins": {
+        "1": "5V_RAW",
+        "2": "BUCK_FB"
+      },
+      "mpn": "GRM1885C1H151JA01D",
+      "manufacturer": "Murata",
+      "block": "power",
+      "lcsc": "C85975",
+      "datasheet": "",
+      "note": "Reference-derived feedforward value; validate loop/loadstep with complete Pi+HAT capacitance.",
+      "dnp": false,
+      "sheet": "buck_converter",
+      "notes": "Reference-derived feedforward value; validate loop/loadstep with complete Pi+HAT capacitance.",
+      "supplier_url": "https://www.lcsc.com/product-image/C85975.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R7",
+      "value": "100k",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pins": {
+        "1": "3V3_LOGIC",
+        "2": "BUCK_PG"
+      },
+      "mpn": "RC0603FR-07100KL",
+      "manufacturer": "Yageo",
+      "block": "power",
+      "lcsc": "C14675",
+      "datasheet": "",
+      "note": "",
+      "dnp": false,
+      "sheet": "buck_converter",
+      "notes": "",
+      "supplier_url": "https://www.lcsc.com/product-detail/Chip-Resistor-Surface-Mount_YAGEO-RC0603FR-07100KL_C14675.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R8",
+      "value": "0",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "AGND_BUCK",
+        "2": "GND"
+      },
+      "mpn": "RC0402JR-070RL",
+      "manufacturer": "Yageo",
+      "block": "power",
+      "lcsc": "C60485",
+      "datasheet": "https://yageogroup.com/component-documentation/download/specsheet/RC0402JR-070RL",
+      "note": "0402 local analog-ground star link. GND pin2 routes directly on F.Cu to U1 PGND; do not substitute a remote plane via.",
+      "dnp": false,
+      "sheet": "buck_converter",
+      "notes": "0402 local analog-ground star link. GND pin2 routes directly on F.Cu to U1 PGND; do not substitute a remote plane via.",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "U2",
+      "value": "LM74700QDBVRQ1",
+      "symbol": "Power_Management:LM74700",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+      "pins": {
+        "1": "IDEAL_CAP",
+        "2": "GND",
+        "3": "5V_RAW",
+        "4": "5V_SYS",
+        "5": "IDEAL_GATE",
+        "6": "5V_RAW"
+      },
+      "mpn": "LM74700QDBVRQ1",
+      "manufacturer": "Texas Instruments",
+      "block": "power",
+      "lcsc": "C2941042",
+      "datasheet": "https://www.ti.com/lit/ds/symlink/lm74700-q1.pdf",
+      "note": "Blocks5V_SYS->buck reverse current; it is NOT a dual-port USB power controller.",
+      "dnp": false,
+      "sheet": "power_distribution",
+      "notes": "Blocks reverse current from 5V_SYS into the buck converter. This is not a dual-port USB power controller.",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "Q2",
+      "value": "AOSP36326C",
+      "symbol": "RobotHAT:AOSP36326C",
+      "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+      "pins": {
+        "1": "5V_RAW",
+        "2": "5V_RAW",
+        "3": "5V_RAW",
+        "4": "IDEAL_GATE",
+        "5": "5V_SYS",
+        "6": "5V_SYS",
+        "7": "5V_SYS",
+        "8": "5V_SYS"
+      },
+      "mpn": "AOSP36326C",
+      "manufacturer": "Alpha & Omega Semiconductor",
+      "block": "power",
+      "lcsc": "C5563993",
+      "datasheet": "https://www.aosmd.com/sites/default/files/res/datasheets/AOSP36326C.pdf",
+      "note": "NMOS source=5V_RAW,drain=5V_SYS. Gate6-7Vaboveanode bycontroller. Needcopperthermal spreading at6A.",
+      "dnp": false,
+      "sheet": "power_distribution",
+      "notes": "NMOS source connects to 5V_RAW; drain connects to 5V_SYS. The controller drives the gate 6-7 V above ANODE. Copper for thermal spreading is required at 6 A.",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C11",
+      "value": "100n 50V",
+      "symbol": "Device:C",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "pins": {
+        "1": "IDEAL_CAP",
+        "2": "5V_RAW"
+      },
+      "mpn": "GRM188R71H104KA93D",
+      "manufacturer": "Murata",
+      "block": "power",
+      "lcsc": "C77055",
+      "datasheet": "",
+      "note": "Charge-pump capacitor is fromVCAPtoANODE, notGND.",
+      "dnp": false,
+      "sheet": "power_distribution",
+      "notes": "Charge-pump capacitor connects between VCAP and ANODE, not GND.",
+      "supplier_url": "https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_muRata-GRM188R71H104KA93D_C77055.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C12",
+      "value": "100n 50V",
+      "symbol": "Device:C",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "pins": {
+        "1": "5V_RAW",
+        "2": "GND"
+      },
+      "mpn": "GRM188R71H104KA93D",
+      "manufacturer": "Murata",
+      "block": "power",
+      "lcsc": "C77055",
+      "datasheet": "",
+      "note": "",
+      "dnp": false,
+      "sheet": "power_distribution",
+      "notes": "",
+      "supplier_url": "https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_muRata-GRM188R71H104KA93D_C77055.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C13",
+      "value": "100n 50V",
+      "symbol": "Device:C",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "pins": {
+        "1": "5V_SYS",
+        "2": "GND"
+      },
+      "mpn": "GRM188R71H104KA93D",
+      "manufacturer": "Murata",
+      "block": "power",
+      "lcsc": "C77055",
+      "datasheet": "",
+      "note": "",
+      "dnp": false,
+      "sheet": "power_distribution",
+      "notes": "",
+      "supplier_url": "https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_muRata-GRM188R71H104KA93D_C77055.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C14",
+      "value": "22u 25V X7R",
+      "symbol": "Device:C",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "pins": {
+        "1": "5V_SYS",
+        "2": "GND"
+      },
+      "mpn": "GRM32ER71E226KE15L",
+      "manufacturer": "Murata",
+      "block": "power",
+      "lcsc": "C21397",
+      "datasheet": "",
+      "note": "",
+      "dnp": false,
+      "sheet": "power_distribution",
+      "notes": "",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "U3",
+      "value": "TLV76733DRVR",
+      "symbol": "Regulator_Linear:TLV76733DRVx",
+      "footprint": "Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm",
+      "pins": {
+        "1": "3V3_LOGIC",
+        "2": "3V3_LOGIC",
+        "3": "GND",
+        "4": "5V_SYS",
+        "5": "GND",
+        "6": "5V_SYS",
+        "7": "GND"
+      },
+      "mpn": "TLV76733DRVR",
+      "manufacturer": "Texas Instruments",
+      "block": "power",
+      "lcsc": "C2848334",
+      "datasheet": "https://www.ti.com/lit/ds/symlink/tlv767.pdf",
+      "note": "Alwayson; EP grounded, adjacent thermalvias. Preliminary railbudget300mA =>~0.54W; boardthermalmeasurement required. SNS pin2 tiedoutput.",
+      "dnp": false,
+      "sheet": "power_distribution",
+      "notes": "Always enabled. Ground the exposed pad and provide adjacent thermal vias. Preliminary rail budget: 300 mA, approximately 0.54 W dissipation; board thermal measurements are required. SNS (pin 2) connects to the output.",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C15",
+      "value": "4.7u 10V X7R",
+      "symbol": "Device:C",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "pins": {
+        "1": "5V_SYS",
+        "2": "GND"
+      },
+      "mpn": "GRM188Z71A475KE15D",
+      "manufacturer": "Murata",
+      "block": "power",
+      "lcsc": "C913474",
+      "datasheet": "",
+      "note": "TLV767 minimum effective Cout is 0.5uF. Verify manufacturer DC-bias/temp curve and 300mA loadstep for this 4.7uF nominal part.",
+      "dnp": false,
+      "sheet": "power_distribution",
+      "notes": "TLV767 minimum effective Cout is 0.5uF. Verify manufacturer DC-bias/temp curve and 300mA loadstep for this 4.7uF nominal part.",
+      "supplier_url": "https://www.lcsc.com/product-detail/C913474.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C16",
+      "value": "4.7u 10V X7R",
+      "symbol": "Device:C",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "pins": {
+        "1": "3V3_LOGIC",
+        "2": "GND"
+      },
+      "mpn": "GRM188Z71A475KE15D",
+      "manufacturer": "Murata",
+      "block": "power",
+      "lcsc": "C913474",
+      "datasheet": "",
+      "note": "TLV767 minimum effective Cout is 0.5uF. Verify manufacturer DC-bias/temp curve and 300mA loadstep for this 4.7uF nominal part.",
+      "dnp": false,
+      "sheet": "power_distribution",
+      "notes": "TLV767 minimum effective Cout is 0.5uF. Verify manufacturer DC-bias/temp curve and 300mA loadstep for this 4.7uF nominal part.",
+      "supplier_url": "https://www.lcsc.com/product-detail/C913474.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "U10",
+      "value": "RP2354A",
+      "mpn": "RP2354A",
+      "manufacturer": "Raspberry Pi",
+      "symbol": "RobotHAT:RP2354A",
+      "footprint": "RobotHAT:rpi_rp2350a_vias",
+      "pins": {
+        "1": "3V3_LOGIC",
+        "2": "MCU_UART_TX",
+        "3": "MCU_UART_RX",
+        "4": null,
+        "5": null,
+        "6": "1V1_MCU",
+        "7": "PCA_LEG_SDA",
+        "8": "PCA_LEG_SCL",
+        "9": "PCA_EXPR_SDA",
+        "10": "PCA_EXPR_SCL",
+        "11": "3V3_LOGIC",
+        "12": "PCA_LEG_OE",
+        "13": "PCA_EXPR_OE",
+        "14": null,
+        "15": null,
+        "16": null,
+        "17": null,
+        "18": null,
+        "19": null,
+        "20": "3V3_LOGIC",
+        "21": "MCU_XIN",
+        "22": "MCU_XOUT",
+        "23": "1V1_MCU",
+        "24": "MCU_SWCLK",
+        "25": "MCU_SWDIO",
+        "26": "MCU_RUN",
+        "27": "INA_MISO",
+        "28": "INA_CS_N",
+        "29": "INA_SCK",
+        "30": "3V3_LOGIC",
+        "31": "INA_MOSI",
+        "32": "INA_ALERT_N",
+        "33": "MCU_LED",
+        "34": null,
+        "35": null,
+        "36": "USB_VBUS_PRESENT_N",
+        "37": null,
+        "38": "3V3_LOGIC",
+        "39": "1V1_MCU",
+        "40": null,
+        "41": null,
+        "42": null,
+        "43": null,
+        "44": "3V3_LOGIC",
+        "45": "3V3_LOGIC",
+        "46": "MCU_VREG_AVDD",
+        "47": "GND",
+        "48": "MCU_VREG_LX",
+        "49": "3V3_LOGIC",
+        "50": "1V1_MCU",
+        "51": "MCU_USB_DM",
+        "52": "MCU_USB_DP",
+        "53": "3V3_LOGIC",
+        "54": "3V3_LOGIC",
+        "55": null,
+        "56": null,
+        "57": null,
+        "58": null,
+        "59": null,
+        "60": "MCU_BOOTSEL",
+        "61": "GND"
+      },
+      "sheet": "mcu_core",
+      "notes": "In-package 2MB flash. Exact core regulator placement from Raspberry Pi R4 reference. External QSPI pins 55-59 left unconnected; 60 retains BOOTSEL.",
+      "lcsc": "C41378174",
+      "supplier_url": "https://www.lcsc.com/product-detail/C41378174.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "L10",
+      "value": "3.3uH 2.1A POLARITY MARKED",
+      "mpn": "AOTA-B201610S3R3-101-T",
+      "manufacturer": "Abracon",
+      "symbol": "Device:L",
+      "footprint": "RobotHAT:abracon_aota-b201610s3r3-101-t",
+      "pins": {
+        "1": "1V1_MCU",
+        "2": "MCU_VREG_LX"
+      },
+      "sheet": "mcu_core",
+      "notes": "Polarity marker MUST follow Raspberry Pi R4; replacing with arbitrary unmarked 3.3uH part invalidates qualification.",
+      "lcsc": "C42411119",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C100",
+      "value": "4.7u",
+      "mpn": "GRM155R60J475ME47D",
+      "manufacturer": "Murata",
+      "symbol": "Device:C",
+      "footprint": "RobotHAT:generic_capc1005x50_wide",
+      "pins": {
+        "1": "3V3_LOGIC",
+        "2": "GND"
+      },
+      "sheet": "mcu_core",
+      "notes": "MCU VREG_VIN, preserve R4 placement/polarity",
+      "lcsc": "C82453",
+      "supplier_url": "https://www.lcsc.com/product-detail/C82453.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C101",
+      "value": "4.7u",
+      "mpn": "GRM155R60J475ME47D",
+      "manufacturer": "Murata",
+      "symbol": "Device:C",
+      "footprint": "RobotHAT:generic_capc1005x50_wide",
+      "pins": {
+        "1": "1V1_MCU",
+        "2": "GND"
+      },
+      "sheet": "mcu_core",
+      "notes": "MCU core regulator output, preserve R4 placement",
+      "lcsc": "C82453",
+      "supplier_url": "https://www.lcsc.com/product-detail/C82453.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C102",
+      "value": "4.7u",
+      "mpn": "GRM155R60J475ME47D",
+      "manufacturer": "Murata",
+      "symbol": "Device:C",
+      "footprint": "RobotHAT:generic_capc1005x50",
+      "pins": {
+        "1": "MCU_VREG_AVDD",
+        "2": "GND"
+      },
+      "sheet": "mcu_core",
+      "notes": "6.3V X5R 20%",
+      "lcsc": "C82453",
+      "supplier_url": "https://www.lcsc.com/product-detail/C82453.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R100",
+      "value": "33",
+      "mpn": "RC0402FR-0733RL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "RobotHAT:generic_resc1005x35",
+      "pins": {
+        "1": "3V3_LOGIC",
+        "2": "MCU_VREG_AVDD"
+      },
+      "sheet": "mcu_core",
+      "notes": "",
+      "lcsc": "C138002",
+      "supplier_url": "https://www.lcsc.com/product-detail/C138002.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C103",
+      "value": "100n",
+      "mpn": "GRM155R71C104KA88D",
+      "manufacturer": "Murata",
+      "symbol": "Device:C",
+      "footprint": "RobotHAT:generic_capc1005x50",
+      "pins": {
+        "1": "1V1_MCU",
+        "2": "GND"
+      },
+      "sheet": "mcu_core",
+      "notes": "16V X7R 10%",
+      "lcsc": "C71629",
+      "supplier_url": "https://www.lcsc.com/product-detail/C71629.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C104",
+      "value": "100n",
+      "mpn": "GRM155R71C104KA88D",
+      "manufacturer": "Murata",
+      "symbol": "Device:C",
+      "footprint": "RobotHAT:generic_capc1005x50",
+      "pins": {
+        "1": "1V1_MCU",
+        "2": "GND"
+      },
+      "sheet": "mcu_core",
+      "notes": "16V X7R 10%",
+      "lcsc": "C71629",
+      "supplier_url": "https://www.lcsc.com/product-detail/C71629.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C105",
+      "value": "100n",
+      "mpn": "GRM155R71C104KA88D",
+      "manufacturer": "Murata",
+      "symbol": "Device:C",
+      "footprint": "RobotHAT:generic_capc1005x50",
+      "pins": {
+        "1": "1V1_MCU",
+        "2": "GND"
+      },
+      "sheet": "mcu_core",
+      "notes": "16V X7R 10%",
+      "lcsc": "C71629",
+      "supplier_url": "https://www.lcsc.com/product-detail/C71629.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C106",
+      "value": "100n",
+      "mpn": "GRM155R71C104KA88D",
+      "manufacturer": "Murata",
+      "symbol": "Device:C",
+      "footprint": "RobotHAT:generic_capc1005x50",
+      "pins": {
+        "1": "3V3_LOGIC",
+        "2": "GND"
+      },
+      "sheet": "mcu_core",
+      "notes": "16V X7R 10%",
+      "lcsc": "C71629",
+      "supplier_url": "https://www.lcsc.com/product-detail/C71629.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C107",
+      "value": "100n",
+      "mpn": "GRM155R71C104KA88D",
+      "manufacturer": "Murata",
+      "symbol": "Device:C",
+      "footprint": "RobotHAT:generic_capc1005x50",
+      "pins": {
+        "1": "3V3_LOGIC",
+        "2": "GND"
+      },
+      "sheet": "mcu_core",
+      "notes": "16V X7R 10%",
+      "lcsc": "C71629",
+      "supplier_url": "https://www.lcsc.com/product-detail/C71629.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C108",
+      "value": "100n",
+      "mpn": "GRM155R71C104KA88D",
+      "manufacturer": "Murata",
+      "symbol": "Device:C",
+      "footprint": "RobotHAT:generic_capc1005x50",
+      "pins": {
+        "1": "3V3_LOGIC",
+        "2": "GND"
+      },
+      "sheet": "mcu_core",
+      "notes": "16V X7R 10%",
+      "lcsc": "C71629",
+      "supplier_url": "https://www.lcsc.com/product-detail/C71629.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C109",
+      "value": "100n",
+      "mpn": "GRM155R71C104KA88D",
+      "manufacturer": "Murata",
+      "symbol": "Device:C",
+      "footprint": "RobotHAT:generic_capc1005x50",
+      "pins": {
+        "1": "3V3_LOGIC",
+        "2": "GND"
+      },
+      "sheet": "mcu_core",
+      "notes": "16V X7R 10%",
+      "lcsc": "C71629",
+      "supplier_url": "https://www.lcsc.com/product-detail/C71629.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C110",
+      "value": "100n",
+      "mpn": "GRM155R71C104KA88D",
+      "manufacturer": "Murata",
+      "symbol": "Device:C",
+      "footprint": "RobotHAT:generic_capc1005x50",
+      "pins": {
+        "1": "3V3_LOGIC",
+        "2": "GND"
+      },
+      "sheet": "mcu_core",
+      "notes": "16V X7R 10%",
+      "lcsc": "C71629",
+      "supplier_url": "https://www.lcsc.com/product-detail/C71629.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C111",
+      "value": "100n",
+      "mpn": "GRM155R71C104KA88D",
+      "manufacturer": "Murata",
+      "symbol": "Device:C",
+      "footprint": "RobotHAT:generic_capc1005x50",
+      "pins": {
+        "1": "3V3_LOGIC",
+        "2": "GND"
+      },
+      "sheet": "mcu_core",
+      "notes": "16V X7R 10%",
+      "lcsc": "C71629",
+      "supplier_url": "https://www.lcsc.com/product-detail/C71629.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C112",
+      "value": "100n",
+      "mpn": "GRM155R71C104KA88D",
+      "manufacturer": "Murata",
+      "symbol": "Device:C",
+      "footprint": "RobotHAT:generic_capc1005x50",
+      "pins": {
+        "1": "3V3_LOGIC",
+        "2": "GND"
+      },
+      "sheet": "mcu_core",
+      "notes": "16V X7R 10%",
+      "lcsc": "C71629",
+      "supplier_url": "https://www.lcsc.com/product-detail/C71629.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C113",
+      "value": "15p",
+      "mpn": "GRM1555C1H150JA01D",
+      "manufacturer": "Murata",
+      "symbol": "Device:C",
+      "footprint": "RobotHAT:generic_capc1005x50",
+      "pins": {
+        "1": "MCU_XIN",
+        "2": "GND"
+      },
+      "sheet": "mcu_core",
+      "notes": "50V C0G 5%",
+      "lcsc": "C76950",
+      "supplier_url": "https://www.lcsc.com/product-detail/C76950.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C114",
+      "value": "15p",
+      "mpn": "GRM1555C1H150JA01D",
+      "manufacturer": "Murata",
+      "symbol": "Device:C",
+      "footprint": "RobotHAT:generic_capc1005x50",
+      "pins": {
+        "1": "MCU_XTAL_OUT",
+        "2": "GND"
+      },
+      "sheet": "mcu_core",
+      "notes": "50V C0G 5%",
+      "lcsc": "C76950",
+      "supplier_url": "https://www.lcsc.com/product-detail/C76950.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R101",
+      "value": "1k",
+      "mpn": "RC0402FR-071KL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "RobotHAT:generic_resc1005x35",
+      "pins": {
+        "1": "MCU_XOUT",
+        "2": "MCU_XTAL_OUT"
+      },
+      "sheet": "mcu_core",
+      "notes": "",
+      "lcsc": "C106235",
+      "supplier_url": "https://www.lcsc.com/product-detail/C106235.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "Y1",
+      "value": "12MHz",
+      "mpn": "ABM8-272-T3",
+      "manufacturer": "Abracon",
+      "symbol": "Device:Crystal_GND24",
+      "footprint": "RobotHAT:generic_xtalcc320x250x80-4",
+      "pins": {
+        "1": "MCU_XIN",
+        "2": "GND",
+        "3": "MCU_XTAL_OUT",
+        "4": "GND"
+      },
+      "sheet": "mcu_core",
+      "notes": "12 MHz, CL = 10 pF. Raspberry Pi recommended part with 15 pF load capacitors.",
+      "lcsc": "C20625731",
+      "supplier_url": "https://www.lcsc.com/product-detail/C20625731.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C115",
+      "value": "10u",
+      "mpn": "GRM188R61A106KE69D",
+      "manufacturer": "Murata",
+      "symbol": "Device:C",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "pins": {
+        "1": "3V3_LOGIC",
+        "2": "GND"
+      },
+      "sheet": "mcu_core",
+      "notes": "10V X5R 10%",
+      "lcsc": "C77044",
+      "supplier_url": "https://www.lcsc.com/product-detail/C77044.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R102",
+      "value": "10k",
+      "mpn": "RC0402FR-0710KL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "3V3_LOGIC",
+        "2": "MCU_RUN"
+      },
+      "sheet": "mcu_service",
+      "notes": "",
+      "lcsc": "C60490",
+      "supplier_url": "https://www.lcsc.com/product-detail/C60490.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R103",
+      "value": "1k",
+      "mpn": "RC0402FR-071KL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "MCU_BOOTSEL",
+        "2": "BOOT_BUTTON"
+      },
+      "sheet": "mcu_service",
+      "notes": "",
+      "lcsc": "C106235",
+      "supplier_url": "https://www.lcsc.com/product-detail/C106235.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R104",
+      "value": "10k",
+      "mpn": "RC0402FR-0710KL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "3V3_LOGIC",
+        "2": "MCU_BOOTSEL"
+      },
+      "sheet": "mcu_service",
+      "notes": "",
+      "lcsc": "C60490",
+      "supplier_url": "https://www.lcsc.com/product-detail/C60490.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "SW1",
+      "value": "RESET",
+      "mpn": "B3U-1000P",
+      "manufacturer": "Omron",
+      "symbol": "Switch:SW_Push",
+      "footprint": "Button_Switch_SMD:SW_SPST_B3U-1000P",
+      "pins": {
+        "1": "MCU_RUN",
+        "2": "GND"
+      },
+      "sheet": "mcu_service",
+      "notes": "",
+      "lcsc": "C231329",
+      "supplier_url": "https://www.lcsc.com/product-detail/C231329.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "SW2",
+      "value": "BOOTSEL",
+      "mpn": "B3U-1000P",
+      "manufacturer": "Omron",
+      "symbol": "Switch:SW_Push",
+      "footprint": "Button_Switch_SMD:SW_SPST_B3U-1000P",
+      "pins": {
+        "1": "BOOT_BUTTON",
+        "2": "GND"
+      },
+      "sheet": "mcu_service",
+      "notes": "",
+      "lcsc": "C231329",
+      "supplier_url": "https://www.lcsc.com/product-detail/C231329.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "J8",
+      "value": "SWD 3P",
+      "mpn": "SM03B-GHS-TB(LF)(SN)",
+      "manufacturer": "JST",
+      "symbol": "Connector_Generic:Conn_01x03",
+      "footprint": "Connector_JST:JST_GH_SM03B-GHS-TB_1x03-1MP_P1.25mm_Horizontal",
+      "pins": {
+        "1": "MCU_SWCLK",
+        "2": "GND",
+        "3": "MCU_SWDIO"
+      },
+      "sheet": "mcu_service",
+      "notes": "1=SWCLK 2=GND 3=SWDIO; probe target voltage by testpoint before connection.",
+      "lcsc": "C514175",
+      "supplier_url": "https://www.lcsc.com/product-detail/C514175.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "U15",
+      "value": "TXU0202",
+      "mpn": "TXU0202DCUR",
+      "manufacturer": "Texas Instruments",
+      "symbol": "RobotHAT:TXU0202DCU",
+      "footprint": "Package_SO:VSSOP-8_2.3x2mm_P0.5mm",
+      "pins": {
+        "1": "MCU_UART_TX",
+        "2": "GND",
+        "3": "3V3_PI",
+        "4": "PI_UART_RX",
+        "5": "PI_UART_TX",
+        "6": "3V3_PI",
+        "7": "3V3_LOGIC",
+        "8": "MCU_UART_RX"
+      },
+      "sheet": "mcu_service",
+      "notes": "Fixed opposite directions; Ioff and VCC isolation block MCU->Pi current in Pi standby. NOT TXB0102 substitute.",
+      "lcsc": "C5186957",
+      "supplier_url": "https://www.lcsc.com/product-detail/C5186957.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C116",
+      "value": "100n",
+      "mpn": "GRM155R71C104KA88D",
+      "manufacturer": "Murata",
+      "symbol": "Device:C",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "pins": {
+        "1": "3V3_PI",
+        "2": "GND"
+      },
+      "sheet": "mcu_service",
+      "notes": "16V X7R 10%",
+      "lcsc": "C71629",
+      "supplier_url": "https://www.lcsc.com/product-detail/C71629.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C117",
+      "value": "100n",
+      "mpn": "GRM155R71C104KA88D",
+      "manufacturer": "Murata",
+      "symbol": "Device:C",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "pins": {
+        "1": "3V3_LOGIC",
+        "2": "GND"
+      },
+      "sheet": "mcu_service",
+      "notes": "16V X7R 10%",
+      "lcsc": "C71629",
+      "supplier_url": "https://www.lcsc.com/product-detail/C71629.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R115",
+      "value": "10k",
+      "mpn": "RC0402FR-0710KL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "3V3_LOGIC",
+        "2": "MCU_UART_RX"
+      },
+      "sheet": "mcu_service",
+      "notes": "",
+      "lcsc": "C60490",
+      "supplier_url": "https://www.lcsc.com/product-detail/C60490.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R116",
+      "value": "10k",
+      "mpn": "RC0402FR-0710KL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "3V3_PI",
+        "2": "PI_UART_RX"
+      },
+      "sheet": "mcu_service",
+      "notes": "",
+      "lcsc": "C60490",
+      "supplier_url": "https://www.lcsc.com/product-detail/C60490.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "J7",
+      "value": "USB-C USB2.0 DEVICE ONLY",
+      "mpn": "TYPE-C-31-M-12",
+      "manufacturer": "HRO",
+      "symbol": "Connector:USB_C_Receptacle_USB2.0_16P",
+      "footprint": "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+      "pins": {
+        "A1": "GND",
+        "A4": "USB_VBUS",
+        "A5": "USB_CC1",
+        "A6": "USB_DP",
+        "A7": "USB_DM",
+        "A8": null,
+        "A9": "USB_VBUS",
+        "A12": "GND",
+        "B1": "GND",
+        "B4": "USB_VBUS",
+        "B5": "USB_CC2",
+        "B6": "USB_DP",
+        "B7": "USB_DM",
+        "B8": null,
+        "B9": "USB_VBUS",
+        "B12": "GND",
+        "S1": "GND"
+      },
+      "sheet": "mcu_service",
+      "notes": "USB full-speed, 12 Mbps. VBUS is used for sensing only; the board requires battery power or Pi 5 V. Connect the shell to GND. Verify the assembler's connector SKU and rotation.",
+      "lcsc": "C165948",
+      "supplier_url": "https://www.lcsc.com/product-detail/C165948.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R105",
+      "value": "27",
+      "mpn": "RC0402FR-0727RL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "USB_DM",
+        "2": "MCU_USB_DM"
+      },
+      "sheet": "mcu_service",
+      "notes": "",
+      "lcsc": "C138021",
+      "supplier_url": "https://www.lcsc.com/product-detail/C138021.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R106",
+      "value": "27",
+      "mpn": "RC0402FR-0727RL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "USB_DP",
+        "2": "MCU_USB_DP"
+      },
+      "sheet": "mcu_service",
+      "notes": "",
+      "lcsc": "C138021",
+      "supplier_url": "https://www.lcsc.com/product-detail/C138021.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R107",
+      "value": "5.1k",
+      "mpn": "RC0402FR-075K1L",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "USB_CC1",
+        "2": "GND"
+      },
+      "sheet": "mcu_service",
+      "notes": "",
+      "lcsc": "C105872",
+      "supplier_url": "https://www.lcsc.com/product-detail/C105872.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R108",
+      "value": "5.1k",
+      "mpn": "RC0402FR-075K1L",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "USB_CC2",
+        "2": "GND"
+      },
+      "sheet": "mcu_service",
+      "notes": "",
+      "lcsc": "C105872",
+      "supplier_url": "https://www.lcsc.com/product-detail/C105872.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "U17",
+      "value": "USBLC6-2SC6",
+      "mpn": "USBLC6-2SC6",
+      "manufacturer": "STMicroelectronics",
+      "symbol": "Power_Protection:USBLC6-2SC6",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+      "pins": {
+        "1": "USB_DP",
+        "2": "GND",
+        "3": "USB_DM",
+        "4": "USB_DM",
+        "5": "USB_VBUS",
+        "6": "USB_DP"
+      },
+      "sheet": "mcu_service",
+      "notes": "Place at the USB connector, before the 27 ohm series resistors. Keep D+ and D- short and length matched.",
+      "lcsc": "C7519",
+      "supplier_url": "https://www.lcsc.com/product-detail/C7519.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C118",
+      "value": "100n",
+      "mpn": "GRM155R71C104KA88D",
+      "manufacturer": "Murata",
+      "symbol": "Device:C",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "pins": {
+        "1": "USB_VBUS",
+        "2": "GND"
+      },
+      "sheet": "mcu_service",
+      "notes": "USB VBUS sensing and ESD rail only. Do not connect to 5V_SYS.",
+      "lcsc": "C71629",
+      "supplier_url": "https://www.lcsc.com/product-detail/C71629.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R109",
+      "value": "100k",
+      "mpn": "RC0402FR-07100KL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "USB_VBUS",
+        "2": "VBUS_SENSE_BASE"
+      },
+      "sheet": "mcu_service",
+      "notes": "",
+      "lcsc": "C60491",
+      "supplier_url": "https://www.lcsc.com/product-detail/C60491.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R110",
+      "value": "100k",
+      "mpn": "RC0402FR-07100KL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "VBUS_SENSE_BASE",
+        "2": "GND"
+      },
+      "sheet": "mcu_service",
+      "notes": "",
+      "lcsc": "C60491",
+      "supplier_url": "https://www.lcsc.com/product-detail/C60491.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R111",
+      "value": "10k",
+      "mpn": "RC0402FR-0710KL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "3V3_LOGIC",
+        "2": "USB_VBUS_PRESENT_N"
+      },
+      "sheet": "mcu_service",
+      "notes": "",
+      "lcsc": "C60490",
+      "supplier_url": "https://www.lcsc.com/product-detail/C60490.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "Q10",
+      "value": "MMBT3904",
+      "mpn": "MMBT3904LT1G",
+      "manufacturer": "onsemi",
+      "symbol": "Transistor_BJT:MMBT3904",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "pins": {
+        "1": "VBUS_SENSE_BASE",
+        "2": "GND",
+        "3": "USB_VBUS_PRESENT_N"
+      },
+      "sheet": "mcu_service",
+      "notes": "GPIO24 provides active-low VBUS sensing. USB VBUS does not power the HAT.",
+      "lcsc": "C81464",
+      "supplier_url": "https://www.lcsc.com/product-detail/C81464.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R112",
+      "value": "1k",
+      "mpn": "RC0402FR-071KL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "MCU_LED",
+        "2": "MCU_LED_A"
+      },
+      "sheet": "mcu_service",
+      "notes": "",
+      "lcsc": "C106235",
+      "supplier_url": "https://www.lcsc.com/product-detail/C106235.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "D20",
+      "value": "MCU STATUS GREEN",
+      "mpn": "LTST-C190KGKT",
+      "manufacturer": "Lite-On",
+      "symbol": "Device:LED",
+      "footprint": "LED_SMD:LED_0603_1608Metric",
+      "pins": {
+        "1": "GND",
+        "2": "MCU_LED_A"
+      },
+      "sheet": "mcu_service",
+      "notes": "",
+      "lcsc": "C125094",
+      "supplier_url": "https://www.lcsc.com/product-detail/C125094.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "U11",
+      "value": "PCA9685BS",
+      "mpn": "PCA9685BS,118",
+      "manufacturer": "NXP",
+      "symbol": "Driver_LED:PCA9685BS",
+      "footprint": "Package_DFN_QFN:QFN-28-1EP_6x6mm_P0.65mm_EP4.25x4.25mm",
+      "pins": {
+        "1": "GND",
+        "2": "GND",
+        "3": "RAW_PWM_FL_COXA",
+        "4": "RAW_PWM_FL_FEMUR",
+        "5": "RAW_PWM_FL_TIBIA",
+        "6": "RAW_PWM_FR_COXA",
+        "7": "RAW_PWM_FR_FEMUR",
+        "8": "RAW_PWM_FR_TIBIA",
+        "9": "RAW_PWM_RL_COXA",
+        "10": "RAW_PWM_RL_FEMUR",
+        "11": "GND",
+        "12": "RAW_PWM_RL_TIBIA",
+        "13": "RAW_PWM_RR_COXA",
+        "14": "RAW_PWM_RR_FEMUR",
+        "15": "RAW_PWM_RR_TIBIA",
+        "16": null,
+        "17": null,
+        "18": null,
+        "19": null,
+        "20": "PCA_LEG_OE",
+        "21": "GND",
+        "22": "GND",
+        "23": "PCA_LEG_SCL",
+        "24": "PCA_LEG_SDA",
+        "25": "3V3_LOGIC",
+        "26": "GND",
+        "27": "GND",
+        "28": "GND",
+        "29": "GND"
+      },
+      "sheet": "servo_drivers",
+      "notes": "Address 0x40 on a dedicated MCU I2C bus. Neither the 6 V servo supply nor motor current passes through the HAT. OE HIGH disables the logic outputs; it does not disconnect servo power.",
+      "lcsc": "C5191634",
+      "supplier_url": "https://www.lcsc.com/product-detail/C5191634.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "U12",
+      "value": "PCA9685BS",
+      "mpn": "PCA9685BS,118",
+      "manufacturer": "NXP",
+      "symbol": "Driver_LED:PCA9685BS",
+      "footprint": "Package_DFN_QFN:QFN-28-1EP_6x6mm_P0.65mm_EP4.25x4.25mm",
+      "pins": {
+        "1": "GND",
+        "2": "GND",
+        "3": "RAW_PWM_EAR_L",
+        "4": "RAW_PWM_EAR_R",
+        "5": "RAW_PWM_HEAD",
+        "6": "RAW_PWM_NECK",
+        "7": "RAW_PWM_TAIL",
+        "8": null,
+        "9": null,
+        "10": null,
+        "11": "GND",
+        "12": null,
+        "13": null,
+        "14": null,
+        "15": null,
+        "16": null,
+        "17": null,
+        "18": null,
+        "19": null,
+        "20": "PCA_EXPR_OE",
+        "21": "GND",
+        "22": "GND",
+        "23": "PCA_EXPR_SCL",
+        "24": "PCA_EXPR_SDA",
+        "25": "3V3_LOGIC",
+        "26": "3V3_LOGIC",
+        "27": "GND",
+        "28": "GND",
+        "29": "GND"
+      },
+      "sheet": "servo_drivers",
+      "notes": "Address 0x41 on a dedicated MCU I2C bus. Neither the 6 V servo supply nor motor current passes through the HAT. OE HIGH disables the logic outputs; it does not disconnect servo power.",
+      "lcsc": "C5191634",
+      "supplier_url": "https://www.lcsc.com/product-detail/C5191634.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R130",
+      "value": "2.2k",
+      "mpn": "RC0402FR-072K2L",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "3V3_LOGIC",
+        "2": "PCA_LEG_SDA"
+      },
+      "sheet": "servo_drivers",
+      "notes": "",
+      "lcsc": "C114762",
+      "supplier_url": "https://www.lcsc.com/product-detail/C114762.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R131",
+      "value": "2.2k",
+      "mpn": "RC0402FR-072K2L",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "3V3_LOGIC",
+        "2": "PCA_LEG_SCL"
+      },
+      "sheet": "servo_drivers",
+      "notes": "",
+      "lcsc": "C114762",
+      "supplier_url": "https://www.lcsc.com/product-detail/C114762.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R132",
+      "value": "2.2k",
+      "mpn": "RC0402FR-072K2L",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "3V3_LOGIC",
+        "2": "PCA_EXPR_SDA"
+      },
+      "sheet": "servo_drivers",
+      "notes": "",
+      "lcsc": "C114762",
+      "supplier_url": "https://www.lcsc.com/product-detail/C114762.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R133",
+      "value": "2.2k",
+      "mpn": "RC0402FR-072K2L",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "3V3_LOGIC",
+        "2": "PCA_EXPR_SCL"
+      },
+      "sheet": "servo_drivers",
+      "notes": "",
+      "lcsc": "C114762",
+      "supplier_url": "https://www.lcsc.com/product-detail/C114762.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R134",
+      "value": "10k",
+      "mpn": "RC0402FR-0710KL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "3V3_LOGIC",
+        "2": "PCA_LEG_OE"
+      },
+      "sheet": "servo_drivers",
+      "notes": "",
+      "lcsc": "C60490",
+      "supplier_url": "https://www.lcsc.com/product-detail/C60490.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R135",
+      "value": "10k",
+      "mpn": "RC0402FR-0710KL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "3V3_LOGIC",
+        "2": "PCA_EXPR_OE"
+      },
+      "sheet": "servo_drivers",
+      "notes": "",
+      "lcsc": "C60490",
+      "supplier_url": "https://www.lcsc.com/product-detail/C60490.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C130",
+      "value": "100n",
+      "mpn": "GRM155R71C104KA88D",
+      "manufacturer": "Murata",
+      "symbol": "Device:C",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "pins": {
+        "1": "3V3_LOGIC",
+        "2": "GND"
+      },
+      "sheet": "servo_drivers",
+      "notes": "16V X7R 10%",
+      "lcsc": "C71629",
+      "supplier_url": "https://www.lcsc.com/product-detail/C71629.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C131",
+      "value": "100n",
+      "mpn": "GRM155R71C104KA88D",
+      "manufacturer": "Murata",
+      "symbol": "Device:C",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "pins": {
+        "1": "3V3_LOGIC",
+        "2": "GND"
+      },
+      "sheet": "servo_drivers",
+      "notes": "16V X7R 10%",
+      "lcsc": "C71629",
+      "supplier_url": "https://www.lcsc.com/product-detail/C71629.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C132",
+      "value": "1u",
+      "mpn": "GRM155R61A105KE15D",
+      "manufacturer": "Murata",
+      "symbol": "Device:C",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "pins": {
+        "1": "3V3_LOGIC",
+        "2": "GND"
+      },
+      "sheet": "servo_drivers",
+      "notes": "10V X5R 10%",
+      "lcsc": "C76999",
+      "supplier_url": "https://www.lcsc.com/product-detail/C76999.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C133",
+      "value": "1u",
+      "mpn": "GRM155R61A105KE15D",
+      "manufacturer": "Murata",
+      "symbol": "Device:C",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "pins": {
+        "1": "3V3_LOGIC",
+        "2": "GND"
+      },
+      "sheet": "servo_drivers",
+      "notes": "10V X5R 10%",
+      "lcsc": "C76999",
+      "supplier_url": "https://www.lcsc.com/product-detail/C76999.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R140",
+      "value": "100",
+      "mpn": "RC0402FR-07100RL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "RAW_PWM_FL_COXA",
+        "2": "PWM_FL_COXA"
+      },
+      "sheet": "pwm_front_head",
+      "notes": "Source series termination, initially 100 ohms. Tune using oscilloscope measurements at the servo end of the cable.",
+      "lcsc": "C106232",
+      "supplier_url": "https://www.lcsc.com/product-detail/C106232.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R160",
+      "value": "100k",
+      "mpn": "RC0402FR-07100KL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "PWM_FL_COXA",
+        "2": "GND"
+      },
+      "sheet": "pwm_front_head",
+      "notes": "Holds the connector PWM signal LOW when the PCA output is disabled or unpowered. The ground reference is provided through the external power wiring.",
+      "lcsc": "C60491",
+      "supplier_url": "https://www.lcsc.com/product-detail/C60491.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R141",
+      "value": "100",
+      "mpn": "RC0402FR-07100RL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "RAW_PWM_FL_FEMUR",
+        "2": "PWM_FL_FEMUR"
+      },
+      "sheet": "pwm_front_head",
+      "notes": "Source series termination, initially 100 ohms. Tune using oscilloscope measurements at the servo end of the cable.",
+      "lcsc": "C106232",
+      "supplier_url": "https://www.lcsc.com/product-detail/C106232.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R161",
+      "value": "100k",
+      "mpn": "RC0402FR-07100KL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "PWM_FL_FEMUR",
+        "2": "GND"
+      },
+      "sheet": "pwm_front_head",
+      "notes": "Holds the connector PWM signal LOW when the PCA output is disabled or unpowered. The ground reference is provided through the external power wiring.",
+      "lcsc": "C60491",
+      "supplier_url": "https://www.lcsc.com/product-detail/C60491.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R142",
+      "value": "100",
+      "mpn": "RC0402FR-07100RL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "RAW_PWM_FL_TIBIA",
+        "2": "PWM_FL_TIBIA"
+      },
+      "sheet": "pwm_front_head",
+      "notes": "Source series termination, initially 100 ohms. Tune using oscilloscope measurements at the servo end of the cable.",
+      "lcsc": "C106232",
+      "supplier_url": "https://www.lcsc.com/product-detail/C106232.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R162",
+      "value": "100k",
+      "mpn": "RC0402FR-07100KL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "PWM_FL_TIBIA",
+        "2": "GND"
+      },
+      "sheet": "pwm_front_head",
+      "notes": "Holds the connector PWM signal LOW when the PCA output is disabled or unpowered. The ground reference is provided through the external power wiring.",
+      "lcsc": "C60491",
+      "supplier_url": "https://www.lcsc.com/product-detail/C60491.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R143",
+      "value": "100",
+      "mpn": "RC0402FR-07100RL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "RAW_PWM_FR_COXA",
+        "2": "PWM_FR_COXA"
+      },
+      "sheet": "pwm_front_head",
+      "notes": "Source series termination, initially 100 ohms. Tune using oscilloscope measurements at the servo end of the cable.",
+      "lcsc": "C106232",
+      "supplier_url": "https://www.lcsc.com/product-detail/C106232.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R163",
+      "value": "100k",
+      "mpn": "RC0402FR-07100KL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "PWM_FR_COXA",
+        "2": "GND"
+      },
+      "sheet": "pwm_front_head",
+      "notes": "Holds the connector PWM signal LOW when the PCA output is disabled or unpowered. The ground reference is provided through the external power wiring.",
+      "lcsc": "C60491",
+      "supplier_url": "https://www.lcsc.com/product-detail/C60491.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R144",
+      "value": "100",
+      "mpn": "RC0402FR-07100RL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "RAW_PWM_FR_FEMUR",
+        "2": "PWM_FR_FEMUR"
+      },
+      "sheet": "pwm_front_head",
+      "notes": "Source series termination, initially 100 ohms. Tune using oscilloscope measurements at the servo end of the cable.",
+      "lcsc": "C106232",
+      "supplier_url": "https://www.lcsc.com/product-detail/C106232.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R164",
+      "value": "100k",
+      "mpn": "RC0402FR-07100KL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "PWM_FR_FEMUR",
+        "2": "GND"
+      },
+      "sheet": "pwm_front_head",
+      "notes": "Holds the connector PWM signal LOW when the PCA output is disabled or unpowered. The ground reference is provided through the external power wiring.",
+      "lcsc": "C60491",
+      "supplier_url": "https://www.lcsc.com/product-detail/C60491.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R145",
+      "value": "100",
+      "mpn": "RC0402FR-07100RL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "RAW_PWM_FR_TIBIA",
+        "2": "PWM_FR_TIBIA"
+      },
+      "sheet": "pwm_front_head",
+      "notes": "Source series termination, initially 100 ohms. Tune using oscilloscope measurements at the servo end of the cable.",
+      "lcsc": "C106232",
+      "supplier_url": "https://www.lcsc.com/product-detail/C106232.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R165",
+      "value": "100k",
+      "mpn": "RC0402FR-07100KL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "PWM_FR_TIBIA",
+        "2": "GND"
+      },
+      "sheet": "pwm_front_head",
+      "notes": "Holds the connector PWM signal LOW when the PCA output is disabled or unpowered. The ground reference is provided through the external power wiring.",
+      "lcsc": "C60491",
+      "supplier_url": "https://www.lcsc.com/product-detail/C60491.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R152",
+      "value": "100",
+      "mpn": "RC0402FR-07100RL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "RAW_PWM_EAR_L",
+        "2": "PWM_EAR_L"
+      },
+      "sheet": "pwm_front_head",
+      "notes": "Source series termination, initially 100 ohms. Tune using oscilloscope measurements at the servo end of the cable.",
+      "lcsc": "C106232",
+      "supplier_url": "https://www.lcsc.com/product-detail/C106232.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R172",
+      "value": "100k",
+      "mpn": "RC0402FR-07100KL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "PWM_EAR_L",
+        "2": "GND"
+      },
+      "sheet": "pwm_front_head",
+      "notes": "Holds the connector PWM signal LOW when the PCA output is disabled or unpowered. The ground reference is provided through the external power wiring.",
+      "lcsc": "C60491",
+      "supplier_url": "https://www.lcsc.com/product-detail/C60491.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R153",
+      "value": "100",
+      "mpn": "RC0402FR-07100RL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "RAW_PWM_EAR_R",
+        "2": "PWM_EAR_R"
+      },
+      "sheet": "pwm_front_head",
+      "notes": "Source series termination, initially 100 ohms. Tune using oscilloscope measurements at the servo end of the cable.",
+      "lcsc": "C106232",
+      "supplier_url": "https://www.lcsc.com/product-detail/C106232.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R173",
+      "value": "100k",
+      "mpn": "RC0402FR-07100KL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "PWM_EAR_R",
+        "2": "GND"
+      },
+      "sheet": "pwm_front_head",
+      "notes": "Holds the connector PWM signal LOW when the PCA output is disabled or unpowered. The ground reference is provided through the external power wiring.",
+      "lcsc": "C60491",
+      "supplier_url": "https://www.lcsc.com/product-detail/C60491.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R154",
+      "value": "100",
+      "mpn": "RC0402FR-07100RL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "RAW_PWM_HEAD",
+        "2": "PWM_HEAD"
+      },
+      "sheet": "pwm_front_head",
+      "notes": "Source series termination, initially 100 ohms. Tune using oscilloscope measurements at the servo end of the cable.",
+      "lcsc": "C106232",
+      "supplier_url": "https://www.lcsc.com/product-detail/C106232.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R174",
+      "value": "100k",
+      "mpn": "RC0402FR-07100KL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "PWM_HEAD",
+        "2": "GND"
+      },
+      "sheet": "pwm_front_head",
+      "notes": "Holds the connector PWM signal LOW when the PCA output is disabled or unpowered. The ground reference is provided through the external power wiring.",
+      "lcsc": "C60491",
+      "supplier_url": "https://www.lcsc.com/product-detail/C60491.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R155",
+      "value": "100",
+      "mpn": "RC0402FR-07100RL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "RAW_PWM_NECK",
+        "2": "PWM_NECK"
+      },
+      "sheet": "pwm_front_head",
+      "notes": "Source series termination, initially 100 ohms. Tune using oscilloscope measurements at the servo end of the cable.",
+      "lcsc": "C106232",
+      "supplier_url": "https://www.lcsc.com/product-detail/C106232.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R175",
+      "value": "100k",
+      "mpn": "RC0402FR-07100KL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "PWM_NECK",
+        "2": "GND"
+      },
+      "sheet": "pwm_front_head",
+      "notes": "Holds the connector PWM signal LOW when the PCA output is disabled or unpowered. The ground reference is provided through the external power wiring.",
+      "lcsc": "C60491",
+      "supplier_url": "https://www.lcsc.com/product-detail/C60491.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "J2",
+      "value": "FRONT PWM ONLY",
+      "mpn": "SM06B-GHS-TB(LF)(SN)",
+      "manufacturer": "JST",
+      "symbol": "Connector_Generic:Conn_01x06",
+      "footprint": "Connector_JST:JST_GH_SM06B-GHS-TB_1x06-1MP_P1.25mm_Horizontal",
+      "pins": {
+        "1": "PWM_FL_COXA",
+        "2": "PWM_FL_FEMUR",
+        "3": "PWM_FL_TIBIA",
+        "4": "PWM_FR_COXA",
+        "5": "PWM_FR_FEMUR",
+        "6": "PWM_FR_TIBIA"
+      },
+      "sheet": "pwm_front_head",
+      "notes": "PWM signals only; this connector has no GND or 6 V servo-supply pins. An external common-ground connection is required. Use the pin 1 mark when assembling the harness.",
+      "lcsc": "C133065",
+      "supplier_url": "https://www.lcsc.com/product-detail/C133065.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "J3",
+      "value": "HEAD PWM ONLY",
+      "mpn": "SM04B-GHS-TB(LF)(SN)",
+      "manufacturer": "JST",
+      "symbol": "Connector_Generic:Conn_01x04",
+      "footprint": "Connector_JST:JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal",
+      "pins": {
+        "1": "PWM_EAR_L",
+        "2": "PWM_EAR_R",
+        "3": "PWM_HEAD",
+        "4": "PWM_NECK"
+      },
+      "sheet": "pwm_front_head",
+      "notes": "PWM signals only; this connector has no GND or 6 V servo-supply pins. An external common-ground connection is required. Use the pin 1 mark when assembling the harness.",
+      "lcsc": "C189895",
+      "supplier_url": "https://www.lcsc.com/product-detail/C189895.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R146",
+      "value": "100",
+      "mpn": "RC0402FR-07100RL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "RAW_PWM_RL_COXA",
+        "2": "PWM_RL_COXA"
+      },
+      "sheet": "pwm_rear",
+      "notes": "Source series termination, initially 100 ohms. Tune using oscilloscope measurements at the servo end of the cable.",
+      "lcsc": "C106232",
+      "supplier_url": "https://www.lcsc.com/product-detail/C106232.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R166",
+      "value": "100k",
+      "mpn": "RC0402FR-07100KL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "PWM_RL_COXA",
+        "2": "GND"
+      },
+      "sheet": "pwm_rear",
+      "notes": "Holds the connector PWM signal LOW when the PCA output is disabled or unpowered. The ground reference is provided through the external power wiring.",
+      "lcsc": "C60491",
+      "supplier_url": "https://www.lcsc.com/product-detail/C60491.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R147",
+      "value": "100",
+      "mpn": "RC0402FR-07100RL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "RAW_PWM_RL_FEMUR",
+        "2": "PWM_RL_FEMUR"
+      },
+      "sheet": "pwm_rear",
+      "notes": "Source series termination, initially 100 ohms. Tune using oscilloscope measurements at the servo end of the cable.",
+      "lcsc": "C106232",
+      "supplier_url": "https://www.lcsc.com/product-detail/C106232.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R167",
+      "value": "100k",
+      "mpn": "RC0402FR-07100KL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "PWM_RL_FEMUR",
+        "2": "GND"
+      },
+      "sheet": "pwm_rear",
+      "notes": "Holds the connector PWM signal LOW when the PCA output is disabled or unpowered. The ground reference is provided through the external power wiring.",
+      "lcsc": "C60491",
+      "supplier_url": "https://www.lcsc.com/product-detail/C60491.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R148",
+      "value": "100",
+      "mpn": "RC0402FR-07100RL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "RAW_PWM_RL_TIBIA",
+        "2": "PWM_RL_TIBIA"
+      },
+      "sheet": "pwm_rear",
+      "notes": "Source series termination, initially 100 ohms. Tune using oscilloscope measurements at the servo end of the cable.",
+      "lcsc": "C106232",
+      "supplier_url": "https://www.lcsc.com/product-detail/C106232.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R168",
+      "value": "100k",
+      "mpn": "RC0402FR-07100KL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "PWM_RL_TIBIA",
+        "2": "GND"
+      },
+      "sheet": "pwm_rear",
+      "notes": "Holds the connector PWM signal LOW when the PCA output is disabled or unpowered. The ground reference is provided through the external power wiring.",
+      "lcsc": "C60491",
+      "supplier_url": "https://www.lcsc.com/product-detail/C60491.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R149",
+      "value": "100",
+      "mpn": "RC0402FR-07100RL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "RAW_PWM_RR_COXA",
+        "2": "PWM_RR_COXA"
+      },
+      "sheet": "pwm_rear",
+      "notes": "Source series termination, initially 100 ohms. Tune using oscilloscope measurements at the servo end of the cable.",
+      "lcsc": "C106232",
+      "supplier_url": "https://www.lcsc.com/product-detail/C106232.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R169",
+      "value": "100k",
+      "mpn": "RC0402FR-07100KL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "PWM_RR_COXA",
+        "2": "GND"
+      },
+      "sheet": "pwm_rear",
+      "notes": "Holds the connector PWM signal LOW when the PCA output is disabled or unpowered. The ground reference is provided through the external power wiring.",
+      "lcsc": "C60491",
+      "supplier_url": "https://www.lcsc.com/product-detail/C60491.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R150",
+      "value": "100",
+      "mpn": "RC0402FR-07100RL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "RAW_PWM_RR_FEMUR",
+        "2": "PWM_RR_FEMUR"
+      },
+      "sheet": "pwm_rear",
+      "notes": "Source series termination, initially 100 ohms. Tune using oscilloscope measurements at the servo end of the cable.",
+      "lcsc": "C106232",
+      "supplier_url": "https://www.lcsc.com/product-detail/C106232.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R170",
+      "value": "100k",
+      "mpn": "RC0402FR-07100KL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "PWM_RR_FEMUR",
+        "2": "GND"
+      },
+      "sheet": "pwm_rear",
+      "notes": "Holds the connector PWM signal LOW when the PCA output is disabled or unpowered. The ground reference is provided through the external power wiring.",
+      "lcsc": "C60491",
+      "supplier_url": "https://www.lcsc.com/product-detail/C60491.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R151",
+      "value": "100",
+      "mpn": "RC0402FR-07100RL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "RAW_PWM_RR_TIBIA",
+        "2": "PWM_RR_TIBIA"
+      },
+      "sheet": "pwm_rear",
+      "notes": "Source series termination, initially 100 ohms. Tune using oscilloscope measurements at the servo end of the cable.",
+      "lcsc": "C106232",
+      "supplier_url": "https://www.lcsc.com/product-detail/C106232.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R171",
+      "value": "100k",
+      "mpn": "RC0402FR-07100KL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "PWM_RR_TIBIA",
+        "2": "GND"
+      },
+      "sheet": "pwm_rear",
+      "notes": "Holds the connector PWM signal LOW when the PCA output is disabled or unpowered. The ground reference is provided through the external power wiring.",
+      "lcsc": "C60491",
+      "supplier_url": "https://www.lcsc.com/product-detail/C60491.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R156",
+      "value": "100",
+      "mpn": "RC0402FR-07100RL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "RAW_PWM_TAIL",
+        "2": "PWM_TAIL"
+      },
+      "sheet": "pwm_rear",
+      "notes": "Source series termination, initially 100 ohms. Tune using oscilloscope measurements at the servo end of the cable.",
+      "lcsc": "C106232",
+      "supplier_url": "https://www.lcsc.com/product-detail/C106232.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R176",
+      "value": "100k",
+      "mpn": "RC0402FR-07100KL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "PWM_TAIL",
+        "2": "GND"
+      },
+      "sheet": "pwm_rear",
+      "notes": "Holds the connector PWM signal LOW when the PCA output is disabled or unpowered. The ground reference is provided through the external power wiring.",
+      "lcsc": "C60491",
+      "supplier_url": "https://www.lcsc.com/product-detail/C60491.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "J4",
+      "value": "REAR PWM ONLY",
+      "mpn": "SM07B-GHS-TB(LF)(SN)",
+      "manufacturer": "JST",
+      "symbol": "Connector_Generic:Conn_01x07",
+      "footprint": "Connector_JST:JST_GH_SM07B-GHS-TB_1x07-1MP_P1.25mm_Horizontal",
+      "pins": {
+        "1": "PWM_RL_COXA",
+        "2": "PWM_RL_FEMUR",
+        "3": "PWM_RL_TIBIA",
+        "4": "PWM_RR_COXA",
+        "5": "PWM_RR_FEMUR",
+        "6": "PWM_RR_TIBIA",
+        "7": "PWM_TAIL"
+      },
+      "sheet": "pwm_rear",
+      "notes": "PWM signals only; this connector has no GND or 6 V servo-supply pins. An external common-ground connection is required. Use the pin 1 mark when assembling the harness.",
+      "lcsc": "C495552",
+      "supplier_url": "https://www.lcsc.com/product-detail/C495552.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "U13",
+      "value": "BNO085",
+      "mpn": "BNO085",
+      "manufacturer": "CEVA",
+      "symbol": "RobotHAT:BNO085_SPI",
+      "footprint": "Package_LGA:LGA-28_5.2x3.8mm_P0.5mm",
+      "pins": {
+        "1": null,
+        "2": "GND",
+        "3": "IMU_3V3",
+        "4": "IMU_BOOT_N",
+        "5": "IMU_3V3",
+        "6": "IMU_WAKE",
+        "7": null,
+        "8": null,
+        "9": "IMU_CAP",
+        "10": "IMU_3V3",
+        "11": "IMU_RESET_N",
+        "12": null,
+        "13": null,
+        "14": "IMU_INT_N",
+        "15": "IMU_ENV_SCL",
+        "16": "IMU_ENV_SDA",
+        "17": "IMU_MOSI",
+        "18": "IMU_CS_N",
+        "19": "IMU_SCK",
+        "20": "IMU_MISO",
+        "21": null,
+        "22": null,
+        "23": null,
+        "24": null,
+        "25": "GND",
+        "26": "GND",
+        "27": null,
+        "28": "IMU_3V3"
+      },
+      "sheet": "imu",
+      "notes": "SPI mode 3, maximum 3 MHz. CLKSEL0 HIGH and CLKSEL1 LOW select the internal clock; the 32 kHz crystal is omitted. PS1 is HIGH. PS0 is HIGH during reset, then serves as WAKE. Mount near the robot body's center.",
+      "lcsc": "C5189642",
+      "supplier_url": "https://www.lcsc.com/product-detail/C5189642.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "FB1",
+      "value": "600ohm@100MHz",
+      "mpn": "BLM18AG601SN1D",
+      "manufacturer": "Murata",
+      "symbol": "Device:FerriteBead",
+      "footprint": "Inductor_SMD:L_0603_1608Metric",
+      "pins": {
+        "1": "3V3_PI",
+        "2": "IMU_3V3"
+      },
+      "sheet": "imu",
+      "notes": "Filtering only; the IMU remains in the Pi's voltage and power domain. Do not supply it from the local 3.3 V rail. Keep a continuous GND plane beneath the IMU.",
+      "lcsc": "C19330",
+      "supplier_url": "https://www.lcsc.com/product-detail/C19330.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C150",
+      "value": "100n",
+      "mpn": "GRM155R71C104KA88D",
+      "manufacturer": "Murata",
+      "symbol": "Device:C",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "pins": {
+        "1": "IMU_3V3",
+        "2": "GND"
+      },
+      "sheet": "imu",
+      "notes": "Place at BNO085 pin 3.",
+      "lcsc": "C71629",
+      "supplier_url": "https://www.lcsc.com/product-detail/C71629.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C151",
+      "value": "100n",
+      "mpn": "GRM155R71C104KA88D",
+      "manufacturer": "Murata",
+      "symbol": "Device:C",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "pins": {
+        "1": "IMU_3V3",
+        "2": "GND"
+      },
+      "sheet": "imu",
+      "notes": "Place at BNO085 pin 28.",
+      "lcsc": "C71629",
+      "supplier_url": "https://www.lcsc.com/product-detail/C71629.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C152",
+      "value": "100n",
+      "mpn": "GRM155R71C104KA88D",
+      "manufacturer": "Murata",
+      "symbol": "Device:C",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "pins": {
+        "1": "IMU_CAP",
+        "2": "GND"
+      },
+      "sheet": "imu",
+      "notes": "Decouples CAP (pin 9). Do not connect this pin to the 3.3 V supply.",
+      "lcsc": "C71629",
+      "supplier_url": "https://www.lcsc.com/product-detail/C71629.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C153",
+      "value": "4.7u",
+      "mpn": "GRM155R60J475ME47D",
+      "manufacturer": "Murata",
+      "symbol": "Device:C",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "pins": {
+        "1": "IMU_3V3",
+        "2": "GND"
+      },
+      "sheet": "imu",
+      "notes": "6.3V X5R 20%",
+      "lcsc": "C82453",
+      "supplier_url": "https://www.lcsc.com/product-detail/C82453.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R180",
+      "value": "10k",
+      "mpn": "RC0402FR-0710KL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "IMU_3V3",
+        "2": "IMU_BOOT_N"
+      },
+      "sheet": "imu",
+      "notes": "",
+      "lcsc": "C60490",
+      "supplier_url": "https://www.lcsc.com/product-detail/C60490.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R181",
+      "value": "4.7k",
+      "mpn": "RC0402FR-074K7L",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "IMU_3V3",
+        "2": "IMU_WAKE"
+      },
+      "sheet": "imu",
+      "notes": "",
+      "lcsc": "C105871",
+      "supplier_url": "https://www.lcsc.com/product-detail/C105871.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R182",
+      "value": "10k",
+      "mpn": "RC0402FR-0710KL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "IMU_3V3",
+        "2": "IMU_RESET_N"
+      },
+      "sheet": "imu",
+      "notes": "",
+      "lcsc": "C60490",
+      "supplier_url": "https://www.lcsc.com/product-detail/C60490.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R183",
+      "value": "10k",
+      "mpn": "RC0402FR-0710KL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "IMU_3V3",
+        "2": "IMU_CS_N"
+      },
+      "sheet": "imu",
+      "notes": "",
+      "lcsc": "C60490",
+      "supplier_url": "https://www.lcsc.com/product-detail/C60490.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R184",
+      "value": "10k",
+      "mpn": "RC0402FR-0710KL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "IMU_3V3",
+        "2": "IMU_INT_N"
+      },
+      "sheet": "imu",
+      "notes": "",
+      "lcsc": "C60490",
+      "supplier_url": "https://www.lcsc.com/product-detail/C60490.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "TP101",
+      "value": "IMU_BOOT",
+      "mpn": "PCB test point",
+      "manufacturer": "PCB",
+      "symbol": "Connector:TestPoint",
+      "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+      "pins": {
+        "1": "IMU_BOOT_N"
+      },
+      "sheet": "imu",
+      "notes": "Pull LOW only for CEVA DFU mode, not during normal boot.",
+      "exclude_bom": true,
+      "assembly": "testpoint"
+    },
+    {
+      "ref": "R185",
+      "value": "4.7k",
+      "mpn": "RC0402FR-074K7L",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "IMU_3V3",
+        "2": "IMU_ENV_SCL"
+      },
+      "sheet": "imu",
+      "lcsc": "C105871",
+      "notes": "BNO08x datasheet v1.17 note7: environment interface requires pullups even without external sensors.",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R186",
+      "value": "4.7k",
+      "mpn": "RC0402FR-074K7L",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "IMU_3V3",
+        "2": "IMU_ENV_SDA"
+      },
+      "sheet": "imu",
+      "lcsc": "C105871",
+      "notes": "BNO08x datasheet v1.17 note7: environment interface requires pullups even without external sensors.",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "J11",
+      "value": "BATTERY KELVIN SENSE",
+      "symbol": "Connector_Generic:Conn_01x03",
+      "footprint": "Connector_JST:JST_GH_SM03B-GHS-TB_1x03-1MP_P1.25mm_Horizontal",
+      "pins": {
+        "1": "SHUNT_PLUS",
+        "2": "SHUNT_MINUS",
+        "3": "VBAT_SENSE"
+      },
+      "mpn": "SM03B-GHS-TB(LF)(SN)",
+      "manufacturer": "JST",
+      "block": "battery",
+      "lcsc": "C514175",
+      "datasheet": "",
+      "note": "Pin1battery-sideKelvin+,pin2load-sideKelvin-,pin3batteryvoltage. Thin protectedsensewires only; shunt beforeallbranches. CommonGND is viaJ10.",
+      "dnp": false,
+      "sheet": "battery_monitor",
+      "notes": "Pin 1: battery-side Kelvin sense (+). Pin 2: load-side Kelvin sense (-). Pin 3: battery-voltage sense. Use protected, low-current sense wires only; the external shunt must precede all load branches. Common GND is provided through J10.",
+      "supplier_url": "https://www.lcsc.com/product-detail/C514175.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "U4",
+      "value": "INA229AIDGSR",
+      "symbol": "RobotHAT:INA229AIDGSR",
+      "footprint": "Package_SO:VSSOP-10_3x3mm_P0.5mm",
+      "pins": {
+        "1": "INA_CS_N",
+        "2": "INA_MOSI",
+        "3": "INA_ALERT_N",
+        "4": "INA_MISO",
+        "5": "INA_SCK",
+        "6": "3V3_LOGIC",
+        "7": "GND",
+        "8": "INA_VBUS",
+        "9": "INA_IN_N",
+        "10": "INA_IN_P"
+      },
+      "mpn": "INA229AIDGSR",
+      "manufacturer": "Texas Instruments",
+      "block": "battery",
+      "lcsc": "C2846803",
+      "datasheet": "https://www.ti.com/lit/ds/symlink/ina229.pdf",
+      "note": "SPItoRP2354A. Shuntresistance mustbeenteredandcalibrated; nominalsenseRexternalnotassumedfromINA219module.",
+      "dnp": false,
+      "sheet": "battery_monitor",
+      "notes": "SPI connection to RP2354A. Enter and calibrate the external shunt resistance; do not assume the resistor value used by an INA219 breakout module.",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R20",
+      "value": "10R 0.1%",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pins": {
+        "1": "SHUNT_PLUS",
+        "2": "INA_IN_P"
+      },
+      "mpn": "RT0603BRD0710RL",
+      "manufacturer": "Yageo",
+      "block": "battery",
+      "lcsc": "C861082",
+      "datasheet": "",
+      "note": "Matchedseriesfilterpair;100nFdifferential acrossinputs.",
+      "dnp": false,
+      "sheet": "battery_monitor",
+      "notes": "Matched series input-filter pair, with 100 nF connected differentially across the inputs.",
+      "supplier_url": "https://www.lcsc.com/product-detail/C861082.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R21",
+      "value": "10R 0.1%",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pins": {
+        "1": "SHUNT_MINUS",
+        "2": "INA_IN_N"
+      },
+      "mpn": "RT0603BRD0710RL",
+      "manufacturer": "Yageo",
+      "block": "battery",
+      "lcsc": "C861082",
+      "datasheet": "",
+      "note": "",
+      "dnp": false,
+      "sheet": "battery_monitor",
+      "notes": "",
+      "supplier_url": "https://www.lcsc.com/product-detail/C861082.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R22",
+      "value": "100R",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pins": {
+        "1": "VBAT_SENSE",
+        "2": "INA_VBUS"
+      },
+      "mpn": "RC0603FR-07100RL",
+      "manufacturer": "Yageo",
+      "block": "battery",
+      "lcsc": "C105588",
+      "datasheet": "",
+      "note": "",
+      "dnp": false,
+      "sheet": "battery_monitor",
+      "notes": "",
+      "supplier_url": "https://www.lcsc.com/product-detail/C105588.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C20",
+      "value": "100n 50V",
+      "symbol": "Device:C",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "pins": {
+        "1": "INA_IN_P",
+        "2": "INA_IN_N"
+      },
+      "mpn": "GRM188R71H104KA93D",
+      "manufacturer": "Murata",
+      "block": "battery",
+      "lcsc": "C77055",
+      "datasheet": "",
+      "note": "",
+      "dnp": false,
+      "sheet": "battery_monitor",
+      "notes": "",
+      "supplier_url": "https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_muRata-GRM188R71H104KA93D_C77055.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C21",
+      "value": "100n 50V",
+      "symbol": "Device:C",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "pins": {
+        "1": "INA_VBUS",
+        "2": "GND"
+      },
+      "mpn": "GRM188R71H104KA93D",
+      "manufacturer": "Murata",
+      "block": "battery",
+      "lcsc": "C77055",
+      "datasheet": "",
+      "note": "",
+      "dnp": false,
+      "sheet": "battery_monitor",
+      "notes": "",
+      "supplier_url": "https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_muRata-GRM188R71H104KA93D_C77055.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C22",
+      "value": "100n 50V",
+      "symbol": "Device:C",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "pins": {
+        "1": "3V3_LOGIC",
+        "2": "GND"
+      },
+      "mpn": "GRM188R71H104KA93D",
+      "manufacturer": "Murata",
+      "block": "battery",
+      "lcsc": "C77055",
+      "datasheet": "",
+      "note": "",
+      "dnp": false,
+      "sheet": "battery_monitor",
+      "notes": "",
+      "supplier_url": "https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_muRata-GRM188R71H104KA93D_C77055.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C23",
+      "value": "1u 10V",
+      "symbol": "Device:C",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "pins": {
+        "1": "3V3_LOGIC",
+        "2": "GND"
+      },
+      "mpn": "GRM188R71A105KA61D",
+      "manufacturer": "Murata",
+      "block": "battery",
+      "lcsc": "C97888",
+      "datasheet": "",
+      "note": "",
+      "dnp": false,
+      "sheet": "battery_monitor",
+      "notes": "",
+      "supplier_url": "https://www.lcsc.com/de/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_muRata_GRM188R71A105KA61D_1uF-105-10-10V_C97888.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R23",
+      "value": "10k",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pins": {
+        "1": "3V3_LOGIC",
+        "2": "INA_CS_N"
+      },
+      "mpn": "RC0603FR-0710KL",
+      "manufacturer": "Yageo",
+      "block": "battery",
+      "lcsc": "C98220",
+      "datasheet": "",
+      "note": "",
+      "dnp": false,
+      "sheet": "battery_monitor",
+      "notes": "",
+      "supplier_url": "https://www.lcsc.com/product-detail/C98220.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R24",
+      "value": "10k",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pins": {
+        "1": "3V3_LOGIC",
+        "2": "INA_ALERT_N"
+      },
+      "mpn": "RC0603FR-0710KL",
+      "manufacturer": "Yageo",
+      "block": "battery",
+      "lcsc": "C98220",
+      "datasheet": "",
+      "note": "",
+      "dnp": false,
+      "sheet": "battery_monitor",
+      "notes": "",
+      "supplier_url": "https://www.lcsc.com/product-detail/C98220.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "U5",
+      "value": "MAX98357AETE+T",
+      "symbol": "RobotHAT:MAX98357AETE",
+      "footprint": "Package_DFN_QFN:TQFN-16-1EP_3x3mm_P0.5mm_EP1.23x1.23mm",
+      "pins": {
+        "1": "AMP_DIN",
+        "2": null,
+        "3": "GND",
+        "4": "AMP_SD_MODE",
+        "5": null,
+        "6": null,
+        "7": "5V_SYS",
+        "8": "5V_SYS",
+        "9": "AMP_OUT_P",
+        "10": "AMP_OUT_N",
+        "11": "GND",
+        "12": null,
+        "13": null,
+        "14": "AMP_LRCLK",
+        "15": "GND",
+        "16": "AMP_BCLK",
+        "17": "GND"
+      },
+      "mpn": "MAX98357AETE+T",
+      "manufacturer": "Analog Devices",
+      "block": "audio",
+      "lcsc": "C910544",
+      "datasheet": "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX98357A-MAX98357B.pdf",
+      "note": "Pin2NC deliberately selects9dBgain. NC5/6/12/13mustremainunconnected. EP17 grounded. SDhighselectsleftaudiochannel;mixmono insoftware.",
+      "dnp": false,
+      "sheet": "audio",
+      "notes": "Leaving pin 2 unconnected selects 9 dB gain. NC pins 5, 6, 12, and 13 must remain unconnected. Ground exposed pad 17. SD HIGH selects the left audio channel; perform the mono mix in host software.",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R30",
+      "value": "33R",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pins": {
+        "1": "I2S_DOUT",
+        "2": "AMP_DIN"
+      },
+      "mpn": "RC0603FR-0733RL",
+      "manufacturer": "Yageo",
+      "block": "audio",
+      "lcsc": "C108661",
+      "datasheet": "",
+      "note": "Source-termination ideallyatPiheader; tunevaluesfromscope.",
+      "dnp": false,
+      "sheet": "audio",
+      "notes": "Place source termination near the Pi header where possible. Tune resistance using oscilloscope measurements.",
+      "supplier_url": "https://www.lcsc.com/product-detail/Chip-Resistor-Surface-Mount_YAGEO-RC0603FR-0733RL_C108661.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R31",
+      "value": "33R",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pins": {
+        "1": "I2S_LRCLK",
+        "2": "AMP_LRCLK"
+      },
+      "mpn": "RC0603FR-0733RL",
+      "manufacturer": "Yageo",
+      "block": "audio",
+      "lcsc": "C108661",
+      "datasheet": "",
+      "note": "",
+      "dnp": false,
+      "sheet": "audio",
+      "notes": "",
+      "supplier_url": "https://www.lcsc.com/product-detail/Chip-Resistor-Surface-Mount_YAGEO-RC0603FR-0733RL_C108661.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R32",
+      "value": "33R",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pins": {
+        "1": "I2S_BCLK",
+        "2": "AMP_BCLK"
+      },
+      "mpn": "RC0603FR-0733RL",
+      "manufacturer": "Yageo",
+      "block": "audio",
+      "lcsc": "C108661",
+      "datasheet": "",
+      "note": "",
+      "dnp": false,
+      "sheet": "audio",
+      "notes": "",
+      "supplier_url": "https://www.lcsc.com/product-detail/Chip-Resistor-Surface-Mount_YAGEO-RC0603FR-0733RL_C108661.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R33",
+      "value": "2k",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0603_1608Metric",
+      "pins": {
+        "1": "AMP_SD",
+        "2": "AMP_SD_MODE"
+      },
+      "mpn": "RC0603FR-072KL",
+      "manufacturer": "Yageo",
+      "block": "audio",
+      "lcsc": "C105576",
+      "datasheet": "",
+      "note": "ADIrecommends~2kforpush-pullSD_MODE; internal100kpulldown ensuresdisabledwithoutPi. No5Vpullup.",
+      "dnp": false,
+      "sheet": "audio",
+      "notes": "Analog Devices recommends approximately 2 kohms for push-pull SD_MODE control. The internal 100 kohm pulldown keeps the amplifier disabled without the Pi. Do not add a 5 V pullup.",
+      "supplier_url": "https://www.lcsc.com/product-detail/Chip-Resistor-Surface-Mount_2KR-2001-1_C105576.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C30",
+      "value": "10u 10V X7R",
+      "symbol": "Device:C",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "pins": {
+        "1": "5V_SYS",
+        "2": "GND"
+      },
+      "mpn": "GRM21BR71A106KE51L",
+      "manufacturer": "Murata",
+      "block": "audio",
+      "lcsc": "C86038",
+      "datasheet": "",
+      "note": "",
+      "dnp": false,
+      "sheet": "audio",
+      "notes": "",
+      "supplier_url": "https://www.lcsc.com/product-detail/C86038.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C31",
+      "value": "100n 50V",
+      "symbol": "Device:C",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "pins": {
+        "1": "5V_SYS",
+        "2": "GND"
+      },
+      "mpn": "GRM188R71H104KA93D",
+      "manufacturer": "Murata",
+      "block": "audio",
+      "lcsc": "C77055",
+      "datasheet": "",
+      "note": "",
+      "dnp": false,
+      "sheet": "audio",
+      "notes": "",
+      "supplier_url": "https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_muRata-GRM188R71H104KA93D_C77055.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "L2",
+      "value": "220R@100MHz 2A",
+      "symbol": "Device:FerriteBead",
+      "footprint": "Inductor_SMD:L_0805_2012Metric",
+      "pins": {
+        "1": "AMP_OUT_P",
+        "2": "SPK_P"
+      },
+      "mpn": "BLM21PG221SN1D",
+      "manufacturer": "Murata",
+      "block": "audio",
+      "lcsc": "C85840",
+      "datasheet": "",
+      "note": "SpeakerEMIfilter; current/impedancecheckwithactualcable. KeepP/Nroutestogether.",
+      "dnp": false,
+      "sheet": "audio",
+      "notes": "Speaker EMI filter. Check current and impedance with the actual speaker cable. Route the positive and negative speaker outputs together.",
+      "supplier_url": "https://www.lcsc.com/product-detail/C85840.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "L3",
+      "value": "220R@100MHz 2A",
+      "symbol": "Device:FerriteBead",
+      "footprint": "Inductor_SMD:L_0805_2012Metric",
+      "pins": {
+        "1": "AMP_OUT_N",
+        "2": "SPK_N"
+      },
+      "mpn": "BLM21PG221SN1D",
+      "manufacturer": "Murata",
+      "block": "audio",
+      "lcsc": "C85840",
+      "datasheet": "",
+      "note": "",
+      "dnp": false,
+      "sheet": "audio",
+      "notes": "",
+      "supplier_url": "https://www.lcsc.com/product-detail/C85840.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "J12",
+      "value": "SPEAKER BTL",
+      "symbol": "Connector_Generic:Conn_01x02",
+      "footprint": "Connector_JST:JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal",
+      "pins": {
+        "1": "SPK_P",
+        "2": "SPK_N"
+      },
+      "mpn": "S2B-PH-SM4-TB(LF)(SN)",
+      "manufacturer": "JST",
+      "block": "audio",
+      "lcsc": "C295747",
+      "datasheet": "",
+      "note": "4ohm or8ohm passive speaker, validatepower rating. Pin2isNOTGND. Use24AWGpairforratedPH2Aconnectorconditions.",
+      "dnp": false,
+      "sheet": "audio",
+      "notes": "For a 4 ohm or 8 ohm passive speaker; validate its power rating. Pin 2 is not GND. Use a 24 AWG pair for the PH connector's rated 2 A conditions.",
+      "supplier_url": "https://www.lcsc.com/product-detail/Wire-To-Board-Connector_JST-S2B-PH-SM4-TB-LF-SN_C295747.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "U14",
+      "value": "24LC32A",
+      "mpn": "24LC32A-I/SN",
+      "manufacturer": "Microchip",
+      "symbol": "Memory_EEPROM:24LC32",
+      "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+      "pins": {
+        "1": "GND",
+        "2": "GND",
+        "3": "GND",
+        "4": "GND",
+        "5": "ID_SD",
+        "6": "ID_SC",
+        "7": "EEPROM_WP",
+        "8": "3V3_PI"
+      },
+      "sheet": "pi_interface",
+      "notes": "Address 0x50. Do not use the 0x52 power-only class because this board uses GPIO. Program the EEPROM separately before claiming HAT+ compliance.",
+      "lcsc": "C511262",
+      "supplier_url": "https://www.lcsc.com/product-detail/C511262.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R190",
+      "value": "3.9k",
+      "mpn": "RC0402FR-073K9L",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "3V3_PI",
+        "2": "ID_SD"
+      },
+      "sheet": "pi_interface",
+      "notes": "",
+      "lcsc": "C131467",
+      "supplier_url": "https://www.lcsc.com/product-detail/C131467.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R191",
+      "value": "3.9k",
+      "mpn": "RC0402FR-073K9L",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "3V3_PI",
+        "2": "ID_SC"
+      },
+      "sheet": "pi_interface",
+      "notes": "",
+      "lcsc": "C131467",
+      "supplier_url": "https://www.lcsc.com/product-detail/C131467.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "R192",
+      "value": "1k",
+      "mpn": "RC0402FR-071KL",
+      "manufacturer": "Yageo",
+      "symbol": "Device:R",
+      "footprint": "Resistor_SMD:R_0402_1005Metric",
+      "pins": {
+        "1": "3V3_PI",
+        "2": "EEPROM_WP"
+      },
+      "sheet": "pi_interface",
+      "notes": "",
+      "lcsc": "C106235",
+      "supplier_url": "https://www.lcsc.com/product-detail/C106235.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C160",
+      "value": "100n",
+      "mpn": "GRM155R71C104KA88D",
+      "manufacturer": "Murata",
+      "symbol": "Device:C",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "pins": {
+        "1": "3V3_PI",
+        "2": "GND"
+      },
+      "sheet": "pi_interface",
+      "notes": "16V X7R 10%",
+      "lcsc": "C71629",
+      "supplier_url": "https://www.lcsc.com/product-detail/C71629.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "TP102",
+      "value": "EEPROM_WP",
+      "mpn": "PCB test point",
+      "manufacturer": "PCB",
+      "symbol": "Connector:TestPoint",
+      "footprint": "TestPoint:TestPoint_Pad_D1.0mm",
+      "pins": {
+        "1": "EEPROM_WP"
+      },
+      "sheet": "pi_interface",
+      "notes": "WP is pulled HIGH. Ground this test point during EEPROM programming.",
+      "exclude_bom": true,
+      "assembly": "testpoint"
+    },
+    {
+      "ref": "U16",
+      "value": "TPS22919",
+      "mpn": "TPS22919DCKR",
+      "manufacturer": "Texas Instruments",
+      "symbol": "RobotHAT:TPS22919DCK",
+      "footprint": "Package_TO_SOT_SMD:SOT-363_SC-70-6",
+      "pins": {
+        "1": "3V3_LOGIC",
+        "2": "GND",
+        "3": "3V3_PI",
+        "4": null,
+        "5": "OLED_3V3",
+        "6": "OLED_3V3"
+      },
+      "sheet": "pi_interface",
+      "notes": "Supplies the OLEDs from local 3.3 V only while Pi 3.3 V is present. QOD connects directly to VOUT to discharge the output in standby. OLED modules must support both 3.3 V power and 3.3 V logic.",
+      "lcsc": "C2149796",
+      "supplier_url": "https://www.lcsc.com/product-detail/C2149796.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C161",
+      "value": "1u",
+      "mpn": "GRM155R61A105KE15D",
+      "manufacturer": "Murata",
+      "symbol": "Device:C",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "pins": {
+        "1": "3V3_LOGIC",
+        "2": "GND"
+      },
+      "sheet": "pi_interface",
+      "notes": "10V X5R 10%",
+      "lcsc": "C76999",
+      "supplier_url": "https://www.lcsc.com/product-detail/C76999.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "C162",
+      "value": "1u",
+      "mpn": "GRM155R61A105KE15D",
+      "manufacturer": "Murata",
+      "symbol": "Device:C",
+      "footprint": "Capacitor_SMD:C_0402_1005Metric",
+      "pins": {
+        "1": "OLED_3V3",
+        "2": "GND"
+      },
+      "sheet": "pi_interface",
+      "notes": "10V X5R 10%",
+      "lcsc": "C76999",
+      "supplier_url": "https://www.lcsc.com/product-detail/C76999.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "J5",
+      "value": "FACE OLED SPI",
+      "mpn": "BM07B-GHS-TBT(LF)(SN)",
+      "manufacturer": "JST",
+      "symbol": "Connector_Generic:Conn_01x07",
+      "footprint": "Connector_JST:JST_GH_BM07B-GHS-TBT_1x07-1MP_P1.25mm_Vertical",
+      "pins": {
+        "1": "GND",
+        "2": "OLED_3V3",
+        "3": "OLED_SCK",
+        "4": "OLED_MOSI",
+        "5": "OLED_FACE_RST_N",
+        "6": "OLED_FACE_DC",
+        "7": "OLED_FACE_CS_N"
+      },
+      "sheet": "pi_interface",
+      "notes": "Verify the proposed harness pin order against the actual OLED module before manufacture. VCC is 3.3 V only. The top-entry vertical connector avoids HAT-header and cable-access conflicts.",
+      "lcsc": "C5305068",
+      "supplier_url": "https://www.lcsc.com/product-detail/C5305068.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "J6",
+      "value": "STATUS OLED SPI",
+      "mpn": "BM07B-GHS-TBT(LF)(SN)",
+      "manufacturer": "JST",
+      "symbol": "Connector_Generic:Conn_01x07",
+      "footprint": "Connector_JST:JST_GH_BM07B-GHS-TBT_1x07-1MP_P1.25mm_Vertical",
+      "pins": {
+        "1": "GND",
+        "2": "OLED_3V3",
+        "3": "OLED_SCK",
+        "4": "OLED_MOSI",
+        "5": "OLED_STATUS_RST_N",
+        "6": "OLED_STATUS_DC",
+        "7": "OLED_STATUS_CS_N"
+      },
+      "sheet": "pi_interface",
+      "notes": "Verify the proposed harness pin order against the actual OLED module before manufacture. VCC is 3.3 V only. The top-entry vertical connector avoids HAT-header and cable-access conflicts.",
+      "lcsc": "C5305068",
+      "supplier_url": "https://www.lcsc.com/product-detail/C5305068.html",
+      "assembly": "top_smt"
+    },
+    {
+      "ref": "J1",
+      "value": "Raspberry Pi5 40pin HAT",
+      "mpn": "PRT-16764",
+      "manufacturer": "SparkFun / 4UCON",
+      "symbol": "Connector_Generic:Conn_02x20_Odd_Even",
+      "footprint": "RobotHAT:PinSocket_2x20_P2.54mm_PRT16764",
+      "pins": {
+        "1": "3V3_PI",
+        "2": "5V_SYS",
+        "3": null,
+        "4": "5V_SYS",
+        "5": null,
+        "6": "GND",
+        "7": "PI_UART_TX",
+        "8": "IMU_MOSI",
+        "9": "GND",
+        "10": "IMU_SCK",
+        "11": "IMU_WAKE",
+        "12": "I2S_BCLK",
+        "13": null,
+        "14": "GND",
+        "15": "OLED_FACE_DC",
+        "16": "OLED_FACE_RST_N",
+        "17": "3V3_PI",
+        "18": "OLED_STATUS_DC",
+        "19": "OLED_MOSI",
+        "20": "GND",
+        "21": null,
+        "22": "OLED_STATUS_RST_N",
+        "23": "OLED_SCK",
+        "24": "OLED_FACE_CS_N",
+        "25": "GND",
+        "26": "OLED_STATUS_CS_N",
+        "27": "ID_SD",
+        "28": "ID_SC",
+        "29": "PI_UART_RX",
+        "30": "GND",
+        "31": "IMU_INT_N",
+        "32": "IMU_CS_N",
+        "33": "IMU_MISO",
+        "34": "GND",
+        "35": "I2S_LRCLK",
+        "36": "IMU_RESET_N",
+        "37": "AMP_SD",
+        "38": null,
+        "39": "GND",
+        "40": "I2S_DOUT"
+      },
+      "sheet": "pi_interface",
+      "notes": "13.50 mm socket body; 9.80 mm solder tails. Fit manually on the underside. Verify mating engagement with 16 mm spacers and trim the solder tails. Datasheet drill diameter: 1.02 mm. Contact rating: 3 A per contact.",
+      "assembly": "hand",
+      "lcsc": "C3321474"
+    },
+    {
+      "ref": "#FLG001",
+      "value": "PWR_FLAG",
+      "symbol": "power:PWR_FLAG",
+      "footprint": "",
+      "pins": {
+        "1": "1V1_MCU"
+      },
+      "sheet": "mcu_core",
+      "assembly": "not_fitted",
+      "notes": "ERC supply-source assertion: external power or rail downstream of a passive element."
+    },
+    {
+      "ref": "#FLG003",
+      "value": "PWR_FLAG",
+      "symbol": "power:PWR_FLAG",
+      "footprint": "",
+      "pins": {
+        "1": "3V3_PI"
+      },
+      "sheet": "mcu_service",
+      "assembly": "not_fitted",
+      "notes": "ERC supply-source assertion: external power or rail downstream of a passive element."
+    },
+    {
+      "ref": "#FLG004",
+      "value": "PWR_FLAG",
+      "symbol": "power:PWR_FLAG",
+      "footprint": "",
+      "pins": {
+        "1": "5V_RAW"
+      },
+      "sheet": "power_distribution",
+      "assembly": "not_fitted",
+      "notes": "ERC supply-source assertion: external power or rail downstream of a passive element."
+    },
+    {
+      "ref": "#FLG005",
+      "value": "PWR_FLAG",
+      "symbol": "power:PWR_FLAG",
+      "footprint": "",
+      "pins": {
+        "1": "5V_SYS"
+      },
+      "sheet": "power_distribution",
+      "assembly": "not_fitted",
+      "notes": "ERC supply-source assertion: external power or rail downstream of a passive element."
+    },
+    {
+      "ref": "#FLG006",
+      "value": "PWR_FLAG",
+      "symbol": "power:PWR_FLAG",
+      "footprint": "",
+      "pins": {
+        "1": "AGND_BUCK"
+      },
+      "sheet": "buck_converter",
+      "assembly": "not_fitted",
+      "notes": "ERC supply-source assertion: external power or rail downstream of a passive element."
+    },
+    {
+      "ref": "#FLG007",
+      "value": "PWR_FLAG",
+      "symbol": "power:PWR_FLAG",
+      "footprint": "",
+      "pins": {
+        "1": "BAT_PROT"
+      },
+      "sheet": "buck_converter",
+      "assembly": "not_fitted",
+      "notes": "ERC supply-source assertion: external power or rail downstream of a passive element."
+    },
+    {
+      "ref": "#FLG008",
+      "value": "PWR_FLAG",
+      "symbol": "power:PWR_FLAG",
+      "footprint": "",
+      "pins": {
+        "1": "GND"
+      },
+      "sheet": "buck_converter",
+      "assembly": "not_fitted",
+      "notes": "ERC supply-source assertion: external power or rail downstream of a passive element."
+    },
+    {
+      "ref": "#FLG009",
+      "value": "PWR_FLAG",
+      "symbol": "power:PWR_FLAG",
+      "footprint": "",
+      "pins": {
+        "1": "IMU_3V3"
+      },
+      "sheet": "imu",
+      "assembly": "not_fitted",
+      "notes": "ERC supply-source assertion: external power or rail downstream of a passive element."
+    },
+    {
+      "ref": "#FLG010",
+      "value": "PWR_FLAG",
+      "symbol": "power:PWR_FLAG",
+      "footprint": "",
+      "pins": {
+        "1": "MCU_VREG_AVDD"
+      },
+      "sheet": "mcu_core",
+      "assembly": "not_fitted",
+      "notes": "ERC supply-source assertion: external power or rail downstream of a passive element."
+    }
+  ],
+  "sources": [
+    "https://www.ti.com/lit/ds/symlink/tps56837.pdf",
+    "https://www.ti.com/lit/ug/slvuce1a/slvuce1a.pdf",
+    "https://www.ti.com/lit/ds/symlink/lm74700-q1.pdf",
+    "https://www.ti.com/lit/ds/symlink/tlv767.pdf",
+    "https://www.ti.com/lit/ds/symlink/ina229.pdf",
+    "https://www.analog.com/media/en/technical-documentation/data-sheets/MAX98357A-MAX98357B.pdf",
+    "https://mds.analog.com/api/public/content/90-0031.pdf",
+    "https://www.aosmd.com/sites/default/files/res/datasheets/AOSP36326C.pdf",
+    "https://www.aosmd.com/sites/default/files/res/datasheets/AO4407A.pdf",
+    "https://www.coilcraft.com/en-us/products/power/shielded-inductors/molded-inductor/xal/xal7030/xal7030-472/",
+    {
+      "title": "Raspberry Pi hardware design with RP2350 Release3Aug2026",
+      "url": "https://pip-assets.raspberrypi.com/categories/1214-rp2350/documents/RP-008280-DS-2-hardware-design-with-rp2350.pdf"
+    },
+    {
+      "title": "Raspberry Pi RP2350 datasheet",
+      "url": "https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf"
+    },
+    {
+      "title": "CEVA BNO08x datasheetv1.17",
+      "url": "https://www.ceva-ip.com/wp-content/uploads/BNO080_085-Datasheet.pdf"
+    },
+    {
+      "title": "TI TXU0202",
+      "url": "https://www.ti.com/lit/ds/symlink/txu0202.pdf"
+    },
+    {
+      "title": "TI TPS22919",
+      "url": "https://www.ti.com/lit/ds/symlink/tps22919.pdf"
+    },
+    {
+      "title": "Raspberry Pi firmwareoverlays",
+      "url": "https://github.com/raspberrypi/firmware/blob/master/boot/overlays/README"
+    },
+    {
+      "title": "NXP PCA9685",
+      "url": "https://www.nxp.com/docs/en/data-sheet/PCA9685.pdf"
+    },
+    {
+      "title": "Raspberry Pi HAT+",
+      "url": "https://datasheets.raspberrypi.com/hat/hat-plus-specification.pdf"
+    },
+    {
+      "title": "ST USBLC6-2",
+      "url": "https://www.st.com/resource/en/datasheet/usblc6-2.pdf"
+    },
+    {
+      "title": "Microchip24LC32A wholearraywriteprotect",
+      "url": "https://www.microchip.com/en-us/product/24LC32A"
+    },
+    {
+      "url": "https://www.lcsc.com/product-detail/C105872.html",
+      "purpose": "Yageo RC0402FR-075K1L 5.1 kohm identity and LCSC mapping"
+    },
+    {
+      "url": "https://www.lcsc.com/product-detail/C105871.html",
+      "purpose": "Yageo RC0402FR-074K7L 4.7 kohm identity and LCSC mapping"
+    },
+    {
+      "url": "https://www.lcsc.com/product-detail/C125094.html",
+      "purpose": "Lite-On LTST-C190KGKT green LED identity and LCSC mapping"
+    }
+  ]
+}

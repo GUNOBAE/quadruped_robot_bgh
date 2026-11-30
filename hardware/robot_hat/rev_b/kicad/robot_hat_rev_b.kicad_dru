@@ -1,0 +1,9 @@
+(version 1)
+
+# Preserve Raspberry Pi RP2350A Minimal R4 feedback and USB geometry.
+# Measured minimum 0.1265 mm; only this pad-to-track pair permits 0.12 mm.
+# Hard board minimum must be 0.12 mm; Default netclass stays 0.15 mm.
+(rule "RP2354 reference C100 to feedback"
+  (layer "F.Cu")
+  (condition "(A.Type == 'Pad' && A.Reference == 'C100' && A.NetName == '3V3_LOGIC' && B.Type == 'Track' && B.NetName == '1V1_MCU') || (B.Type == 'Pad' && B.Reference == 'C100' && B.NetName == '3V3_LOGIC' && A.Type == 'Track' && A.NetName == '1V1_MCU')")
+  (constraint clearance (min 0.12mm)))

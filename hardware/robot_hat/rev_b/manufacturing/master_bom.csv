@@ -1,0 +1,175 @@
+Reference,Value,Manufacturer,MPN,LCSC,Footprint,Assembly,Notes
+C1,10u 35V X7R,Murata,GRM32ER7YA106KA12L,C97973,Capacitor_SMD:C_1210_3225Metric,top_smt,
+C2,10u 35V X7R,Murata,GRM32ER7YA106KA12L,C97973,Capacitor_SMD:C_1210_3225Metric,top_smt,
+C3,100n 50V,Murata,GRM188R71H104KA93D,C77055,Capacitor_SMD:C_0603_1608Metric,top_smt,"Place directly across U1 VIN/PGND, lowest possible loop area."
+C5,10n 50V,Murata,GRM188R71H103KA01D,C77053,Capacitor_SMD:C_0603_1608Metric,top_smt,
+C6,47n 50V,Murata,GRM188R71H473KA61D,C86027,Capacitor_SMD:C_0603_1608Metric,top_smt,
+C7,100n 50V,Murata,GRM188R71H104KA93D,C77055,Capacitor_SMD:C_0603_1608Metric,top_smt,Bootstrap cap; do not connect either pin to GND.
+C8,22u 25V X7R,Murata,GRM32ER71E226KE15L,C21397,Capacitor_SMD:C_1210_3225Metric,top_smt,
+C9,22u 25V X7R,Murata,GRM32ER71E226KE15L,C21397,Capacitor_SMD:C_1210_3225Metric,top_smt,
+C10,150p 50V C0G,Murata,GRM1885C1H151JA01D,C85975,Capacitor_SMD:C_0603_1608Metric,top_smt,Reference-derived feedforward value; validate loop/loadstep with complete Pi+HAT capacitance.
+C11,100n 50V,Murata,GRM188R71H104KA93D,C77055,Capacitor_SMD:C_0603_1608Metric,top_smt,"Charge-pump capacitor connects between VCAP and ANODE, not GND."
+C12,100n 50V,Murata,GRM188R71H104KA93D,C77055,Capacitor_SMD:C_0603_1608Metric,top_smt,
+C13,100n 50V,Murata,GRM188R71H104KA93D,C77055,Capacitor_SMD:C_0603_1608Metric,top_smt,
+C14,22u 25V X7R,Murata,GRM32ER71E226KE15L,C21397,Capacitor_SMD:C_1210_3225Metric,top_smt,
+C15,4.7u 10V X7R,Murata,GRM188Z71A475KE15D,C913474,Capacitor_SMD:C_0603_1608Metric,top_smt,TLV767 minimum effective Cout is 0.5uF. Verify manufacturer DC-bias/temp curve and 300mA loadstep for this 4.7uF nominal part.
+C16,4.7u 10V X7R,Murata,GRM188Z71A475KE15D,C913474,Capacitor_SMD:C_0603_1608Metric,top_smt,TLV767 minimum effective Cout is 0.5uF. Verify manufacturer DC-bias/temp curve and 300mA loadstep for this 4.7uF nominal part.
+C20,100n 50V,Murata,GRM188R71H104KA93D,C77055,Capacitor_SMD:C_0603_1608Metric,top_smt,
+C21,100n 50V,Murata,GRM188R71H104KA93D,C77055,Capacitor_SMD:C_0603_1608Metric,top_smt,
+C22,100n 50V,Murata,GRM188R71H104KA93D,C77055,Capacitor_SMD:C_0603_1608Metric,top_smt,
+C23,1u 10V,Murata,GRM188R71A105KA61D,C97888,Capacitor_SMD:C_0603_1608Metric,top_smt,
+C30,10u 10V X7R,Murata,GRM21BR71A106KE51L,C86038,Capacitor_SMD:C_0805_2012Metric,top_smt,
+C31,100n 50V,Murata,GRM188R71H104KA93D,C77055,Capacitor_SMD:C_0603_1608Metric,top_smt,
+C100,4.7u,Murata,GRM155R60J475ME47D,C82453,RobotHAT:generic_capc1005x50_wide,top_smt,"MCU VREG_VIN, preserve R4 placement/polarity"
+C101,4.7u,Murata,GRM155R60J475ME47D,C82453,RobotHAT:generic_capc1005x50_wide,top_smt,"MCU core regulator output, preserve R4 placement"
+C102,4.7u,Murata,GRM155R60J475ME47D,C82453,RobotHAT:generic_capc1005x50,top_smt,6.3V X5R 20%
+C103,100n,Murata,GRM155R71C104KA88D,C71629,RobotHAT:generic_capc1005x50,top_smt,16V X7R 10%
+C104,100n,Murata,GRM155R71C104KA88D,C71629,RobotHAT:generic_capc1005x50,top_smt,16V X7R 10%
+C105,100n,Murata,GRM155R71C104KA88D,C71629,RobotHAT:generic_capc1005x50,top_smt,16V X7R 10%
+C106,100n,Murata,GRM155R71C104KA88D,C71629,RobotHAT:generic_capc1005x50,top_smt,16V X7R 10%
+C107,100n,Murata,GRM155R71C104KA88D,C71629,RobotHAT:generic_capc1005x50,top_smt,16V X7R 10%
+C108,100n,Murata,GRM155R71C104KA88D,C71629,RobotHAT:generic_capc1005x50,top_smt,16V X7R 10%
+C109,100n,Murata,GRM155R71C104KA88D,C71629,RobotHAT:generic_capc1005x50,top_smt,16V X7R 10%
+C110,100n,Murata,GRM155R71C104KA88D,C71629,RobotHAT:generic_capc1005x50,top_smt,16V X7R 10%
+C111,100n,Murata,GRM155R71C104KA88D,C71629,RobotHAT:generic_capc1005x50,top_smt,16V X7R 10%
+C112,100n,Murata,GRM155R71C104KA88D,C71629,RobotHAT:generic_capc1005x50,top_smt,16V X7R 10%
+C113,15p,Murata,GRM1555C1H150JA01D,C76950,RobotHAT:generic_capc1005x50,top_smt,50V C0G 5%
+C114,15p,Murata,GRM1555C1H150JA01D,C76950,RobotHAT:generic_capc1005x50,top_smt,50V C0G 5%
+C115,10u,Murata,GRM188R61A106KE69D,C77044,Capacitor_SMD:C_0603_1608Metric,top_smt,10V X5R 10%
+C116,100n,Murata,GRM155R71C104KA88D,C71629,Capacitor_SMD:C_0402_1005Metric,top_smt,16V X7R 10%
+C117,100n,Murata,GRM155R71C104KA88D,C71629,Capacitor_SMD:C_0402_1005Metric,top_smt,16V X7R 10%
+C118,100n,Murata,GRM155R71C104KA88D,C71629,Capacitor_SMD:C_0402_1005Metric,top_smt,USB VBUS sensing and ESD rail only. Do not connect to 5V_SYS.
+C130,100n,Murata,GRM155R71C104KA88D,C71629,Capacitor_SMD:C_0402_1005Metric,top_smt,16V X7R 10%
+C131,100n,Murata,GRM155R71C104KA88D,C71629,Capacitor_SMD:C_0402_1005Metric,top_smt,16V X7R 10%
+C132,1u,Murata,GRM155R61A105KE15D,C76999,Capacitor_SMD:C_0402_1005Metric,top_smt,10V X5R 10%
+C133,1u,Murata,GRM155R61A105KE15D,C76999,Capacitor_SMD:C_0402_1005Metric,top_smt,10V X5R 10%
+C150,100n,Murata,GRM155R71C104KA88D,C71629,Capacitor_SMD:C_0402_1005Metric,top_smt,Place at BNO085 pin 3.
+C151,100n,Murata,GRM155R71C104KA88D,C71629,Capacitor_SMD:C_0402_1005Metric,top_smt,Place at BNO085 pin 28.
+C152,100n,Murata,GRM155R71C104KA88D,C71629,Capacitor_SMD:C_0402_1005Metric,top_smt,Decouples CAP (pin 9). Do not connect this pin to the 3.3 V supply.
+C153,4.7u,Murata,GRM155R60J475ME47D,C82453,Capacitor_SMD:C_0402_1005Metric,top_smt,6.3V X5R 20%
+C160,100n,Murata,GRM155R71C104KA88D,C71629,Capacitor_SMD:C_0402_1005Metric,top_smt,16V X7R 10%
+C161,1u,Murata,GRM155R61A105KE15D,C76999,Capacitor_SMD:C_0402_1005Metric,top_smt,10V X5R 10%
+C162,1u,Murata,GRM155R61A105KE15D,C76999,Capacitor_SMD:C_0402_1005Metric,top_smt,10V X5R 10%
+D1,12V gate clamp,Diodes Incorporated,BZT52C12-7-F,C124196,Diode_SMD:D_SOD-123,top_smt,Pin 1 (cathode) connects to the PMOS source; pin 2 (anode) connects to its gate.
+D2,SMAJ15A,Littelfuse,SMAJ15A,C148216,Diode_SMD:D_SMA,top_smt,"15V standoff, 24.4V clamp rating; pulse energy and wiring-induced ringing require measurement."
+D20,MCU STATUS GREEN,Lite-On,LTST-C190KGKT,C125094,LED_SMD:LED_0603_1608Metric,top_smt,
+F1,6.3A / 125V fast,Littelfuse,045106.3MRL,C178982,RobotHAT:Littelfuse_451_453_6.1x2.69mm,top_smt,400 A interrupt rating at 32 V DC; prospective battery fault current and upstream fuse coordination still require validation.
+FB1,600ohm@100MHz,Murata,BLM18AG601SN1D,C19330,Inductor_SMD:L_0603_1608Metric,top_smt,Filtering only; the IMU remains in the Pi's voltage and power domain. Do not supply it from the local 3.3 V rail. Keep a continuous GND plane beneath the IMU.
+J1,Raspberry Pi5 40pin HAT,SparkFun / 4UCON,PRT-16764,C3321474,RobotHAT:PinSocket_2x20_P2.54mm_PRT16764,hand,13.50 mm socket body; 9.80 mm solder tails. Fit manually on the underside. Verify mating engagement with 16 mm spacers and trim the solder tails. Datasheet drill diameter: 1.02 mm. Contact rating: 3 A per contact.
+J2,FRONT PWM ONLY,JST,SM06B-GHS-TB(LF)(SN),C133065,Connector_JST:JST_GH_SM06B-GHS-TB_1x06-1MP_P1.25mm_Horizontal,top_smt,PWM signals only; this connector has no GND or 6 V servo-supply pins. An external common-ground connection is required. Use the pin 1 mark when assembling the harness.
+J3,HEAD PWM ONLY,JST,SM04B-GHS-TB(LF)(SN),C189895,Connector_JST:JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal,top_smt,PWM signals only; this connector has no GND or 6 V servo-supply pins. An external common-ground connection is required. Use the pin 1 mark when assembling the harness.
+J4,REAR PWM ONLY,JST,SM07B-GHS-TB(LF)(SN),C495552,Connector_JST:JST_GH_SM07B-GHS-TB_1x07-1MP_P1.25mm_Horizontal,top_smt,PWM signals only; this connector has no GND or 6 V servo-supply pins. An external common-ground connection is required. Use the pin 1 mark when assembling the harness.
+J5,FACE OLED SPI,JST,BM07B-GHS-TBT(LF)(SN),C5305068,Connector_JST:JST_GH_BM07B-GHS-TBT_1x07-1MP_P1.25mm_Vertical,top_smt,Verify the proposed harness pin order against the actual OLED module before manufacture. VCC is 3.3 V only. The top-entry vertical connector avoids HAT-header and cable-access conflicts.
+J6,STATUS OLED SPI,JST,BM07B-GHS-TBT(LF)(SN),C5305068,Connector_JST:JST_GH_BM07B-GHS-TBT_1x07-1MP_P1.25mm_Vertical,top_smt,Verify the proposed harness pin order against the actual OLED module before manufacture. VCC is 3.3 V only. The top-entry vertical connector avoids HAT-header and cable-access conflicts.
+J7,USB-C USB2.0 DEVICE ONLY,HRO,TYPE-C-31-M-12,C165948,Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12,top_smt,"USB full-speed, 12 Mbps. VBUS is used for sensing only; the board requires battery power or Pi 5 V. Connect the shell to GND. Verify the assembler's connector SKU and rotation."
+J8,SWD 3P,JST,SM03B-GHS-TB(LF)(SN),C514175,Connector_JST:JST_GH_SM03B-GHS-TB_1x03-1MP_P1.25mm_Horizontal,top_smt,1=SWCLK 2=GND 3=SWDIO; probe target voltage by testpoint before connection.
+J10,BATTERY 3S INPUT,JST,B2P-VH(LF)(SN),C160315,Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical,hand,Through-hole; fit manually or specify selective assembly. Correct mating housing VHR-2N. HAT branch only.
+J11,BATTERY KELVIN SENSE,JST,SM03B-GHS-TB(LF)(SN),C514175,Connector_JST:JST_GH_SM03B-GHS-TB_1x03-1MP_P1.25mm_Horizontal,top_smt,"Pin 1: battery-side Kelvin sense (+). Pin 2: load-side Kelvin sense (-). Pin 3: battery-voltage sense. Use protected, low-current sense wires only; the external shunt must precede all load branches. Common GND is provided through J10."
+J12,SPEAKER BTL,JST,S2B-PH-SM4-TB(LF)(SN),C295747,Connector_JST:JST_PH_S2B-PH-SM4-TB_1x02-1MP_P2.00mm_Horizontal,top_smt,For a 4 ohm or 8 ohm passive speaker; validate its power rating. Pin 2 is not GND. Use a 24 AWG pair for the PH connector's rated 2 A conditions.
+L1,4.7uH shielded,Coilcraft,XAL7030-472MEC,C19191671,Inductor_SMD:L_Coilcraft_XAL7030-472,top_smt,"4.7 uH follows the datasheet's next-higher-rail LC guidance for 5.1 V. Maximum DCR: 30 milliohms. Typical Isat: 10.1 A at a 30% inductance drop. Irms: 6.9 A at a 20 C temperature rise, or 9 A at a 40 C rise. Thermal and current-limit corner validation is required."
+L2,220R@100MHz 2A,Murata,BLM21PG221SN1D,C85840,Inductor_SMD:L_0805_2012Metric,top_smt,Speaker EMI filter. Check current and impedance with the actual speaker cable. Route the positive and negative speaker outputs together.
+L3,220R@100MHz 2A,Murata,BLM21PG221SN1D,C85840,Inductor_SMD:L_0805_2012Metric,top_smt,
+L10,3.3uH 2.1A POLARITY MARKED,Abracon,AOTA-B201610S3R3-101-T,C42411119,RobotHAT:abracon_aota-b201610s3r3-101-t,top_smt,Polarity marker MUST follow Raspberry Pi R4; replacing with arbitrary unmarked 3.3uH part invalidates qualification.
+Q1,AO4407A,Alpha & Omega Semiconductor,AO4407A,C16072,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,top_smt,"Reverse-polarity PMOS: D=input, S=protected output. This is intentional body-diode orientation."
+Q2,AOSP36326C,Alpha & Omega Semiconductor,AOSP36326C,C5563993,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,top_smt,NMOS source connects to 5V_RAW; drain connects to 5V_SYS. The controller drives the gate 6-7 V above ANODE. Copper for thermal spreading is required at 6 A.
+Q10,MMBT3904,onsemi,MMBT3904LT1G,C81464,Package_TO_SOT_SMD:SOT-23,top_smt,GPIO24 provides active-low VBUS sensing. USB VBUS does not power the HAT.
+R1,100k,Yageo,RC0603FR-07100KL,C14675,Resistor_SMD:R_0603_1608Metric,top_smt,
+R2,49.9k 1%,Yageo,RC0603FR-0749K9L,C114624,Resistor_SMD:R_0603_1608Metric,top_smt,"With R3, sets nominal start and stop thresholds of 10.20 V and 9.10 V using the datasheet's typical EN threshold and current values. This does not provide individual-cell protection."
+R3,6.49k 1%,Yageo,RC0603FR-076K49L,C163421,Resistor_SMD:R_0603_1608Metric,top_smt,
+R4,30.1k 1%,Yageo,RC0603FR-0730K1L,C137745,Resistor_SMD:R_0603_1608Metric,top_smt,"500 kHz switching frequency; 9.6 A typical valley current limit, per TPS5683x Table 6-1."
+R5,75k 0.1%,Yageo,RT0603BRD0775KL,C723587,Resistor_SMD:R_0603_1608Metric,top_smt,0.6*(1+75000/10000)=5.100V nominal. Verify resistor tolerance and operating-temp reference tolerance.
+R6,10k 0.1%,Yageo,RT0603BRD0710KL,C95204,Resistor_SMD:R_0603_1608Metric,top_smt,
+R7,100k,Yageo,RC0603FR-07100KL,C14675,Resistor_SMD:R_0603_1608Metric,top_smt,
+R8,0,Yageo,RC0402JR-070RL,C60485,Resistor_SMD:R_0402_1005Metric,top_smt,0402 local analog-ground star link. GND pin2 routes directly on F.Cu to U1 PGND; do not substitute a remote plane via.
+R20,10R 0.1%,Yageo,RT0603BRD0710RL,C861082,Resistor_SMD:R_0603_1608Metric,top_smt,"Matched series input-filter pair, with 100 nF connected differentially across the inputs."
+R21,10R 0.1%,Yageo,RT0603BRD0710RL,C861082,Resistor_SMD:R_0603_1608Metric,top_smt,
+R22,100R,Yageo,RC0603FR-07100RL,C105588,Resistor_SMD:R_0603_1608Metric,top_smt,
+R23,10k,Yageo,RC0603FR-0710KL,C98220,Resistor_SMD:R_0603_1608Metric,top_smt,
+R24,10k,Yageo,RC0603FR-0710KL,C98220,Resistor_SMD:R_0603_1608Metric,top_smt,
+R30,33R,Yageo,RC0603FR-0733RL,C108661,Resistor_SMD:R_0603_1608Metric,top_smt,Place source termination near the Pi header where possible. Tune resistance using oscilloscope measurements.
+R31,33R,Yageo,RC0603FR-0733RL,C108661,Resistor_SMD:R_0603_1608Metric,top_smt,
+R32,33R,Yageo,RC0603FR-0733RL,C108661,Resistor_SMD:R_0603_1608Metric,top_smt,
+R33,2k,Yageo,RC0603FR-072KL,C105576,Resistor_SMD:R_0603_1608Metric,top_smt,Analog Devices recommends approximately 2 kohms for push-pull SD_MODE control. The internal 100 kohm pulldown keeps the amplifier disabled without the Pi. Do not add a 5 V pullup.
+R100,33,Yageo,RC0402FR-0733RL,C138002,RobotHAT:generic_resc1005x35,top_smt,
+R101,1k,Yageo,RC0402FR-071KL,C106235,RobotHAT:generic_resc1005x35,top_smt,
+R102,10k,Yageo,RC0402FR-0710KL,C60490,Resistor_SMD:R_0402_1005Metric,top_smt,
+R103,1k,Yageo,RC0402FR-071KL,C106235,Resistor_SMD:R_0402_1005Metric,top_smt,
+R104,10k,Yageo,RC0402FR-0710KL,C60490,Resistor_SMD:R_0402_1005Metric,top_smt,
+R105,27,Yageo,RC0402FR-0727RL,C138021,Resistor_SMD:R_0402_1005Metric,top_smt,
+R106,27,Yageo,RC0402FR-0727RL,C138021,Resistor_SMD:R_0402_1005Metric,top_smt,
+R107,5.1k,Yageo,RC0402FR-075K1L,C105872,Resistor_SMD:R_0402_1005Metric,top_smt,
+R108,5.1k,Yageo,RC0402FR-075K1L,C105872,Resistor_SMD:R_0402_1005Metric,top_smt,
+R109,100k,Yageo,RC0402FR-07100KL,C60491,Resistor_SMD:R_0402_1005Metric,top_smt,
+R110,100k,Yageo,RC0402FR-07100KL,C60491,Resistor_SMD:R_0402_1005Metric,top_smt,
+R111,10k,Yageo,RC0402FR-0710KL,C60490,Resistor_SMD:R_0402_1005Metric,top_smt,
+R112,1k,Yageo,RC0402FR-071KL,C106235,Resistor_SMD:R_0402_1005Metric,top_smt,
+R115,10k,Yageo,RC0402FR-0710KL,C60490,Resistor_SMD:R_0402_1005Metric,top_smt,
+R116,10k,Yageo,RC0402FR-0710KL,C60490,Resistor_SMD:R_0402_1005Metric,top_smt,
+R130,2.2k,Yageo,RC0402FR-072K2L,C114762,Resistor_SMD:R_0402_1005Metric,top_smt,
+R131,2.2k,Yageo,RC0402FR-072K2L,C114762,Resistor_SMD:R_0402_1005Metric,top_smt,
+R132,2.2k,Yageo,RC0402FR-072K2L,C114762,Resistor_SMD:R_0402_1005Metric,top_smt,
+R133,2.2k,Yageo,RC0402FR-072K2L,C114762,Resistor_SMD:R_0402_1005Metric,top_smt,
+R134,10k,Yageo,RC0402FR-0710KL,C60490,Resistor_SMD:R_0402_1005Metric,top_smt,
+R135,10k,Yageo,RC0402FR-0710KL,C60490,Resistor_SMD:R_0402_1005Metric,top_smt,
+R140,100,Yageo,RC0402FR-07100RL,C106232,Resistor_SMD:R_0402_1005Metric,top_smt,"Source series termination, initially 100 ohms. Tune using oscilloscope measurements at the servo end of the cable."
+R141,100,Yageo,RC0402FR-07100RL,C106232,Resistor_SMD:R_0402_1005Metric,top_smt,"Source series termination, initially 100 ohms. Tune using oscilloscope measurements at the servo end of the cable."
+R142,100,Yageo,RC0402FR-07100RL,C106232,Resistor_SMD:R_0402_1005Metric,top_smt,"Source series termination, initially 100 ohms. Tune using oscilloscope measurements at the servo end of the cable."
+R143,100,Yageo,RC0402FR-07100RL,C106232,Resistor_SMD:R_0402_1005Metric,top_smt,"Source series termination, initially 100 ohms. Tune using oscilloscope measurements at the servo end of the cable."
+R144,100,Yageo,RC0402FR-07100RL,C106232,Resistor_SMD:R_0402_1005Metric,top_smt,"Source series termination, initially 100 ohms. Tune using oscilloscope measurements at the servo end of the cable."
+R145,100,Yageo,RC0402FR-07100RL,C106232,Resistor_SMD:R_0402_1005Metric,top_smt,"Source series termination, initially 100 ohms. Tune using oscilloscope measurements at the servo end of the cable."
+R146,100,Yageo,RC0402FR-07100RL,C106232,Resistor_SMD:R_0402_1005Metric,top_smt,"Source series termination, initially 100 ohms. Tune using oscilloscope measurements at the servo end of the cable."
+R147,100,Yageo,RC0402FR-07100RL,C106232,Resistor_SMD:R_0402_1005Metric,top_smt,"Source series termination, initially 100 ohms. Tune using oscilloscope measurements at the servo end of the cable."
+R148,100,Yageo,RC0402FR-07100RL,C106232,Resistor_SMD:R_0402_1005Metric,top_smt,"Source series termination, initially 100 ohms. Tune using oscilloscope measurements at the servo end of the cable."
+R149,100,Yageo,RC0402FR-07100RL,C106232,Resistor_SMD:R_0402_1005Metric,top_smt,"Source series termination, initially 100 ohms. Tune using oscilloscope measurements at the servo end of the cable."
+R150,100,Yageo,RC0402FR-07100RL,C106232,Resistor_SMD:R_0402_1005Metric,top_smt,"Source series termination, initially 100 ohms. Tune using oscilloscope measurements at the servo end of the cable."
+R151,100,Yageo,RC0402FR-07100RL,C106232,Resistor_SMD:R_0402_1005Metric,top_smt,"Source series termination, initially 100 ohms. Tune using oscilloscope measurements at the servo end of the cable."
+R152,100,Yageo,RC0402FR-07100RL,C106232,Resistor_SMD:R_0402_1005Metric,top_smt,"Source series termination, initially 100 ohms. Tune using oscilloscope measurements at the servo end of the cable."
+R153,100,Yageo,RC0402FR-07100RL,C106232,Resistor_SMD:R_0402_1005Metric,top_smt,"Source series termination, initially 100 ohms. Tune using oscilloscope measurements at the servo end of the cable."
+R154,100,Yageo,RC0402FR-07100RL,C106232,Resistor_SMD:R_0402_1005Metric,top_smt,"Source series termination, initially 100 ohms. Tune using oscilloscope measurements at the servo end of the cable."
+R155,100,Yageo,RC0402FR-07100RL,C106232,Resistor_SMD:R_0402_1005Metric,top_smt,"Source series termination, initially 100 ohms. Tune using oscilloscope measurements at the servo end of the cable."
+R156,100,Yageo,RC0402FR-07100RL,C106232,Resistor_SMD:R_0402_1005Metric,top_smt,"Source series termination, initially 100 ohms. Tune using oscilloscope measurements at the servo end of the cable."
+R160,100k,Yageo,RC0402FR-07100KL,C60491,Resistor_SMD:R_0402_1005Metric,top_smt,Holds the connector PWM signal LOW when the PCA output is disabled or unpowered. The ground reference is provided through the external power wiring.
+R161,100k,Yageo,RC0402FR-07100KL,C60491,Resistor_SMD:R_0402_1005Metric,top_smt,Holds the connector PWM signal LOW when the PCA output is disabled or unpowered. The ground reference is provided through the external power wiring.
+R162,100k,Yageo,RC0402FR-07100KL,C60491,Resistor_SMD:R_0402_1005Metric,top_smt,Holds the connector PWM signal LOW when the PCA output is disabled or unpowered. The ground reference is provided through the external power wiring.
+R163,100k,Yageo,RC0402FR-07100KL,C60491,Resistor_SMD:R_0402_1005Metric,top_smt,Holds the connector PWM signal LOW when the PCA output is disabled or unpowered. The ground reference is provided through the external power wiring.
+R164,100k,Yageo,RC0402FR-07100KL,C60491,Resistor_SMD:R_0402_1005Metric,top_smt,Holds the connector PWM signal LOW when the PCA output is disabled or unpowered. The ground reference is provided through the external power wiring.
+R165,100k,Yageo,RC0402FR-07100KL,C60491,Resistor_SMD:R_0402_1005Metric,top_smt,Holds the connector PWM signal LOW when the PCA output is disabled or unpowered. The ground reference is provided through the external power wiring.
+R166,100k,Yageo,RC0402FR-07100KL,C60491,Resistor_SMD:R_0402_1005Metric,top_smt,Holds the connector PWM signal LOW when the PCA output is disabled or unpowered. The ground reference is provided through the external power wiring.
+R167,100k,Yageo,RC0402FR-07100KL,C60491,Resistor_SMD:R_0402_1005Metric,top_smt,Holds the connector PWM signal LOW when the PCA output is disabled or unpowered. The ground reference is provided through the external power wiring.
+R168,100k,Yageo,RC0402FR-07100KL,C60491,Resistor_SMD:R_0402_1005Metric,top_smt,Holds the connector PWM signal LOW when the PCA output is disabled or unpowered. The ground reference is provided through the external power wiring.
+R169,100k,Yageo,RC0402FR-07100KL,C60491,Resistor_SMD:R_0402_1005Metric,top_smt,Holds the connector PWM signal LOW when the PCA output is disabled or unpowered. The ground reference is provided through the external power wiring.
+R170,100k,Yageo,RC0402FR-07100KL,C60491,Resistor_SMD:R_0402_1005Metric,top_smt,Holds the connector PWM signal LOW when the PCA output is disabled or unpowered. The ground reference is provided through the external power wiring.
+R171,100k,Yageo,RC0402FR-07100KL,C60491,Resistor_SMD:R_0402_1005Metric,top_smt,Holds the connector PWM signal LOW when the PCA output is disabled or unpowered. The ground reference is provided through the external power wiring.
+R172,100k,Yageo,RC0402FR-07100KL,C60491,Resistor_SMD:R_0402_1005Metric,top_smt,Holds the connector PWM signal LOW when the PCA output is disabled or unpowered. The ground reference is provided through the external power wiring.
+R173,100k,Yageo,RC0402FR-07100KL,C60491,Resistor_SMD:R_0402_1005Metric,top_smt,Holds the connector PWM signal LOW when the PCA output is disabled or unpowered. The ground reference is provided through the external power wiring.
+R174,100k,Yageo,RC0402FR-07100KL,C60491,Resistor_SMD:R_0402_1005Metric,top_smt,Holds the connector PWM signal LOW when the PCA output is disabled or unpowered. The ground reference is provided through the external power wiring.
+R175,100k,Yageo,RC0402FR-07100KL,C60491,Resistor_SMD:R_0402_1005Metric,top_smt,Holds the connector PWM signal LOW when the PCA output is disabled or unpowered. The ground reference is provided through the external power wiring.
+R176,100k,Yageo,RC0402FR-07100KL,C60491,Resistor_SMD:R_0402_1005Metric,top_smt,Holds the connector PWM signal LOW when the PCA output is disabled or unpowered. The ground reference is provided through the external power wiring.
+R180,10k,Yageo,RC0402FR-0710KL,C60490,Resistor_SMD:R_0402_1005Metric,top_smt,
+R181,4.7k,Yageo,RC0402FR-074K7L,C105871,Resistor_SMD:R_0402_1005Metric,top_smt,
+R182,10k,Yageo,RC0402FR-0710KL,C60490,Resistor_SMD:R_0402_1005Metric,top_smt,
+R183,10k,Yageo,RC0402FR-0710KL,C60490,Resistor_SMD:R_0402_1005Metric,top_smt,
+R184,10k,Yageo,RC0402FR-0710KL,C60490,Resistor_SMD:R_0402_1005Metric,top_smt,
+R185,4.7k,Yageo,RC0402FR-074K7L,C105871,Resistor_SMD:R_0402_1005Metric,top_smt,BNO08x datasheet v1.17 note7: environment interface requires pullups even without external sensors.
+R186,4.7k,Yageo,RC0402FR-074K7L,C105871,Resistor_SMD:R_0402_1005Metric,top_smt,BNO08x datasheet v1.17 note7: environment interface requires pullups even without external sensors.
+R190,3.9k,Yageo,RC0402FR-073K9L,C131467,Resistor_SMD:R_0402_1005Metric,top_smt,
+R191,3.9k,Yageo,RC0402FR-073K9L,C131467,Resistor_SMD:R_0402_1005Metric,top_smt,
+R192,1k,Yageo,RC0402FR-071KL,C106235,Resistor_SMD:R_0402_1005Metric,top_smt,
+SW1,RESET,Omron,B3U-1000P,C231329,Button_Switch_SMD:SW_SPST_B3U-1000P,top_smt,
+SW2,BOOTSEL,Omron,B3U-1000P,C231329,Button_Switch_SMD:SW_SPST_B3U-1000P,top_smt,
+TP101,IMU_BOOT,PCB,PCB test point,,TestPoint:TestPoint_Pad_D1.0mm,testpoint,"Pull LOW only for CEVA DFU mode, not during normal boot."
+TP102,EEPROM_WP,PCB,PCB test point,,TestPoint:TestPoint_Pad_D1.0mm,testpoint,WP is pulled HIGH. Ground this test point during EEPROM programming.
+U1,TPS56838RPAR,Texas Instruments,TPS56838RPAR,C37533416,RobotHAT:TI_RPA0010A_3x3mm,top_smt,500 kHz forced-continuous variant. The IC's 8 A rating is not a verified continuous-current rating for this board.
+U2,LM74700QDBVRQ1,Texas Instruments,LM74700QDBVRQ1,C2941042,Package_TO_SOT_SMD:SOT-23-6,top_smt,Blocks reverse current from 5V_SYS into the buck converter. This is not a dual-port USB power controller.
+U3,TLV76733DRVR,Texas Instruments,TLV76733DRVR,C2848334,Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm,top_smt,"Always enabled. Ground the exposed pad and provide adjacent thermal vias. Preliminary rail budget: 300 mA, approximately 0.54 W dissipation; board thermal measurements are required. SNS (pin 2) connects to the output."
+U4,INA229AIDGSR,Texas Instruments,INA229AIDGSR,C2846803,Package_SO:VSSOP-10_3x3mm_P0.5mm,top_smt,SPI connection to RP2354A. Enter and calibrate the external shunt resistance; do not assume the resistor value used by an INA219 breakout module.
+U5,MAX98357AETE+T,Analog Devices,MAX98357AETE+T,C910544,Package_DFN_QFN:TQFN-16-1EP_3x3mm_P0.5mm_EP1.23x1.23mm,top_smt,"Leaving pin 2 unconnected selects 9 dB gain. NC pins 5, 6, 12, and 13 must remain unconnected. Ground exposed pad 17. SD HIGH selects the left audio channel; perform the mono mix in host software."
+U10,RP2354A,Raspberry Pi,RP2354A,C41378174,RobotHAT:rpi_rp2350a_vias,top_smt,In-package 2MB flash. Exact core regulator placement from Raspberry Pi R4 reference. External QSPI pins 55-59 left unconnected; 60 retains BOOTSEL.
+U11,PCA9685BS,NXP,"PCA9685BS,118",C5191634,Package_DFN_QFN:QFN-28-1EP_6x6mm_P0.65mm_EP4.25x4.25mm,top_smt,Address 0x40 on a dedicated MCU I2C bus. Neither the 6 V servo supply nor motor current passes through the HAT. OE HIGH disables the logic outputs; it does not disconnect servo power.
+U12,PCA9685BS,NXP,"PCA9685BS,118",C5191634,Package_DFN_QFN:QFN-28-1EP_6x6mm_P0.65mm_EP4.25x4.25mm,top_smt,Address 0x41 on a dedicated MCU I2C bus. Neither the 6 V servo supply nor motor current passes through the HAT. OE HIGH disables the logic outputs; it does not disconnect servo power.
+U13,BNO085,CEVA,BNO085,C5189642,Package_LGA:LGA-28_5.2x3.8mm_P0.5mm,top_smt,"SPI mode 3, maximum 3 MHz. CLKSEL0 HIGH and CLKSEL1 LOW select the internal clock; the 32 kHz crystal is omitted. PS1 is HIGH. PS0 is HIGH during reset, then serves as WAKE. Mount near the robot body's center."
+U14,24LC32A,Microchip,24LC32A-I/SN,C511262,Package_SO:SOIC-8_3.9x4.9mm_P1.27mm,top_smt,Address 0x50. Do not use the 0x52 power-only class because this board uses GPIO. Program the EEPROM separately before claiming HAT+ compliance.
+U15,TXU0202,Texas Instruments,TXU0202DCUR,C5186957,Package_SO:VSSOP-8_2.3x2mm_P0.5mm,top_smt,Fixed opposite directions; Ioff and VCC isolation block MCU->Pi current in Pi standby. NOT TXB0102 substitute.
+U16,TPS22919,Texas Instruments,TPS22919DCKR,C2149796,Package_TO_SOT_SMD:SOT-363_SC-70-6,top_smt,Supplies the OLEDs from local 3.3 V only while Pi 3.3 V is present. QOD connects directly to VOUT to discharge the output in standby. OLED modules must support both 3.3 V power and 3.3 V logic.
+U17,USBLC6-2SC6,STMicroelectronics,USBLC6-2SC6,C7519,Package_TO_SOT_SMD:SOT-23-6,top_smt,"Place at the USB connector, before the 27 ohm series resistors. Keep D+ and D- short and length matched."
+Y1,12MHz,Abracon,ABM8-272-T3,C20625731,RobotHAT:generic_xtalcc320x250x80-4,top_smt,"12 MHz, CL = 10 pF. Raspberry Pi recommended part with 15 pF load capacitors."

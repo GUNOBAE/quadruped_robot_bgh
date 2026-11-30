@@ -1,0 +1,53 @@
+{
+  "status": "passed",
+  "date": "2026-11-30",
+  "kicad_version": "9.0.2+dfsg-1",
+  "native_board": "kicad/robot_hat_rev_b.kicad_pcb",
+  "native_sha256_before_and_after": "eeeceb920d5cfa37a9331faa7a6eb1a2f85b8ad674011e4e6a4a34e542653ec3",
+  "replay_sha256": "91f7d2247521b95cab85675c9cacf125ef61ea21c155e44aa1bec5615f0d8ea8",
+  "comparison_resolution": "integer nanometres; item UUIDs are excluded",
+  "counts": {
+    "canonical_tracks": 2342,
+    "replay_tracks": 2342,
+    "canonical_vias": 313,
+    "replay_vias": 313,
+    "canonical_footprints": 178,
+    "replay_footprints": 178,
+    "canonical_zones": 25,
+    "replay_zones": 25
+  },
+  "checks": {
+    "track_via_geometry_and_lock_differences": 0,
+    "footprint_pad_geometry_net_and_lock_differences": 0,
+    "zone_boundary_clearance_and_rule_differences": 0,
+    "board_edge_and_label_differences": 0,
+    "title_block_equal": true,
+    "source_netlist_pcb_pin_checks": 636,
+    "source_netlist_pcb_pin_mismatches": 0,
+    "reference_core_tracks_preserved": 75,
+    "drc_errors": 0,
+    "unconnected_items": 0,
+    "drc_warnings": 9,
+    "drc_warning_types": {
+      "track_dangling": 4,
+      "silk_edge_clearance": 2,
+      "silk_over_copper": 3
+    }
+  },
+  "source_sha256": {
+    "tools/build_board.py": "80fe02e7114007c10cb9db248657f0861c4476df48797bfe61a1ba313f4225ee",
+    "source/design.json": "516e412ab3636aa70b8466e1c4387c50afd8dd66630579b73575831e5b687967",
+    "source/final_routing.json": "5e1904f61ec8c2e63724616db51c85729436c7ba8d0b7a3e525289a4bc6dba90",
+    "source/placements.json": "09b1a1ba44f013f344aad7cbddcc724aa3c551843aba49b861b76f6c34c1cc9b",
+    "source/core_layout.json": "08d6de287255375ce44ef46264245cd770427cc7b1c7b54461d0499528ce4576",
+    "source/power_routes.json": "e4aea2616bdcacfa74460a89aa5864cee1c1078937ce5089e8ca0f922dacdb20",
+    "source/logic_routes.json": "ef84e1dcb83ecfb3d5ce2fec3d3bc293f1766d3a8e4f5ad389cc5366f688448c",
+    "kicad/robot_hat_rev_b.kicad_pro": "d3c5b0e9e611b823d992dd1ec227abb55a5e206d9013e4bc942067b841392e11",
+    "kicad/robot_hat_rev_b.kicad_dru": "c0bccdb0d4aec313bab5d197fc3c09c77598b9fe4359ad533c363460dc2b34b7"
+  },
+  "limits": [
+    "The native KiCad PCB remains the editable and fabrication authority.",
+    "This verifies geometry, connections, lock states, zone boundaries/rules, labels and a fresh DRC; it does not assert byte-identical UUIDs, fill-cache serialization or library-version portability.",
+    "No native PCB or existing final validation report was overwritten during this replay."
+  ]
+}

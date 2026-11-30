@@ -1,0 +1,3 @@
+Reference,Value,Manufacturer,MPN,LCSC,Footprint,Assembly,Notes
+J1,Raspberry Pi5 40pin HAT,SparkFun / 4UCON,PRT-16764,C3321474,RobotHAT:PinSocket_2x20_P2.54mm_PRT16764,hand,13.50 mm socket body; 9.80 mm solder tails. Fit manually on the underside. Verify mating engagement with 16 mm spacers and trim the solder tails. Datasheet drill diameter: 1.02 mm. Contact rating: 3 A per contact.
+J10,BATTERY 3S INPUT,JST,B2P-VH(LF)(SN),C160315,Connector_JST:JST_VH_B2P-VH_1x02_P3.96mm_Vertical,hand,Through-hole; fit manually or specify selective assembly. Correct mating housing VHR-2N. HAT branch only.

@@ -1,0 +1,43 @@
+{
+  "review_date_utc": "2026-11-30",
+  "toolchain": {
+    "schematic_export": "KiCad 9.0.2",
+    "raster_review": "Poppler pdftoppm"
+  },
+  "pages": 13,
+  "paper": "A3",
+  "all_pages_visually_reviewed": true,
+  "visible_clipping_or_label_overlap": false,
+  "changes": [
+    "Title-block revision shortened to B.0.",
+    "Vertical-pin global labels face away from symbol bodies.",
+    "Reference/value fields clear vertical-pin labels."
+  ],
+  "electrical_netlist_parity": {
+    "passed": true,
+    "named_nets": 190,
+    "pin_nodes": 636,
+    "pin_functions_and_types_unchanged": true
+  },
+  "source_netlist_pcb_pin_check": {
+    "passed": true,
+    "physical_pin_checks": 636,
+    "header_corner_check": "pass"
+  },
+  "erc_violations": 0,
+  "schematic_sources_sha256": {
+    "kicad/01_battery_input.kicad_sch": "215a0dac4f03b60635cdd1f6ee11dc94a49fd4f8b9c134be01d15d8d8f323a32",
+    "kicad/02_buck_converter.kicad_sch": "1a2aa745a44651d3dff7ca1dfdd3c669c82a50fd94db754a520dc6aaab8380c9",
+    "kicad/03_power_distribution.kicad_sch": "7422ee0e371eb0766ad511e826adbafbfa34cef3948315151b2f32b9466cc4c8",
+    "kicad/04_mcu_core.kicad_sch": "21428b85314e95f6577bc2a9cc9e75b4547b1ba7b38fca6a0f241cff03a0076e",
+    "kicad/05_mcu_service.kicad_sch": "f28466c29f9b41d1a798f290855eae4554addcb7575f85dddc8d4df643ad8bfa",
+    "kicad/06_servo_drivers.kicad_sch": "ca098647642e89ad9bed1f4eea011d6f759089771b2a2574681dda756c050609",
+    "kicad/07_pwm_front_head.kicad_sch": "3d789b3e19dbec0956d5c629082c788373d2421ebd748f527d8ec1f8fd61e43a",
+    "kicad/08_pwm_rear.kicad_sch": "1528f578d78f68dc269aaef5d8beadbec6478e297a9ecdaf74bb01c3280c03c3",
+    "kicad/09_imu.kicad_sch": "a4d82a1f36f5c2a5ede804ec8be9b3123fcb8f42abd1e8317559aa69f5fb369b",
+    "kicad/10_battery_monitor.kicad_sch": "6c23b841e156763524ffd9d817db2e84888d1fa94a211de2c060025f7fca09b8",
+    "kicad/11_audio.kicad_sch": "7ba2d383cfe0342a3af9c7dc272ab51a48bc9bd3ac76e66ad022575f3c4a4ae1",
+    "kicad/12_pi_interface.kicad_sch": "8f1fc7aaef26167d1581440d3ec3ebe028145127042d64fdb5e9e1998dc46d01",
+    "kicad/robot_hat_rev_b.kicad_sch": "b4e44c1213926dedd335d4144ab0458f6bac1ca161325096b09caa87ed0cbe48"
+  }
+}

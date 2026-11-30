@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*-backups/
+*.kicad_prl
+*.lck
+~*
+*.dsn
+*.ses
+*.frb
+build/

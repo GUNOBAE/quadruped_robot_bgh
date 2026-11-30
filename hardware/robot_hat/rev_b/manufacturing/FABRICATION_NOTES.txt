@@ -1,0 +1,45 @@
+QUADRUPED ROBOT CONTROLLER - REV B.0
+FABRICATION AND ASSEMBLY INSTRUCTIONS
+
+ORDER TARGET: fabricate 5 PCBs; assemble 2 PCBs, TOP SMT only.
+BOARD: 75.000 x 56.500 mm finished outline with the supplied cutouts.
+4 copper layers: F.Cu / In1.Cu / In2.Cu / B.Cu.
+FR-4, 1.6 mm nominal; outer copper 1 oz, inner copper 0.5 oz.
+Green solder mask, white silkscreen, ENIG finish.
+Reference stackup: JLC04161H-7628; confirm the actual stackup in the quote.
+
+REQUIRED VIA PROCESS: epoxy fill, planarize, and copper-cap ALL electrical
+through-via holes listed in ALL_FILL_CAP.csv (322 holes for this revision).
+Ordinary solder-mask tenting is NOT an equivalent process.
+The 40 holes intersecting SMT lands/paste are identified in VIP_SUBSET.csv.
+Nine U10 exposed-pad thermal holes are PTH footprint pads and carry
+ComponentDrill metadata in Excellon. They MUST ALSO be filled and capped.
+Keep every hole/slot in DO_NOT_FILL.csv OPEN (52 features):
+40 J1 contacts, 2 J10 contacts, 4 plated USB shell slots, and 6 NPTH holes.
+Do not fill connector holes or mechanical holes.
+Use the enumerated coordinates, not the ViaDrill/ComponentDrill label alone.
+
+Coordinate origin: lower-left of the 75 x 56.5 mm board envelope.
+Gerber, drill, and assembly coordinates share this origin. Units: mm.
+The CSV lists include both native PCB and exported plot coordinates.
+
+SMT POPULATION: use jlcpcb_bom.csv and jlcpcb_cpl.csv together.
+170 fitted SMT parts per assembled board, grouped into 75 BOM rows.
+Verify exact MPN/package matches and package-model rotations in the
+assembly preview. Pay attention to all IC pin-1 marks, L10 orientation,
+diodes/LED, USB-C and keyed JST connectors.
+J1 and J10 are MANUAL parts; do not add them to top SMT placement.
+J1 is the Pi-facing underside socket. Test pads and mounting holes are
+PCB features, not fitted components.
+
+PANEL/HANDLING: the finished board's 56.5 mm dimension is below the
+published 70 mm Standard PCBA handling minimum. Add manufacturer-reviewed
+rails/panelization. Two 5 mm rails give only 66.5 mm and are insufficient.
+Two 8 mm rails would give 72.5 mm, subject to manufacturer panel review.
+Keep breakaway tabs clear of connector access and camera/PCIe cutouts.
+Manufacturer-added tooling and fiducials require placement review.
+
+RELEASE STATE: native CAD and independent export checks passed.
+Supplier DFM, assembly preview, process acceptance and live quote remain
+to be reviewed. No order has been submitted by generation of these files.
+See validation/VALIDATION.md and docs/MANUFACTURING.md in the repository.

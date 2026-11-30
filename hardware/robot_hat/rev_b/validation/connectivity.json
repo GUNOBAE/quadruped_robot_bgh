@@ -1,0 +1,12 @@
+{
+  "physical_components": 174,
+  "physical_pin_checks": 636,
+  "header_corner_check": "pass",
+  "files_sha256": {
+    "source/design.json": "516e412ab3636aa70b8466e1c4387c50afd8dd66630579b73575831e5b687967",
+    "validation/netlist.xml": "6010cd365671e9f389b8b37a1be27a24d2108354de440743c306e22f5df5ca25",
+    "kicad/robot_hat_rev_b.kicad_pcb": "eeeceb920d5cfa37a9331faa7a6eb1a2f85b8ad674011e4e6a4a34e542653ec3"
+  },
+  "failures": [],
+  "passed": true
+}

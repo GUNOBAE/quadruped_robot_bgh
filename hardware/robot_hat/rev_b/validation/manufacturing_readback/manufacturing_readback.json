@@ -1,0 +1,622 @@
+{
+  "schema_version": 1,
+  "board": "kicad/robot_hat_rev_b.kicad_pcb",
+  "board_sha256": "eeeceb920d5cfa37a9331faa7a6eb1a2f85b8ad674011e4e6a4a34e542653ec3",
+  "coordinate_transform": {
+    "grid_origin_mm": [
+      100.0,
+      100.0
+    ],
+    "aux_origin_mm": [
+      100.0,
+      156.5
+    ],
+    "equations": [
+      "Gerber_X = PCB_X - aux_origin_X",
+      "Gerber_Y = aux_origin_Y - PCB_Y"
+    ],
+    "note": "--use-drill-file-origin / --drill-origin plot uses AUX, not the grid origin."
+  },
+  "checks": [
+    {
+      "name": "four_layer_pcb",
+      "pass": true,
+      "detail": {
+        "actual": 4,
+        "expected": 4
+      }
+    },
+    {
+      "name": "board_outline_75_by_56_5_mm",
+      "pass": true,
+      "detail": [
+        75.0,
+        56.5
+      ]
+    },
+    {
+      "name": "copper_bounds_within_outline_bbox_robot_hat_rev_b-B_Cu.gbl",
+      "pass": true,
+      "detail": [
+        [
+          2.6500000000000004,
+          4.2817
+        ],
+        [
+          74.3,
+          55.3378
+        ]
+      ]
+    },
+    {
+      "name": "copper_bounds_within_outline_bbox_robot_hat_rev_b-F_Cu.gtl",
+      "pass": true,
+      "detail": [
+        [
+          2.6500000000000004,
+          1.198
+        ],
+        [
+          74.60000000000001,
+          54.620000000000005
+        ]
+      ]
+    },
+    {
+      "name": "copper_bounds_within_outline_bbox_robot_hat_rev_b-In1_Cu.g1",
+      "pass": true,
+      "detail": [
+        [
+          0.3005,
+          0.3005
+        ],
+        [
+          74.6995,
+          56.1995
+        ]
+      ]
+    },
+    {
+      "name": "copper_bounds_within_outline_bbox_robot_hat_rev_b-In2_Cu.g2",
+      "pass": true,
+      "detail": [
+        [
+          0.4,
+          4.264
+        ],
+        [
+          74.6,
+          56.1
+        ]
+      ]
+    },
+    {
+      "name": "exactly_four_copper_gerbers",
+      "pass": true,
+      "detail": [
+        [
+          "Copper",
+          "L4",
+          "Bot"
+        ],
+        [
+          "Copper",
+          "L1",
+          "Top"
+        ],
+        [
+          "Copper",
+          "L2",
+          "Inr"
+        ],
+        [
+          "Copper",
+          "L3",
+          "Inr"
+        ]
+      ]
+    },
+    {
+      "name": "exactly_one_profile_gerber",
+      "pass": true,
+      "detail": [
+        "robot_hat_rev_b-Edge_Cuts.gm1"
+      ]
+    },
+    {
+      "name": "profile_centerlines_exactly_match_pcb",
+      "pass": true,
+      "detail": {
+        "actual_segments": 16,
+        "expected_segments": 16,
+        "unsupported": []
+      }
+    },
+    {
+      "name": "separate_plated_and_nonplated_drill_files",
+      "pass": true,
+      "detail": [
+        {
+          "file": "robot_hat_rev_b-NPTH.drl",
+          "plated": false,
+          "object_count": 6,
+          "sha256": "19914210a0d0f703a721afc2099e6934302c90b4968891f88111bc88211cf78d"
+        },
+        {
+          "file": "robot_hat_rev_b-PTH.drl",
+          "plated": true,
+          "object_count": 368,
+          "sha256": "31226395552f7cbb46522b1c26c6efc4f542083b0265ed69556af6261a9a5d00"
+        }
+      ]
+    },
+    {
+      "name": "every_pcb_hole_matches_excellon",
+      "pass": true,
+      "detail": {
+        "pcb_raw_holes": 374,
+        "pcb_unique_holes": 374,
+        "excellon_holes": 374,
+        "missing": [],
+        "extra": [],
+        "tolerance_mm": 0.001
+      }
+    },
+    {
+      "name": "npth_count",
+      "pass": true,
+      "detail": {
+        "actual": 6,
+        "expected": 6
+      }
+    },
+    {
+      "name": "plated_slot_count",
+      "pass": true,
+      "detail": {
+        "actual": 4,
+        "expected": 4
+      }
+    },
+    {
+      "name": "thermal_holes_modeled_as_pads_count",
+      "pass": true,
+      "detail": {
+        "actual": 9,
+        "expected": 9
+      }
+    },
+    {
+      "name": "do_not_fill_hole_count",
+      "pass": true,
+      "detail": {
+        "actual": 52,
+        "expected": 52
+      }
+    },
+    {
+      "name": "connector_contact_holes_remain_open",
+      "pass": true,
+      "detail": {
+        "J10": 2,
+        "J1": 40
+      }
+    },
+    {
+      "name": "filled_via_drills_are_025_or_030_mm",
+      "pass": true,
+      "detail": {
+        "0.250": 172,
+        "0.300": 150
+      }
+    },
+    {
+      "name": "no_component_lead_hole_misidentified_as_fillable",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "pcb_smt_component_count",
+      "pass": true,
+      "detail": {
+        "actual": 170,
+        "expected": 170
+      }
+    },
+    {
+      "name": "bom_cpl_pcb_design_designator_parity",
+      "pass": true,
+      "detail": {
+        "bom_count": 170,
+        "cpl_count": 170,
+        "pcb_count": 170,
+        "design_count": 170,
+        "bom_missing": [],
+        "bom_extra": [],
+        "cpl_missing": [],
+        "cpl_extra": []
+      }
+    },
+    {
+      "name": "no_duplicate_bom_or_cpl_designators",
+      "pass": true,
+      "detail": {
+        "bom_duplicates": [],
+        "cpl_duplicates": []
+      }
+    },
+    {
+      "name": "bom_footprints_and_lcsc_match_reviewed_design",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "pcb_footprints_match_reviewed_assembly_design",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "name": "cpl_coordinates_rotation_and_side_match_pcb",
+      "pass": true,
+      "detail": {
+        "max_position_error_mm": 1.0000000116860974e-06,
+        "mismatches": []
+      }
+    }
+  ],
+  "input_hashes": {
+    "kicad/robot_hat_rev_b.kicad_pcb": "eeeceb920d5cfa37a9331faa7a6eb1a2f85b8ad674011e4e6a4a34e542653ec3",
+    "manufacturing/gerbers/robot_hat_rev_b-B_Cu.gbl": "9fd54f1fa22d1bc478838b96ea94b0a1baf6bb9cfa3a0fb429fa67fe7f855a63",
+    "manufacturing/gerbers/robot_hat_rev_b-B_Mask.gbs": "e85a0ecdb4f71dc9031547f659fc36e38170f54743d246ba5c09d5ee7514ea26",
+    "manufacturing/gerbers/robot_hat_rev_b-B_Paste.gbp": "baf701f25885fdcdc42b97e1f46cc22b79bc575a73f8648cb09410e0246d5f74",
+    "manufacturing/gerbers/robot_hat_rev_b-B_Silkscreen.gbo": "1cb5b09d4fe03d157e243b09c9a94ad043d64b782d3b780b0595dfd514838362",
+    "manufacturing/gerbers/robot_hat_rev_b-Edge_Cuts.gm1": "4447a7da829b7c551d7d171c49ec060b1363b8e8500148a147ecc040879f63fb",
+    "manufacturing/gerbers/robot_hat_rev_b-F_Cu.gtl": "4228bd8b2446efa1128df5d1cdc5e7e68070e9efddb6bae2cfdc9aa03e8211c0",
+    "manufacturing/gerbers/robot_hat_rev_b-F_Mask.gts": "fe05cac1fd567bd07cebc913ffd3ce6bf0e3624769be81b51052b65ce8a3cb0a",
+    "manufacturing/gerbers/robot_hat_rev_b-F_Paste.gtp": "a9d227bb12a6939c7c200ea4ff3489fc157c513947c0d41cc0ddf6d019629ca6",
+    "manufacturing/gerbers/robot_hat_rev_b-F_Silkscreen.gto": "be8f1c6c494b4d2a49469a86fea021681017f23ea8cb006d47644fe04166936b",
+    "manufacturing/gerbers/robot_hat_rev_b-In1_Cu.g1": "f234a31429d122d5beecfdc8b1df7e75379d7f97a5b348656792afe1c74a732c",
+    "manufacturing/gerbers/robot_hat_rev_b-In2_Cu.g2": "42934e76310b7645a14976a79c6c5e2437a621db3031a3286feb7c568139bb2f",
+    "manufacturing/gerbers/robot_hat_rev_b-NPTH.drl": "19914210a0d0f703a721afc2099e6934302c90b4968891f88111bc88211cf78d",
+    "manufacturing/gerbers/robot_hat_rev_b-PTH.drl": "31226395552f7cbb46522b1c26c6efc4f542083b0265ed69556af6261a9a5d00",
+    "manufacturing/jlcpcb_bom.csv": "8459e4ac5f90a8a2a9cd11937aac8e5377917cc55900f11650b39cc45221422e",
+    "manufacturing/jlcpcb_cpl.csv": "c09755718b6b87d73056566539b6e83bb2da1885cb3e962477b0627d80378015",
+    "source/design.json": "516e412ab3636aa70b8466e1c4387c50afd8dd66630579b73575831e5b687967",
+    "source/cpl_offsets.json": "a003a18ec6636b551ddafdd3ee488b059946a2f7cf24bbb36f40b7b0316f8ba2"
+  },
+  "limits": [
+    "Readback verifies exported geometry, coordinates, drills and assembly data; it does not certify power, EMI, firmware or physical mating.",
+    "JLCPCB part-model zero rotation and pickup choice still require assembly-preview review.",
+    "Fill/cap is a fabrication operation, not encoded by the unchanged drill coordinates. Send the explicit hole list; do not fill component lead or shell holes.",
+    "Gerber copper extents are the parser bounds of plotted objects. They are reported per layer and are not substituted for the routed outline size."
+  ],
+  "gerber_layers": [
+    {
+      "file": "robot_hat_rev_b-B_Cu.gbl",
+      "sha256": "9fd54f1fa22d1bc478838b96ea94b0a1baf6bb9cfa3a0fb429fa67fe7f855a63",
+      "file_function": [
+        "Copper",
+        "L4",
+        "Bot"
+      ],
+      "object_count": 896,
+      "plotted_object_bbox_mm": [
+        [
+          2.6500000000000004,
+          4.2817
+        ],
+        [
+          74.3,
+          55.3378
+        ]
+      ],
+      "plotted_object_extent_mm": [
+        71.64999999999999,
+        51.0561
+      ]
+    },
+    {
+      "file": "robot_hat_rev_b-B_Mask.gbs",
+      "sha256": "e85a0ecdb4f71dc9031547f659fc36e38170f54743d246ba5c09d5ee7514ea26",
+      "file_function": [
+        "Soldermask",
+        "Bot"
+      ],
+      "object_count": 48,
+      "plotted_object_bbox_mm": [
+        [
+          2.62,
+          4.62
+        ],
+        [
+          72.64,
+          54.650000000000006
+        ]
+      ],
+      "plotted_object_extent_mm": [
+        70.02,
+        50.03000000000001
+      ]
+    },
+    {
+      "file": "robot_hat_rev_b-B_Paste.gbp",
+      "sha256": "baf701f25885fdcdc42b97e1f46cc22b79bc575a73f8648cb09410e0246d5f74",
+      "file_function": [
+        "Paste",
+        "Bot"
+      ],
+      "object_count": 0,
+      "plotted_object_bbox_mm": null,
+      "plotted_object_extent_mm": null
+    },
+    {
+      "file": "robot_hat_rev_b-B_Silkscreen.gbo",
+      "sha256": "1cb5b09d4fe03d157e243b09c9a94ad043d64b782d3b780b0595dfd514838362",
+      "file_function": [
+        "Legend",
+        "Bot"
+      ],
+      "object_count": 1813,
+      "plotted_object_bbox_mm": [
+        [
+          2.62,
+          4.62
+        ],
+        [
+          72.64,
+          55.18
+        ]
+      ],
+      "plotted_object_extent_mm": [
+        70.02,
+        50.56
+      ]
+    },
+    {
+      "file": "robot_hat_rev_b-Edge_Cuts.gm1",
+      "sha256": "4447a7da829b7c551d7d171c49ec060b1363b8e8500148a147ecc040879f63fb",
+      "file_function": [
+        "Profile",
+        "NP"
+      ],
+      "object_count": 16,
+      "plotted_object_bbox_mm": [
+        [
+          -0.025,
+          -0.025
+        ],
+        [
+          75.025,
+          56.525
+        ]
+      ],
+      "plotted_object_extent_mm": [
+        75.05000000000001,
+        56.55
+      ]
+    },
+    {
+      "file": "robot_hat_rev_b-F_Cu.gtl",
+      "sha256": "4228bd8b2446efa1128df5d1cdc5e7e68070e9efddb6bae2cfdc9aa03e8211c0",
+      "file_function": [
+        "Copper",
+        "L1",
+        "Top"
+      ],
+      "object_count": 2291,
+      "plotted_object_bbox_mm": [
+        [
+          2.6500000000000004,
+          1.198
+        ],
+        [
+          74.60000000000001,
+          54.620000000000005
+        ]
+      ],
+      "plotted_object_extent_mm": [
+        71.95,
+        53.422000000000004
+      ]
+    },
+    {
+      "file": "robot_hat_rev_b-F_Mask.gts",
+      "sha256": "fe05cac1fd567bd07cebc913ffd3ce6bf0e3624769be81b51052b65ce8a3cb0a",
+      "file_function": [
+        "Soldermask",
+        "Top"
+      ],
+      "object_count": 667,
+      "plotted_object_bbox_mm": [
+        [
+          2.62,
+          1.4700000000000002
+        ],
+        [
+          74.63000000000001,
+          54.650000000000006
+        ]
+      ],
+      "plotted_object_extent_mm": [
+        72.01,
+        53.18000000000001
+      ]
+    },
+    {
+      "file": "robot_hat_rev_b-F_Paste.gtp",
+      "sha256": "a9d227bb12a6939c7c200ea4ff3489fc157c513947c0d41cc0ddf6d019629ca6",
+      "file_function": [
+        "Paste",
+        "Top"
+      ],
+      "object_count": 705,
+      "plotted_object_bbox_mm": [
+        [
+          3.9999999999999996,
+          1.5
+        ],
+        [
+          74.60000000000001,
+          53.8
+        ]
+      ],
+      "plotted_object_extent_mm": [
+        70.60000000000001,
+        52.3
+      ]
+    },
+    {
+      "file": "robot_hat_rev_b-F_Silkscreen.gto",
+      "sha256": "be8f1c6c494b4d2a49469a86fea021681017f23ea8cb006d47644fe04166936b",
+      "file_function": [
+        "Legend",
+        "Top"
+      ],
+      "object_count": 1136,
+      "plotted_object_bbox_mm": [
+        [
+          0.54,
+          1.03
+        ],
+        [
+          74.63000000000001,
+          54.650000000000006
+        ]
+      ],
+      "plotted_object_extent_mm": [
+        74.09,
+        53.620000000000005
+      ]
+    },
+    {
+      "file": "robot_hat_rev_b-In1_Cu.g1",
+      "sha256": "f234a31429d122d5beecfdc8b1df7e75379d7f97a5b348656792afe1c74a732c",
+      "file_function": [
+        "Copper",
+        "L2",
+        "Inr"
+      ],
+      "object_count": 369,
+      "plotted_object_bbox_mm": [
+        [
+          0.3005,
+          0.3005
+        ],
+        [
+          74.6995,
+          56.1995
+        ]
+      ],
+      "plotted_object_extent_mm": [
+        74.399,
+        55.899
+      ]
+    },
+    {
+      "file": "robot_hat_rev_b-In2_Cu.g2",
+      "sha256": "42934e76310b7645a14976a79c6c5e2437a621db3031a3286feb7c568139bb2f",
+      "file_function": [
+        "Copper",
+        "L3",
+        "Inr"
+      ],
+      "object_count": 894,
+      "plotted_object_bbox_mm": [
+        [
+          0.4,
+          4.264
+        ],
+        [
+          74.6,
+          56.1
+        ]
+      ],
+      "plotted_object_extent_mm": [
+        74.19999999999999,
+        51.836
+      ]
+    }
+  ],
+  "profile": {
+    "centerline_bbox_mm": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        75.0,
+        56.5
+      ]
+    ],
+    "board_width_mm": 75.0,
+    "board_height_mm": 56.5,
+    "stroke_inclusive_bbox_mm": [
+      [
+        -0.025,
+        -0.025
+      ],
+      [
+        75.025,
+        56.525
+      ]
+    ],
+    "note": "Physical outline dimensions use line centerlines; 0.05 mm plotted stroke enlarges ink bounds by 0.025 mm on each side."
+  },
+  "drills": {
+    "files": [
+      {
+        "file": "robot_hat_rev_b-NPTH.drl",
+        "plated": false,
+        "object_count": 6,
+        "sha256": "19914210a0d0f703a721afc2099e6934302c90b4968891f88111bc88211cf78d"
+      },
+      {
+        "file": "robot_hat_rev_b-PTH.drl",
+        "plated": true,
+        "object_count": 368,
+        "sha256": "31226395552f7cbb46522b1c26c6efc4f542083b0265ed69556af6261a9a5d00"
+      }
+    ],
+    "counts_by_category": {
+      "thermal_via_modeled_as_pth_pad": 9,
+      "nonplated_mechanical_hole": 6,
+      "component_lead_or_shell_hole": 46,
+      "ordinary_through_via": 282,
+      "pcb_via_in_smt_land": 31
+    },
+    "counts_by_plating_shape": {
+      "PTH_round": 364,
+      "NPTH_round": 6,
+      "PTH_slot": 4
+    },
+    "max_coordinate_error_mm": 0.0005830951894849989,
+    "matched_count": 374,
+    "raw_duplicate_cad_holes": [],
+    "all_fill_cap_count": 322,
+    "via_in_pad_subset_count": 40,
+    "do_not_fill_count": 52,
+    "filled_vias_outside_smt_lands_count": 282
+  },
+  "assembly": {
+    "complete": true,
+    "smt_instances_per_board": 170,
+    "bom_rows": 75,
+    "cpl_rows": 170,
+    "max_position_error_mm": 1.0000000116860974e-06,
+    "offset_corrected_references": [
+      "J2",
+      "J3",
+      "J4",
+      "J5",
+      "J6",
+      "J8",
+      "J11",
+      "J12"
+    ]
+  },
+  "parser_warnings": [
+    "manufacturing/gerbers/robot_hat_rev_b-NPTH.drl:14 \"G90\": G90 header statement found after end of header",
+    "manufacturing/gerbers/robot_hat_rev_b-PTH.drl:22 \"G90\": G90 header statement found after end of header"
+  ],
+  "status": "PASS"
+}

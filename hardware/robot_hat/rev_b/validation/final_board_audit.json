@@ -1,0 +1,1230 @@
+{
+  "board": "kicad/robot_hat_rev_b.kicad_pcb",
+  "sha256": "eeeceb920d5cfa37a9331faa7a6eb1a2f85b8ad674011e4e6a4a34e542653ec3",
+  "source_sha256": "516e412ab3636aa70b8466e1c4387c50afd8dd66630579b73575831e5b687967",
+  "netlist_sha256": "6010cd365671e9f389b8b37a1be27a24d2108354de440743c306e22f5df5ca25",
+  "counts": {
+    "source_components": 174,
+    "physical_pin_checks": 636,
+    "pcb_footprints": 178,
+    "tracks_and_vias": 2655,
+    "vias": 313,
+    "baseline_locked_items": 398,
+    "core_reference_tracks": 75,
+    "drilled_component_or_mechanical_pads": 61,
+    "total_drill_and_slot_features": 374
+  },
+  "source_netlist_pcb_issues": [],
+  "placement_changes": [],
+  "missing_baseline_locked_items": [
+    [
+      "T",
+      "5V_SYS",
+      [
+        158.15,
+        139.2
+      ],
+      [
+        158.15,
+        145.2
+      ],
+      0.6,
+      "In2.Cu"
+    ]
+  ],
+  "unapproved_missing_locked_items": [],
+  "approved_feeder_replacement_missing": [],
+  "missing_reference_core_tracks": [],
+  "modified_or_missing_zone_outlines": [],
+  "In1_non_GND_tracks": [],
+  "via_in_pad": {
+    "center_inside_smd_count": 30,
+    "additional_hole_edge_overlap_count": 1,
+    "process": "All via-in-pad and hole-over-pad sites require filled-and-capped fabrication; signal/router settings do not certify physical assembly geometry.",
+    "sites": [
+      {
+        "net": "3V3_LOGIC",
+        "xy": [
+          134.5,
+          136.78
+        ],
+        "drill_mm": 0.25,
+        "pad_mm": 0.5,
+        "pads": [
+          "C131.1"
+        ]
+      },
+      {
+        "net": "3V3_LOGIC",
+        "xy": [
+          113.37,
+          125.75
+        ],
+        "drill_mm": 0.25,
+        "pad_mm": 0.5,
+        "pads": [
+          "C117.1"
+        ]
+      },
+      {
+        "net": "5V_RAW",
+        "xy": [
+          154.175,
+          127.3
+        ],
+        "drill_mm": 0.25,
+        "pad_mm": 0.5,
+        "pads": [
+          "R5.1"
+        ]
+      },
+      {
+        "net": "BUCK_EN",
+        "xy": [
+          156.2,
+          123.4
+        ],
+        "drill_mm": 0.25,
+        "pad_mm": 0.5,
+        "pads": [
+          "U1.1"
+        ]
+      },
+      {
+        "net": "BUCK_SS",
+        "xy": [
+          156.875,
+          125.2
+        ],
+        "drill_mm": 0.25,
+        "pad_mm": 0.5,
+        "pads": [
+          "C6.1"
+        ]
+      },
+      {
+        "net": "MCU_LED_A",
+        "xy": [
+          111.01,
+          123.0
+        ],
+        "drill_mm": 0.25,
+        "pad_mm": 0.5,
+        "pads": [
+          "R112.2"
+        ]
+      },
+      {
+        "net": "MCU_SWCLK",
+        "xy": [
+          108.55,
+          139.25
+        ],
+        "drill_mm": 0.25,
+        "pad_mm": 0.5,
+        "pads": [
+          "J8.1"
+        ]
+      },
+      {
+        "net": "MCU_SWDIO",
+        "xy": [
+          108.55,
+          141.75
+        ],
+        "drill_mm": 0.25,
+        "pad_mm": 0.5,
+        "pads": [
+          "J8.3"
+        ]
+      },
+      {
+        "net": "PCA_EXPR_SDA",
+        "xy": [
+          135.15,
+          138.175
+        ],
+        "drill_mm": 0.25,
+        "pad_mm": 0.5,
+        "pads": [
+          "U12.24"
+        ]
+      },
+      {
+        "net": "PCA_EXPR_SDA",
+        "xy": [
+          126.5,
+          138.5
+        ],
+        "drill_mm": 0.25,
+        "pad_mm": 0.5,
+        "pads": [
+          "R132.2"
+        ]
+      },
+      {
+        "net": "PWM_FL_COXA",
+        "xy": [
+          109.875,
+          150.45
+        ],
+        "drill_mm": 0.25,
+        "pad_mm": 0.5,
+        "pads": [
+          "J2.1"
+        ]
+      },
+      {
+        "net": "PWM_FL_COXA",
+        "xy": [
+          116.131,
+          147.621
+        ],
+        "drill_mm": 0.25,
+        "pad_mm": 0.5,
+        "pads": [
+          "R140.2"
+        ]
+      },
+      {
+        "net": "PWM_FL_TIBIA",
+        "xy": [
+          112.375,
+          150.45
+        ],
+        "drill_mm": 0.25,
+        "pad_mm": 0.5,
+        "pads": [
+          "J2.3"
+        ]
+      },
+      {
+        "net": "PWM_FL_TIBIA",
+        "xy": [
+          120.0,
+          146.51
+        ],
+        "drill_mm": 0.25,
+        "pad_mm": 0.5,
+        "pads": [
+          "R162.1"
+        ]
+      },
+      {
+        "net": "PWM_FR_COXA",
+        "xy": [
+          120.0,
+          150.51
+        ],
+        "drill_mm": 0.25,
+        "pad_mm": 0.5,
+        "pads": [
+          "R163.1"
+        ]
+      },
+      {
+        "net": "PWM_FR_TIBIA",
+        "xy": [
+          122.01,
+          148.0
+        ],
+        "drill_mm": 0.25,
+        "pad_mm": 0.5,
+        "pads": [
+          "R145.2"
+        ]
+      },
+      {
+        "net": "RAW_PWM_EAR_R",
+        "xy": [
+          124.8719,
+          148.0763
+        ],
+        "drill_mm": 0.25,
+        "pad_mm": 0.5,
+        "pads": [
+          "R153.1"
+        ]
+      },
+      {
+        "net": "RAW_PWM_EAR_R",
+        "xy": [
+          131.6625,
+          141.0
+        ],
+        "drill_mm": 0.25,
+        "pad_mm": 0.5,
+        "pads": [
+          "U12.4"
+        ]
+      },
+      {
+        "net": "RAW_PWM_FL_COXA",
+        "xy": [
+          114.99,
+          147.5
+        ],
+        "drill_mm": 0.25,
+        "pad_mm": 0.5,
+        "pads": [
+          "R140.1"
+        ]
+      },
+      {
+        "net": "RAW_PWM_FL_COXA",
+        "xy": [
+          111.1625,
+          142.35
+        ],
+        "drill_mm": 0.25,
+        "pad_mm": 0.5,
+        "pads": [
+          "U11.3"
+        ]
+      },
+      {
+        "net": "RAW_PWM_FL_FEMUR",
+        "xy": [
+          111.1125,
+          143.0
+        ],
+        "drill_mm": 0.25,
+        "pad_mm": 0.5,
+        "pads": [
+          "U11.4"
+        ]
+      },
+      {
+        "net": "RAW_PWM_FR_TIBIA",
+        "xy": [
+          112.05,
+          145.8375
+        ],
+        "drill_mm": 0.25,
+        "pad_mm": 0.5,
+        "pads": [
+          "U11.8"
+        ]
+      },
+      {
+        "net": "RAW_PWM_FR_TIBIA",
+        "xy": [
+          120.99,
+          148.0
+        ],
+        "drill_mm": 0.25,
+        "pad_mm": 0.5,
+        "pads": [
+          "R145.1"
+        ]
+      },
+      {
+        "net": "RAW_PWM_RL_COXA",
+        "xy": [
+          128.99,
+          148.0
+        ],
+        "drill_mm": 0.25,
+        "pad_mm": 0.5,
+        "pads": [
+          "R146.1"
+        ]
+      },
+      {
+        "net": "RAW_PWM_RL_COXA",
+        "xy": [
+          112.7223,
+          145.8598
+        ],
+        "drill_mm": 0.25,
+        "pad_mm": 0.5,
+        "pads": [
+          "U11.9"
+        ]
+      },
+      {
+        "net": "RAW_PWM_RL_TIBIA",
+        "xy": [
+          129.99,
+          146.5
+        ],
+        "drill_mm": 0.25,
+        "pad_mm": 0.5,
+        "pads": [
+          "R148.1"
+        ]
+      },
+      {
+        "net": "RAW_PWM_RR_COXA",
+        "xy": [
+          131.5,
+          150.51
+        ],
+        "drill_mm": 0.25,
+        "pad_mm": 0.5,
+        "pads": [
+          "R149.1"
+        ]
+      },
+      {
+        "net": "RAW_PWM_RR_FEMUR",
+        "xy": [
+          132.19,
+          146.3
+        ],
+        "drill_mm": 0.25,
+        "pad_mm": 0.5,
+        "pads": [
+          "R150.1"
+        ]
+      },
+      {
+        "net": "RAW_PWM_RR_TIBIA",
+        "xy": [
+          128.99,
+          145.0
+        ],
+        "drill_mm": 0.25,
+        "pad_mm": 0.5,
+        "pads": [
+          "R151.1"
+        ]
+      },
+      {
+        "net": "VBUS_SENSE_BASE",
+        "xy": [
+          110.0,
+          121.51
+        ],
+        "drill_mm": 0.25,
+        "pad_mm": 0.5,
+        "pads": [
+          "R110.1"
+        ]
+      }
+    ],
+    "edge_overlap_sites": [
+      {
+        "net": "INA_CS_N",
+        "xy": [
+          140.975,
+          129.475
+        ],
+        "pads": [
+          "U4.1"
+        ]
+      }
+    ],
+    "embedded_thermal_via_pad_count": 9,
+    "embedded_thermal_via_pads": [
+      {
+        "ref": "U10",
+        "pin": "61",
+        "net": "GND",
+        "xy": [
+          122.8,
+          121.8
+        ],
+        "drill_x_mm": 0.25,
+        "drill_y_mm": 0.25,
+        "overlapping_SMD_pads": [
+          "61"
+        ]
+      },
+      {
+        "ref": "U10",
+        "pin": "61",
+        "net": "GND",
+        "xy": [
+          122.8,
+          123.0
+        ],
+        "drill_x_mm": 0.25,
+        "drill_y_mm": 0.25,
+        "overlapping_SMD_pads": [
+          "61"
+        ]
+      },
+      {
+        "ref": "U10",
+        "pin": "61",
+        "net": "GND",
+        "xy": [
+          122.8,
+          124.2
+        ],
+        "drill_x_mm": 0.25,
+        "drill_y_mm": 0.25,
+        "overlapping_SMD_pads": [
+          "61"
+        ]
+      },
+      {
+        "ref": "U10",
+        "pin": "61",
+        "net": "GND",
+        "xy": [
+          124.0,
+          121.8
+        ],
+        "drill_x_mm": 0.25,
+        "drill_y_mm": 0.25,
+        "overlapping_SMD_pads": [
+          "61"
+        ]
+      },
+      {
+        "ref": "U10",
+        "pin": "61",
+        "net": "GND",
+        "xy": [
+          124.0,
+          123.0
+        ],
+        "drill_x_mm": 0.25,
+        "drill_y_mm": 0.25,
+        "overlapping_SMD_pads": [
+          "61"
+        ]
+      },
+      {
+        "ref": "U10",
+        "pin": "61",
+        "net": "GND",
+        "xy": [
+          124.0,
+          124.2
+        ],
+        "drill_x_mm": 0.25,
+        "drill_y_mm": 0.25,
+        "overlapping_SMD_pads": [
+          "61"
+        ]
+      },
+      {
+        "ref": "U10",
+        "pin": "61",
+        "net": "GND",
+        "xy": [
+          125.2,
+          121.8
+        ],
+        "drill_x_mm": 0.25,
+        "drill_y_mm": 0.25,
+        "overlapping_SMD_pads": [
+          "61"
+        ]
+      },
+      {
+        "ref": "U10",
+        "pin": "61",
+        "net": "GND",
+        "xy": [
+          125.2,
+          123.0
+        ],
+        "drill_x_mm": 0.25,
+        "drill_y_mm": 0.25,
+        "overlapping_SMD_pads": [
+          "61"
+        ]
+      },
+      {
+        "ref": "U10",
+        "pin": "61",
+        "net": "GND",
+        "xy": [
+          125.2,
+          124.2
+        ],
+        "drill_x_mm": 0.25,
+        "drill_y_mm": 0.25,
+        "overlapping_SMD_pads": [
+          "61"
+        ]
+      }
+    ],
+    "total_VIP_or_hole_overlap_count": 40,
+    "all_via_and_thermal_holes_to_fill_and_cap": 322
+  },
+  "drilled_pads": [
+    {
+      "ref": "U10",
+      "pin": "61",
+      "drill_x_mm": 0.25,
+      "drill_y_mm": 0.25,
+      "xy": [
+        122.8,
+        121.8
+      ],
+      "plated": true
+    },
+    {
+      "ref": "U10",
+      "pin": "61",
+      "drill_x_mm": 0.25,
+      "drill_y_mm": 0.25,
+      "xy": [
+        122.8,
+        123.0
+      ],
+      "plated": true
+    },
+    {
+      "ref": "U10",
+      "pin": "61",
+      "drill_x_mm": 0.25,
+      "drill_y_mm": 0.25,
+      "xy": [
+        122.8,
+        124.2
+      ],
+      "plated": true
+    },
+    {
+      "ref": "U10",
+      "pin": "61",
+      "drill_x_mm": 0.25,
+      "drill_y_mm": 0.25,
+      "xy": [
+        124.0,
+        121.8
+      ],
+      "plated": true
+    },
+    {
+      "ref": "U10",
+      "pin": "61",
+      "drill_x_mm": 0.25,
+      "drill_y_mm": 0.25,
+      "xy": [
+        124.0,
+        123.0
+      ],
+      "plated": true
+    },
+    {
+      "ref": "U10",
+      "pin": "61",
+      "drill_x_mm": 0.25,
+      "drill_y_mm": 0.25,
+      "xy": [
+        124.0,
+        124.2
+      ],
+      "plated": true
+    },
+    {
+      "ref": "U10",
+      "pin": "61",
+      "drill_x_mm": 0.25,
+      "drill_y_mm": 0.25,
+      "xy": [
+        125.2,
+        121.8
+      ],
+      "plated": true
+    },
+    {
+      "ref": "U10",
+      "pin": "61",
+      "drill_x_mm": 0.25,
+      "drill_y_mm": 0.25,
+      "xy": [
+        125.2,
+        123.0
+      ],
+      "plated": true
+    },
+    {
+      "ref": "U10",
+      "pin": "61",
+      "drill_x_mm": 0.25,
+      "drill_y_mm": 0.25,
+      "xy": [
+        125.2,
+        124.2
+      ],
+      "plated": true
+    },
+    {
+      "ref": "H4",
+      "pin": "",
+      "drill_x_mm": 2.75,
+      "drill_y_mm": 2.75,
+      "xy": [
+        161.5,
+        153.0
+      ],
+      "plated": false
+    },
+    {
+      "ref": "H1",
+      "pin": "",
+      "drill_x_mm": 2.75,
+      "drill_y_mm": 2.75,
+      "xy": [
+        103.5,
+        104.0
+      ],
+      "plated": false
+    },
+    {
+      "ref": "J7",
+      "pin": "",
+      "drill_x_mm": 0.65,
+      "drill_y_mm": 0.65,
+      "xy": [
+        107.1,
+        109.71
+      ],
+      "plated": false
+    },
+    {
+      "ref": "J7",
+      "pin": "",
+      "drill_x_mm": 0.65,
+      "drill_y_mm": 0.65,
+      "xy": [
+        107.1,
+        115.49
+      ],
+      "plated": false
+    },
+    {
+      "ref": "J7",
+      "pin": "S1",
+      "drill_x_mm": 0.6,
+      "drill_y_mm": 1.7,
+      "xy": [
+        107.63,
+        108.28
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J7",
+      "pin": "S1",
+      "drill_x_mm": 0.6,
+      "drill_y_mm": 1.2,
+      "xy": [
+        103.45,
+        108.28
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J7",
+      "pin": "S1",
+      "drill_x_mm": 0.6,
+      "drill_y_mm": 1.7,
+      "xy": [
+        107.63,
+        116.92
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J7",
+      "pin": "S1",
+      "drill_x_mm": 0.6,
+      "drill_y_mm": 1.2,
+      "xy": [
+        103.45,
+        116.92
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J10",
+      "pin": "1",
+      "drill_x_mm": 1.7,
+      "drill_y_mm": 1.7,
+      "xy": [
+        167.3,
+        150.5
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J10",
+      "pin": "2",
+      "drill_x_mm": 1.7,
+      "drill_y_mm": 1.7,
+      "xy": [
+        171.26,
+        150.5
+      ],
+      "plated": true
+    },
+    {
+      "ref": "H3",
+      "pin": "",
+      "drill_x_mm": 2.75,
+      "drill_y_mm": 2.75,
+      "xy": [
+        103.5,
+        153.0
+      ],
+      "plated": false
+    },
+    {
+      "ref": "H2",
+      "pin": "",
+      "drill_x_mm": 2.75,
+      "drill_y_mm": 2.75,
+      "xy": [
+        161.5,
+        104.0
+      ],
+      "plated": false
+    },
+    {
+      "ref": "J1",
+      "pin": "1",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        108.37,
+        105.27
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J1",
+      "pin": "2",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        108.37,
+        102.73
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J1",
+      "pin": "3",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        110.91,
+        105.27
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J1",
+      "pin": "4",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        110.91,
+        102.73
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J1",
+      "pin": "5",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        113.45,
+        105.27
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J1",
+      "pin": "6",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        113.45,
+        102.73
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J1",
+      "pin": "7",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        115.99,
+        105.27
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J1",
+      "pin": "8",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        115.99,
+        102.73
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J1",
+      "pin": "9",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        118.53,
+        105.27
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J1",
+      "pin": "10",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        118.53,
+        102.73
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J1",
+      "pin": "11",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        121.07,
+        105.27
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J1",
+      "pin": "12",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        121.07,
+        102.73
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J1",
+      "pin": "13",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        123.61,
+        105.27
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J1",
+      "pin": "14",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        123.61,
+        102.73
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J1",
+      "pin": "15",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        126.15,
+        105.27
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J1",
+      "pin": "16",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        126.15,
+        102.73
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J1",
+      "pin": "17",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        128.69,
+        105.27
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J1",
+      "pin": "18",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        128.69,
+        102.73
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J1",
+      "pin": "19",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        131.23,
+        105.27
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J1",
+      "pin": "20",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        131.23,
+        102.73
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J1",
+      "pin": "21",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        133.77,
+        105.27
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J1",
+      "pin": "22",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        133.77,
+        102.73
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J1",
+      "pin": "23",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        136.31,
+        105.27
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J1",
+      "pin": "24",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        136.31,
+        102.73
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J1",
+      "pin": "25",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        138.85,
+        105.27
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J1",
+      "pin": "26",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        138.85,
+        102.73
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J1",
+      "pin": "27",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        141.39,
+        105.27
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J1",
+      "pin": "28",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        141.39,
+        102.73
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J1",
+      "pin": "29",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        143.93,
+        105.27
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J1",
+      "pin": "30",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        143.93,
+        102.73
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J1",
+      "pin": "31",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        146.47,
+        105.27
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J1",
+      "pin": "32",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        146.47,
+        102.73
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J1",
+      "pin": "33",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        149.01,
+        105.27
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J1",
+      "pin": "34",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        149.01,
+        102.73
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J1",
+      "pin": "35",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        151.55,
+        105.27
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J1",
+      "pin": "36",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        151.55,
+        102.73
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J1",
+      "pin": "37",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        154.09,
+        105.27
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J1",
+      "pin": "38",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        154.09,
+        102.73
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J1",
+      "pin": "39",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        156.63,
+        105.27
+      ],
+      "plated": true
+    },
+    {
+      "ref": "J1",
+      "pin": "40",
+      "drill_x_mm": 1.02,
+      "drill_y_mm": 1.02,
+      "xy": [
+        156.63,
+        102.73
+      ],
+      "plated": true
+    }
+  ],
+  "source_hashes": {
+    "source/design.json": "516e412ab3636aa70b8466e1c4387c50afd8dd66630579b73575831e5b687967",
+    "source/core_layout.json": "08d6de287255375ce44ef46264245cd770427cc7b1c7b54461d0499528ce4576",
+    "source/placed_components.json": "993e35605f5d0088c03c36c154f3aaefc98b5e88be98dfb9948fec40b44d2b39",
+    "validation/netlist.xml": "6010cd365671e9f389b8b37a1be27a24d2108354de440743c306e22f5df5ca25",
+    "kicad/robot_hat_rev_b.kicad_pcb": "eeeceb920d5cfa37a9331faa7a6eb1a2f85b8ad674011e4e6a4a34e542653ec3"
+  }
+}

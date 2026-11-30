@@ -1,0 +1,1524 @@
+{
+  "coordinate_system": "mm from target board top-left, MCU centre fixed at (24,23)",
+  "segments": [
+    {
+      "net": "3V3_LOGIC",
+      "start": [
+        14.0,
+        38.78
+      ],
+      "end": [
+        14.0,
+        40.1625
+      ],
+      "width": 0.2,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "3V3_LOGIC",
+      "start": [
+        34.5,
+        36.78
+      ],
+      "end": [
+        34.5,
+        38.1625
+      ],
+      "width": 0.2,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "3V3_PI",
+      "start": [
+        7.63,
+        26.25
+      ],
+      "end": [
+        9.1,
+        26.25
+      ],
+      "width": 0.2,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "3V3_LOGIC",
+      "start": [
+        13.37,
+        25.75
+      ],
+      "end": [
+        11.9,
+        25.75
+      ],
+      "width": 0.2,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "IMU_3V3",
+      "start": [
+        35.48,
+        20.25
+      ],
+      "end": [
+        36.6125,
+        20.25
+      ],
+      "width": 0.2,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "IMU_3V3",
+      "start": [
+        37.25,
+        17.68
+      ],
+      "end": [
+        37.25,
+        18.8375
+      ],
+      "width": 0.2,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "IMU_CAP",
+      "start": [
+        38.25,
+        23.52
+      ],
+      "end": [
+        38.25,
+        22.1625
+      ],
+      "width": 0.2,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "3V3_LOGIC",
+      "start": [
+        39.08,
+        15.05
+      ],
+      "end": [
+        40.35,
+        15.05
+      ],
+      "width": 0.2,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "OLED_3V3",
+      "start": [
+        43.52,
+        15.05
+      ],
+      "end": [
+        42.25,
+        15.05
+      ],
+      "width": 0.2,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "3V3_LOGIC",
+      "start": [
+        11.7,
+        38.78
+      ],
+      "end": [
+        14.0,
+        38.78
+      ],
+      "width": 0.25,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "3V3_LOGIC",
+      "start": [
+        36.7,
+        36.78
+      ],
+      "end": [
+        34.5,
+        36.78
+      ],
+      "width": 0.25,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "IMU_3V3",
+      "start": [
+        35.1875,
+        18.5
+      ],
+      "end": [
+        35.48,
+        18.7925
+      ],
+      "width": 0.25,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "IMU_3V3",
+      "start": [
+        35.48,
+        18.7925
+      ],
+      "end": [
+        35.48,
+        20.25
+      ],
+      "width": 0.25,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "IMU_3V3",
+      "start": [
+        35.48,
+        20.25
+      ],
+      "end": [
+        35.48,
+        22.0
+      ],
+      "width": 0.25,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "IMU_3V3",
+      "start": [
+        35.1875,
+        18.5
+      ],
+      "end": [
+        35.7,
+        18.0
+      ],
+      "width": 0.2,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "IMU_3V3",
+      "start": [
+        35.7,
+        18.0
+      ],
+      "end": [
+        37.25,
+        18.0
+      ],
+      "width": 0.2,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "IMU_3V3",
+      "start": [
+        37.25,
+        18.0
+      ],
+      "end": [
+        37.25,
+        17.68
+      ],
+      "width": 0.2,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "IMU_3V3",
+      "start": [
+        35.48,
+        20.25
+      ],
+      "end": [
+        35.48,
+        21.25
+      ],
+      "width": 0.15,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "IMU_3V3",
+      "start": [
+        35.48,
+        21.25
+      ],
+      "end": [
+        36.6125,
+        21.25
+      ],
+      "width": 0.15,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "IMU_3V3",
+      "start": [
+        35.48,
+        22.0
+      ],
+      "end": [
+        35.5,
+        23.25
+      ],
+      "width": 0.2,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "IMU_3V3",
+      "start": [
+        35.5,
+        23.25
+      ],
+      "end": [
+        38.75,
+        23.25
+      ],
+      "width": 0.2,
+      "layer": "B.Cu"
+    },
+    {
+      "net": "IMU_3V3",
+      "start": [
+        38.75,
+        23.25
+      ],
+      "end": [
+        39.0,
+        23.0
+      ],
+      "width": 0.2,
+      "layer": "B.Cu"
+    },
+    {
+      "net": "IMU_3V3",
+      "start": [
+        39.0,
+        23.0
+      ],
+      "end": [
+        38.75,
+        22.75
+      ],
+      "width": 0.15,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "IMU_3V3",
+      "start": [
+        38.75,
+        22.75
+      ],
+      "end": [
+        38.75,
+        22.1625
+      ],
+      "width": 0.15,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "OLED_3V3",
+      "start": [
+        42.25,
+        15.7
+      ],
+      "end": [
+        42.25,
+        15.05
+      ],
+      "width": 0.2,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "GND",
+      "start": [
+        14.0,
+        37.82
+      ],
+      "end": [
+        14,
+        37.25
+      ],
+      "width": 0.25,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "GND",
+      "start": [
+        11.7,
+        37.82
+      ],
+      "end": [
+        11.7,
+        37.25
+      ],
+      "width": 0.25,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "GND",
+      "start": [
+        34.5,
+        35.82
+      ],
+      "end": [
+        34.5,
+        35.25
+      ],
+      "width": 0.25,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "GND",
+      "start": [
+        36.7,
+        35.82
+      ],
+      "end": [
+        36.7,
+        35.25
+      ],
+      "width": 0.25,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "GND",
+      "start": [
+        6.67,
+        26.25
+      ],
+      "end": [
+        6.1,
+        26.25
+      ],
+      "width": 0.25,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "GND",
+      "start": [
+        14.33,
+        25.75
+      ],
+      "end": [
+        14.9,
+        25.75
+      ],
+      "width": 0.25,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "GND",
+      "start": [
+        34.52,
+        20.25
+      ],
+      "end": [
+        34.0,
+        20.25
+      ],
+      "width": 0.25,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "GND",
+      "start": [
+        37.25,
+        16.72
+      ],
+      "end": [
+        37.25,
+        16.2
+      ],
+      "width": 0.25,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "GND",
+      "start": [
+        38.25,
+        24.48
+      ],
+      "end": [
+        38.25,
+        25.0
+      ],
+      "width": 0.25,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "GND",
+      "start": [
+        34.52,
+        22.0
+      ],
+      "end": [
+        34.0,
+        22.0
+      ],
+      "width": 0.25,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "GND",
+      "start": [
+        38.12,
+        15.05
+      ],
+      "end": [
+        37.6,
+        15.05
+      ],
+      "width": 0.25,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "GND",
+      "start": [
+        44.48,
+        15.05
+      ],
+      "end": [
+        43.9,
+        14.2
+      ],
+      "width": 0.25,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "GND",
+      "start": [
+        15.28,
+        15.7
+      ],
+      "end": [
+        15.8,
+        15.7
+      ],
+      "width": 0.25,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "GND",
+      "start": [
+        9.1,
+        25.75
+      ],
+      "end": [
+        10.5,
+        25.75
+      ],
+      "width": 0.2,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "GND",
+      "start": [
+        40.35,
+        15.7
+      ],
+      "end": [
+        41.3,
+        15.7
+      ],
+      "width": 0.2,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "GND",
+      "start": [
+        36.6125,
+        19.75
+      ],
+      "end": [
+        36.1,
+        19.65
+      ],
+      "width": 0.2,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "GND",
+      "start": [
+        38.25,
+        18.8375
+      ],
+      "end": [
+        38.75,
+        18.8375
+      ],
+      "width": 0.2,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "GND",
+      "start": [
+        38.75,
+        18.8375
+      ],
+      "end": [
+        38.75,
+        18.15
+      ],
+      "width": 0.2,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "GND",
+      "start": [
+        38.75,
+        18.15
+      ],
+      "end": [
+        38.5,
+        17.9
+      ],
+      "width": 0.2,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "GND",
+      "start": [
+        38.5,
+        17.9
+      ],
+      "end": [
+        38.5,
+        17.7
+      ],
+      "width": 0.2,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "GND",
+      "start": [
+        14.0,
+        43.0
+      ],
+      "end": [
+        14.0,
+        45.8375
+      ],
+      "width": 0.25,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "GND",
+      "start": [
+        14.0,
+        45.8375
+      ],
+      "end": [
+        14,
+        46.6
+      ],
+      "width": 0.25,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "GND",
+      "start": [
+        34.5,
+        41.0
+      ],
+      "end": [
+        34.5,
+        43.8375
+      ],
+      "width": 0.25,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "GND",
+      "start": [
+        34.5,
+        43.8375
+      ],
+      "end": [
+        34.5,
+        44.7
+      ],
+      "width": 0.25,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "MCU_USB_DP",
+      "start": [
+        24.400000000000006,
+        19.0
+      ],
+      "end": [
+        24.400000000000006,
+        19.5625
+      ],
+      "width": 0.15,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "MCU_USB_DP",
+      "start": [
+        22.900000000000006,
+        16.08
+      ],
+      "end": [
+        22.900000000000006,
+        17.5
+      ],
+      "width": 0.15,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "MCU_USB_DP",
+      "start": [
+        22.900000000000006,
+        17.5
+      ],
+      "end": [
+        24.400000000000006,
+        19.0
+      ],
+      "width": 0.15,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "MCU_USB_DM",
+      "start": [
+        24.799999999999997,
+        19.5625
+      ],
+      "end": [
+        24.775000000000006,
+        19.537499999999994
+      ],
+      "width": 0.15,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "MCU_USB_DM",
+      "start": [
+        24.775000000000006,
+        19.537499999999994
+      ],
+      "end": [
+        24.775000000000006,
+        18.899264000000002
+      ],
+      "width": 0.15,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "MCU_USB_DM",
+      "start": [
+        24.775000000000006,
+        18.899264000000002
+      ],
+      "end": [
+        23.900000000000006,
+        18.024264000000002
+      ],
+      "width": 0.15,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "MCU_USB_DM",
+      "start": [
+        23.900000000000006,
+        18.024264000000002
+      ],
+      "end": [
+        23.900000000000006,
+        16.08
+      ],
+      "width": 0.15,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "3V3_PI",
+      "start": [
+        15.68,
+        7.625
+      ],
+      "end": [
+        17.095,
+        7.625
+      ],
+      "width": 0.2,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "GND",
+      "start": [
+        14.72,
+        7.625
+      ],
+      "end": [
+        14.2,
+        7.625
+      ],
+      "width": 0.2,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "USB_DP",
+      "start": [
+        8.545,
+        12.35
+      ],
+      "end": [
+        7.3,
+        12.35
+      ],
+      "width": 0.15,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "USB_DP",
+      "start": [
+        8.545,
+        13.35
+      ],
+      "end": [
+        7.3,
+        13.35
+      ],
+      "width": 0.15,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "USB_DP",
+      "start": [
+        7.3,
+        12.35
+      ],
+      "end": [
+        7.3,
+        13.35
+      ],
+      "width": 0.15,
+      "layer": "B.Cu"
+    },
+    {
+      "net": "USB_DM",
+      "start": [
+        8.545,
+        11.85
+      ],
+      "end": [
+        9.65,
+        11.85
+      ],
+      "width": 0.15,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "USB_DM",
+      "start": [
+        9.65,
+        11.85
+      ],
+      "end": [
+        9.65,
+        12.85
+      ],
+      "width": 0.15,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "USB_DM",
+      "start": [
+        9.65,
+        12.85
+      ],
+      "end": [
+        8.545,
+        12.85
+      ],
+      "width": 0.15,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "USB_DM",
+      "start": [
+        9.65,
+        12.3
+      ],
+      "end": [
+        10.9625,
+        12.3
+      ],
+      "width": 0.3,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "USB_DP",
+      "start": [
+        8.545,
+        13.35
+      ],
+      "end": [
+        9.5,
+        13.35
+      ],
+      "width": 0.3,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "USB_DP",
+      "start": [
+        9.5,
+        13.35
+      ],
+      "end": [
+        10.35,
+        14.2
+      ],
+      "width": 0.3,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "USB_DP",
+      "start": [
+        10.35,
+        14.2
+      ],
+      "end": [
+        10.9625,
+        14.2
+      ],
+      "width": 0.3,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "USB_DM",
+      "start": [
+        10.9625,
+        12.3
+      ],
+      "end": [
+        13.2375,
+        12.3
+      ],
+      "width": 0.3,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "USB_DP",
+      "start": [
+        10.9625,
+        14.2
+      ],
+      "end": [
+        13.2375,
+        14.2
+      ],
+      "width": 0.3,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "USB_DM",
+      "start": [
+        13.2375,
+        12.3
+      ],
+      "end": [
+        14.85,
+        12.3
+      ],
+      "width": 0.3,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "USB_DM",
+      "start": [
+        14.85,
+        12.3
+      ],
+      "end": [
+        14.85,
+        13.65
+      ],
+      "width": 0.3,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "USB_DM",
+      "start": [
+        14.85,
+        13.65
+      ],
+      "end": [
+        15.3,
+        14.1
+      ],
+      "width": 0.3,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "USB_DM",
+      "start": [
+        15.3,
+        14.1
+      ],
+      "end": [
+        22.91,
+        14.1
+      ],
+      "width": 0.3,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "USB_DM",
+      "start": [
+        22.91,
+        14.1
+      ],
+      "end": [
+        23.9,
+        15.09
+      ],
+      "width": 0.3,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "USB_DP",
+      "start": [
+        13.2375,
+        14.2
+      ],
+      "end": [
+        14.2,
+        14.2
+      ],
+      "width": 0.3,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "USB_DP",
+      "start": [
+        14.2,
+        14.2
+      ],
+      "end": [
+        14.55,
+        14.55
+      ],
+      "width": 0.3,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "USB_DP",
+      "start": [
+        14.55,
+        14.55
+      ],
+      "end": [
+        22.36,
+        14.55
+      ],
+      "width": 0.3,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "USB_DP",
+      "start": [
+        22.36,
+        14.55
+      ],
+      "end": [
+        22.9,
+        15.09
+      ],
+      "width": 0.3,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "GND",
+      "start": [
+        13.2375,
+        13.25
+      ],
+      "end": [
+        14.25,
+        13.25
+      ],
+      "width": 0.25,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "USB_VBUS",
+      "start": [
+        10.9625,
+        13.25
+      ],
+      "end": [
+        12.1,
+        13.25
+      ],
+      "width": 0.2,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "USB_VBUS",
+      "start": [
+        12.1,
+        13.25
+      ],
+      "end": [
+        12.1,
+        14.0
+      ],
+      "width": 0.2,
+      "layer": "B.Cu"
+    },
+    {
+      "net": "USB_VBUS",
+      "start": [
+        12.1,
+        14.0
+      ],
+      "end": [
+        13.15,
+        15.05
+      ],
+      "width": 0.2,
+      "layer": "B.Cu"
+    },
+    {
+      "net": "USB_VBUS",
+      "start": [
+        13.15,
+        15.05
+      ],
+      "end": [
+        13.7,
+        15.05
+      ],
+      "width": 0.2,
+      "layer": "B.Cu"
+    },
+    {
+      "net": "USB_VBUS",
+      "start": [
+        13.7,
+        15.05
+      ],
+      "end": [
+        14.32,
+        15.67
+      ],
+      "width": 0.2,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "USB_VBUS",
+      "start": [
+        14.32,
+        15.67
+      ],
+      "end": [
+        14.32,
+        15.7
+      ],
+      "width": 0.2,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "MCU_XIN",
+      "start": [
+        23.9,
+        32.82
+      ],
+      "end": [
+        23.9,
+        35.3
+      ],
+      "width": 0.15,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "MCU_XIN",
+      "start": [
+        23.9,
+        35.3
+      ],
+      "end": [
+        22.95,
+        36.25
+      ],
+      "width": 0.15,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "MCU_XIN",
+      "start": [
+        22.95,
+        36.25
+      ],
+      "end": [
+        22.7,
+        36.25
+      ],
+      "width": 0.15,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "MCU_XTAL_OUT",
+      "start": [
+        24.4,
+        32.5125
+      ],
+      "end": [
+        24.4,
+        34.05
+      ],
+      "width": 0.15,
+      "layer": "F.Cu"
+    },
+    {
+      "net": "MCU_XTAL_OUT",
+      "start": [
+        24.4,
+        34.05
+      ],
+      "end": [
+        24.9,
+        34.55
+      ],
+      "width": 0.15,
+      "layer": "F.Cu"
+    }
+  ],
+  "vias": [
+    {
+      "net": "IMU_3V3",
+      "at": [
+        35.5,
+        23.25
+      ],
+      "size": 0.6,
+      "drill": 0.3
+    },
+    {
+      "net": "IMU_3V3",
+      "at": [
+        39.0,
+        23.0
+      ],
+      "size": 0.6,
+      "drill": 0.3
+    },
+    {
+      "net": "GND",
+      "at": [
+        14,
+        37.25
+      ],
+      "size": 0.6,
+      "drill": 0.3
+    },
+    {
+      "net": "GND",
+      "at": [
+        11.7,
+        37.25
+      ],
+      "size": 0.6,
+      "drill": 0.3
+    },
+    {
+      "net": "GND",
+      "at": [
+        34.5,
+        35.25
+      ],
+      "size": 0.6,
+      "drill": 0.3
+    },
+    {
+      "net": "GND",
+      "at": [
+        36.7,
+        35.25
+      ],
+      "size": 0.6,
+      "drill": 0.3
+    },
+    {
+      "net": "GND",
+      "at": [
+        6.1,
+        26.25
+      ],
+      "size": 0.6,
+      "drill": 0.3
+    },
+    {
+      "net": "GND",
+      "at": [
+        14.9,
+        25.75
+      ],
+      "size": 0.6,
+      "drill": 0.3
+    },
+    {
+      "net": "GND",
+      "at": [
+        34.0,
+        20.25
+      ],
+      "size": 0.6,
+      "drill": 0.3
+    },
+    {
+      "net": "GND",
+      "at": [
+        37.25,
+        16.2
+      ],
+      "size": 0.6,
+      "drill": 0.3
+    },
+    {
+      "net": "GND",
+      "at": [
+        38.25,
+        25.0
+      ],
+      "size": 0.6,
+      "drill": 0.3
+    },
+    {
+      "net": "GND",
+      "at": [
+        34.0,
+        22.0
+      ],
+      "size": 0.6,
+      "drill": 0.3
+    },
+    {
+      "net": "GND",
+      "at": [
+        37.6,
+        15.05
+      ],
+      "size": 0.6,
+      "drill": 0.3
+    },
+    {
+      "net": "GND",
+      "at": [
+        43.9,
+        14.2
+      ],
+      "size": 0.6,
+      "drill": 0.3
+    },
+    {
+      "net": "GND",
+      "at": [
+        15.8,
+        15.7
+      ],
+      "size": 0.6,
+      "drill": 0.3
+    },
+    {
+      "net": "GND",
+      "at": [
+        10.5,
+        25.75
+      ],
+      "size": 0.6,
+      "drill": 0.3
+    },
+    {
+      "net": "GND",
+      "at": [
+        41.3,
+        15.7
+      ],
+      "size": 0.6,
+      "drill": 0.3
+    },
+    {
+      "net": "GND",
+      "at": [
+        36.1,
+        19.65
+      ],
+      "size": 0.6,
+      "drill": 0.3
+    },
+    {
+      "net": "GND",
+      "at": [
+        38.5,
+        17.7
+      ],
+      "size": 0.6,
+      "drill": 0.3
+    },
+    {
+      "net": "GND",
+      "at": [
+        14,
+        46.6
+      ],
+      "size": 0.6,
+      "drill": 0.3
+    },
+    {
+      "net": "GND",
+      "at": [
+        34.5,
+        44.7
+      ],
+      "size": 0.6,
+      "drill": 0.3
+    },
+    {
+      "net": "GND",
+      "at": [
+        14.2,
+        7.625
+      ],
+      "size": 0.6,
+      "drill": 0.3
+    },
+    {
+      "net": "USB_DP",
+      "at": [
+        7.3,
+        12.35
+      ],
+      "size": 0.6,
+      "drill": 0.3
+    },
+    {
+      "net": "USB_DP",
+      "at": [
+        7.3,
+        13.35
+      ],
+      "size": 0.6,
+      "drill": 0.3
+    },
+    {
+      "net": "GND",
+      "at": [
+        6.5,
+        12.85
+      ],
+      "size": 0.6,
+      "drill": 0.3
+    },
+    {
+      "net": "GND",
+      "at": [
+        14.25,
+        13.25
+      ],
+      "size": 0.6,
+      "drill": 0.3
+    },
+    {
+      "net": "USB_VBUS",
+      "at": [
+        12.1,
+        13.25
+      ],
+      "size": 0.6,
+      "drill": 0.3
+    },
+    {
+      "net": "USB_VBUS",
+      "at": [
+        13.7,
+        15.05
+      ],
+      "size": 0.6,
+      "drill": 0.3
+    },
+    {
+      "net": "GND",
+      "at": [
+        21.4,
+        34.5
+      ],
+      "size": 0.6,
+      "drill": 0.25
+    },
+    {
+      "net": "GND",
+      "at": [
+        26.7,
+        36.2
+      ],
+      "size": 0.6,
+      "drill": 0.25
+    }
+  ],
+  "zones": [
+    {
+      "net": "GND",
+      "layer": "F.Cu",
+      "priority": 1,
+      "points": [
+        [
+          21.200000000000003,
+          31.0
+        ],
+        [
+          26.799999999999997,
+          31.0
+        ],
+        [
+          27.200000000000003,
+          31.400000000000006
+        ],
+        [
+          27.200000000000003,
+          37.7
+        ],
+        [
+          20.799999999999997,
+          37.7
+        ],
+        [
+          20.799999999999997,
+          31.400000000000006
+        ]
+      ],
+      "clearance": 0.15
+    },
+    {
+      "net": "GND",
+      "layer": "In2.Cu",
+      "priority": 8,
+      "clearance": 0.2,
+      "points": [
+        [
+          6.1,
+          11.7
+        ],
+        [
+          8.0,
+          11.7
+        ],
+        [
+          8.0,
+          14.0
+        ],
+        [
+          6.1,
+          14.0
+        ]
+      ]
+    }
+  ],
+  "notes": [
+    "USB MCU-side fanout is translated from Raspberry Pi RP2350A Minimal R4-S1; retain reference MIT licence.",
+    "No complete USB connector-to-ESD-to-series-resistor route is asserted: remaining pair must be completed and checked.",
+    "Ground vias outside capacitor pads avoid additional via-in-pad solder wicking. UART and OLED-switch ground vias are under non-exposed leaded-package bodies and must be tented.",
+    "The small crystal F.Cu GND guard restores a reference polygon omitted from the initial six regulator zones."
+  ]
+}

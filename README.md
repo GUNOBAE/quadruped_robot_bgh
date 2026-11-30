@@ -1,301 +1,72 @@
 # Quadruped Robot Dog
 
-🌐 **Language:** **English** | [한국어](README_KR.md)
+**English** · [한국어](README_KR.md)
 
-> **Project status: Paused / Redesign planned**
+A Raspberry Pi quadruped with 12 leg servos, a moving head, ears and tail, two displays, a camera, and audio. The current work replaces the prototype's module-to-module wiring with a custom controller board while retaining the existing servo power distribution.
 
-<p align="center">
-  <img src="docs/images/v1-prototype.webp" width="760" alt="Version 1 quadruped robot dog prototype">
-  <br>
-  <sub>Version 1 prototype before the locomotion-focused redesign</sub>
-</p>
+**Current focus: Robot Controller Rev B — a four-layer Raspberry Pi 5 add-on board designed in KiCad.**
 
-This repository documents my personal quadruped robot project.
+**CAD status:** routing is complete, ERC reports zero violations, and PCB DRC reports zero errors and zero unconnected items. Nine retained warnings are documented in [Validation](hardware/robot_hat/rev_b/validation/VALIDATION.md). Prototype fabrication, assembly, and bench validation are the next stage.
 
-The first prototype was designed as a relatively feature-rich robot dog with four articulated legs, a moving head, ears, tail, displays, camera, speaker, and several sensors. Most of the mechanical structure was built, and individual actuators and peripherals were tested.
-
-However, during integration I found that I had added too many secondary features before achieving reliable locomotion. The robot became heavier than expected, the center of mass became less favorable, and the overall control system became unnecessarily complex.
-
-The project is therefore currently paused while I redesign it around one priority:
-
-> **Reliable quadruped locomotion first. Everything else comes later.**
-
----
-
-## Project Goal
-
-The long-term goal is to build a small quadruped platform that can be used to study:
-
-- Leg kinematics
-- Servo control
-- Gait generation
-- IMU-based stabilization
-- ROS 2 integration
-- Simulation and Sim2Real workflows
-
-The next version will intentionally be simpler than the first prototype.
-
-Instead of trying to make a fully featured robot dog from the beginning, the redesign will focus on creating a stable 12-DOF walking platform first.
-
----
-
-## Version 1 Prototype
-
-The first version was physically assembled with a large number of additional features.
-
-### Actuation
-
-- 12 servos for the four legs
-- 2 servos for the head
-- 2 servos for the ears
-- 1 servo for the tail
-- **17 servos in total**
-
-### Electronics and peripherals
-
-- Raspberry Pi 5
-- PCA9685 servo controller
-- IMU
-- Battery monitoring
-- OLED displays
-- Camera
-- Speaker / amplifier
-- DC-DC buck converters
-- Battery and power distribution system
-
-The leg mechanism used a linkage structure that required careful servo calibration and neutral-position alignment.
+**Design files:** [KiCad project](hardware/robot_hat/rev_b/kicad/robot_hat_rev_b.kicad_pro) · [Schematic PDF](hardware/robot_hat/rev_b/manufacturing/schematic.pdf) · [Gerber ZIP](hardware/robot_hat/rev_b/manufacturing/robot_hat_rev_b_gerbers.zip) · [BOM / CPL](hardware/robot_hat/rev_b/manufacturing/) · [Validation](hardware/robot_hat/rev_b/validation/VALIDATION.md)
 
 <p align="center">
-  <img src="docs/images/servo-calibration.webp" width="650" alt="Servo neutral-position calibration reference">
+  <img src="docs/images/v1-prototype.webp" width="720" alt="The original quadruped robot prototype">
   <br>
-  <sub>Servo neutral-position / linkage calibration reference used during Version 1</sub>
+  <sub>The existing robot. Rev B is an electronics redesign, not a photograph of an assembled new PCB.</sub>
 </p>
 
-The mechanical design, wiring, and circuit layout were created and iterated during the first prototype stage.
+## Start here
 
-### Version 1 Wiring
-
-<p align="center">
-  <img src="docs/images/v1-circuit.webp" width="900" alt="Version 1 quadruped robot wiring diagram">
-  <br>
-  <sub>Version 1 wiring diagram — kept as an archive of the original feature-heavy architecture</sub>
-</p>
-
-The next revision will simplify the power distribution and remove non-essential peripherals before locomotion work resumes.
-
----
-
-## Why Version 1 Was Paused
-
-The first prototype taught me an important lesson: a robot can have many working subsystems while the overall system is still not ready to perform its main task.
-
-The largest problems were:
-
-### 1. Too much weight
-
-The head mechanism, ear servos, tail, speaker, displays, camera, structural parts, wiring, and additional electronics increased the total mass significantly.
-
-This made the leg servos work harder and reduced the margin available for stable walking.
-
-### 2. Unfavorable weight distribution
-
-The upper structure added mass above the leg frame, making the center of mass higher and increasing the difficulty of keeping the robot stable during motion.
-
-### 3. Excessive system complexity
-
-The project included locomotion, head motion, ear motion, tail motion, displays, audio, camera input, sensing, and power management at the same time.
-
-For a first quadruped project, this created too many variables to debug simultaneously.
-
-### 4. Locomotion was not mature enough
-
-Individual motors and modules could be tested, but reliable standing and walking had not yet been achieved.
-
-Because locomotion is the core function of a quadruped, continuing to add secondary features would have made the project harder rather than better.
-
----
-
-## Redesign Direction
-
-The next revision will use a **locomotion-first architecture**.
-
-Planned changes include:
-
-- Remove the head assembly
-- Remove the ear mechanism
-- Remove the tail mechanism
-- Remove the speaker
-- Remove non-essential displays and decorative electronics
-- Reduce wiring and structural mass
-- Lower the center of mass
-- Keep only the components required for locomotion and state estimation
-- Focus on 12-DOF leg control
-- Validate standing before walking
-- Validate slow gait before faster gait
-
-Optional features can be added again later, but only after the base platform can walk reliably.
-
----
-
-## Planned Core Hardware
-
-The next version is expected to keep the following core hardware:
-
-| Category | Planned Component |
+| Read or inspect | Location |
 | --- | --- |
-| Main Computer | Raspberry Pi 5 (16 GB) |
-| Operating System | Ubuntu 24.04 LTS |
-| ROS | ROS 2 Jazzy |
-| Leg Actuation | 12 servo motors |
-| Servo Control | PCA9685-based servo control |
-| State Estimation | IMU |
-| Power | Battery + DC-DC regulation |
-| Mechanical Structure | 12-DOF quadruped frame |
+| Hardware project and revision status | [Robot Controller Rev B](hardware/robot_hat/rev_b/README.md) |
+| Power and communication architecture | [Architecture](hardware/robot_hat/rev_b/docs/ARCHITECTURE.md) |
+| Raspberry Pi and external connector assignments | [Pinout](hardware/robot_hat/rev_b/docs/PINOUT.md) |
+| JLCPCB fabrication and assembly workflow | [Manufacturing](hardware/robot_hat/rev_b/docs/MANUFACTURING.md) |
+| First-power and integration procedure | [Bring-up](hardware/robot_hat/rev_b/docs/BRINGUP.md) |
+| Compiled diagnostic firmware and UART protocol | [Firmware](hardware/robot_hat/rev_b/firmware/README.md) |
+| Original project notes | [September 2026 archive](docs/archive/README_2026-09-28.md) |
 
-The exact configuration may change during the redesign.
+## What is being built
 
----
+The board consolidates control, sensing, low-voltage power conversion, and peripheral connections. Servo power stays on the existing external 6 V converters.
 
-## Software Architecture
-
-The current plan is to reorganize the system into ROS 2 nodes instead of keeping all hardware logic in one program.
-
-A possible structure is:
-
-```text
-ROS 2
-│
-├── servo_driver_node
-│     └── Sends commands to leg servos
-│
-├── imu_node
-│     └── Publishes orientation / acceleration data
-│
-├── gait_controller_node
-│     └── Generates leg trajectories
-│
-├── state_estimator_node
-│     └── Estimates robot body state
-│
-└── high_level_controller
-      └── Standing / walking commands
-```
-
-This architecture is still provisional and may change as the project develops.
-
----
-
-## Development Strategy
-
-The redesign will be developed in stages.
-
-### Stage 1 — Mechanical simplification
-
-- Remove non-essential mechanisms
-- Reduce mass
-- Check joint range and interference
-- Recalibrate all leg servos
-
-### Stage 2 — Basic leg control
-
-- Command each joint independently
-- Verify joint directions
-- Define neutral pose
-- Set safe joint limits
-
-### Stage 3 — Standing
-
-- Implement forward and inverse kinematics
-- Move all four feet to defined target positions
-- Achieve stable static standing
-
-### Stage 4 — Walking
-
-- Implement a slow crawl gait
-- Tune step height, stride length, and timing
-- Add trot gait after basic walking becomes stable
-
-### Stage 5 — Feedback control
-
-- Integrate IMU feedback
-- Compensate for body roll and pitch
-- Improve stability during walking
-
-### Stage 6 — Simulation / Sim2Real
-
-After the physical model and joint definitions become stable, I plan to build a simulation model and explore reinforcement learning and Sim2Real workflows.
-
----
-
-## Current Status
-
-| Item | Status |
+| Function | Rev B design |
 | --- | --- |
-| Mechanical V1 prototype | ✅ Built |
-| Leg mechanisms | ✅ Built |
-| Head / ears / tail | ✅ Built in V1 |
-| Individual servo tests | ✅ Tested |
-| Sensor / peripheral tests | ✅ Partially tested |
-| Full ROS 2 integration | ⏸️ Paused |
-| Stable standing | ⏳ Planned |
-| Reliable walking | ⏳ Planned |
-| Lightweight V2 redesign | ⏳ Planned |
-| Simulation model | ⏳ Planned |
-| Sim2Real | ⏳ Future goal |
+| Main computer | Raspberry Pi 5, connected through its 40-pin header |
+| Actuator controller | RP2354A microcontroller with two PCA9685 PWM controllers |
+| Actuation | 12 leg signals + 4 head/ear signals + 1 tail signal |
+| Motion sensing | BNO085 IMU on a dedicated Raspberry Pi SPI interface |
+| Battery monitoring | INA229 with an external high-side shunt before the power branches |
+| Displays | Two external SPI OLED modules |
+| Audio | MAX98357A I²S amplifier and an external speaker |
+| Camera | Direct camera-to-Pi CSI connection; clearance is reserved on the add-on board |
+| Service connection | USB-C to the microcontroller, USB 2.0 Full Speed |
+| Fabrication target | Custom 75 × 56.5 mm HAT-style PCB, four layers, predominantly top-side SMT |
 
----
+The 75 mm board width extends the 65 mm legacy HAT reference by 10 mm. Enclosure fit, camera/PCIe cable access, and cooler clearance still require a physical fit check.
 
-## Archived Version 1 Materials
+The normal control path is **Pi UART → microcontroller → two independent I²C buses → PCA9685 PWM outputs**. The IMU, displays, and audio use separate Pi peripheral interfaces. USB-C is a service interface; the camera ribbon and PCIe ribbon keep their native Raspberry Pi functions.
 
-I still have several design files from the first prototype, including:
+## What has been demonstrated
 
-- Fusion 360 assembly
-- Fritzing circuit design
-- Wiring diagram
-- Servo calibration reference
-- Prototype photographs
+The original robot was physically assembled and controlled with a separate hardcoded program. That working program has not yet been added to this repository. The historical [`test_code/callibration.py`](test_code/callibration.py) is a calibration example, not the Rev B firmware or a complete record of the robot's control software.
 
-These files represent the **Version 1 architecture** and may not match the future lightweight redesign.
+The new [diagnostic firmware](hardware/robot_hat/rev_b/firmware/README.md) has a successful RP2354A cross-build and [recorded protocol checks](hardware/robot_hat/rev_b/firmware/VALIDATION.json). It keeps PWM permanently disabled in this image while providing framed UART diagnostics, PCA9685 initialization, and INA229 bus-voltage/shunt-voltage/die-temperature telemetry. It has not run on the physical Rev B board. Motion control, calibrated battery current/energy/SOC, and USB CDC are not implemented.
 
-They will be cleaned up and organized in this repository when the project resumes.
+The [hardware validation report](hardware/robot_hat/rev_b/validation/VALIDATION.md) records the completed CAD checks and remaining release work. Thermal performance, electrical noise, and operation on the robot will be evaluated on the manufactured prototype.
 
----
+## Development sequence
 
-## Notes
+1. Review the completed CAD checks and recorded exceptions for the routed revision.
+2. Resolve component sourcing and verify the manufacturer’s assembly preview.
+3. Assemble a small prototype batch and validate power, communication, and PWM behavior on the bench.
+4. Port the existing control program to the documented connector and channel assignments.
+5. Integrate the board with the robot, then continue locomotion, state estimation, and ROS 2 work.
 
-This repository currently documents an unfinished project.
+The earlier plan to remove the head, ears, tail, speaker, and displays is retained in the archive as project history. The current electronics revision includes these functions.
 
-I am intentionally keeping the first prototype and its problems documented because the redesign decisions came directly from those failures.
+## References and credits
 
-The main lesson from Version 1 was simple:
-
-> **A quadruped should learn to stand and walk before it learns to look like a dog.**
-
-The next revision will be smaller in scope, lighter, easier to debug, and much more focused on locomotion.
-
----
-
-## Roadmap
-
-- [x] Build first mechanical prototype
-- [x] Assemble 12-DOF leg system
-- [x] Build head, ear, and tail mechanisms
-- [x] Test individual actuators and peripherals
-- [ ] Remove non-essential V1 hardware
-- [ ] Reduce robot weight
-- [ ] Recalibrate all joints
-- [ ] Create clean ROS 2 hardware interface
-- [ ] Implement standing controller
-- [ ] Implement crawl gait
-- [ ] Implement trot gait
-- [ ] Add IMU-based stabilization
-- [ ] Create simulation model
-- [ ] Explore Sim2Real
-
----
-
-## License / Credits
-
-This repository is currently a personal development log.
-
-Licensing and third-party design credits will be organized before the project is published as a complete reproducible build.
+Manufacturer documentation and design references are listed in [Sources](hardware/robot_hat/rev_b/docs/SOURCES.md). Historical photographs and wiring illustrations are retained in `docs/images/`. Third-party component libraries retain their respective licences; a project-wide hardware/software licence has not yet been selected.

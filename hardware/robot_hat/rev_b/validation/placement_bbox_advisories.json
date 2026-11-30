@@ -1,0 +1,17 @@
+{
+  "method": "Axis-aligned courtyard bounds, including line width; advisory only. KiCad DRC uses actual courtyard geometry and layers.",
+  "overlapping_bounds": [
+    [
+      "J1",
+      "U14"
+    ],
+    [
+      "R105",
+      "R106"
+    ]
+  ],
+  "interpretation": [
+    "J1 is on the underside; U14 is on the top side.",
+    "R105 and R106 retain the reference placement; coarse line-width bounds touch."
+  ]
+}

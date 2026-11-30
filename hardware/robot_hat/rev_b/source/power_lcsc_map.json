@@ -1,0 +1,175 @@
+{
+  "verified_date": "2026-11-30",
+  "scope": "Exact MPN to catalog identifier mapping for previously blank power-component LCSC fields. Catalog identity is verified; live PCBA stock, procurement, process and minimum quantities are not reserved.",
+  "mapping": {
+    "B2P-VH(LF)(SN)": {
+      "lcsc": "C160315",
+      "source_url": "https://www.lcsc.com/product-detail/Wire-To-Board-Connector_JST-B2P-VH-LF-SN_C160315.html",
+      "identity": "JST VH 2P, 3.96 mm, through-hole; manual assembly",
+      "verification": "Exact manufacturer part number matched on LCSC or JLCPCB catalog page"
+    },
+    "RC0603FR-07100KL": {
+      "lcsc": "C14675",
+      "source_url": "https://www.lcsc.com/product-detail/Chip-Resistor-Surface-Mount_YAGEO-RC0603FR-07100KL_C14675.html",
+      "identity": "100 kohm 1%, 0603",
+      "verification": "Exact manufacturer part number matched on LCSC or JLCPCB catalog page"
+    },
+    "BZT52C12-7-F": {
+      "lcsc": "C124196",
+      "source_url": "https://www.lcsc.com/ko/product-detail/zener-diodes_diodes-incorporated-bzt52c12-7-f_C124196.html",
+      "identity": "Diodes Inc., 12 V zener, SOD-123",
+      "verification": "Exact manufacturer part number matched on LCSC or JLCPCB catalog page"
+    },
+    "GRM188R71H104KA93D": {
+      "lcsc": "C77055",
+      "source_url": "https://www.lcsc.com/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_muRata-GRM188R71H104KA93D_C77055.html",
+      "identity": "100 nF 50 V X7R 10%, 0603",
+      "verification": "Exact manufacturer part number matched on LCSC or JLCPCB catalog page"
+    },
+    "RC0603FR-0749K9L": {
+      "lcsc": "C114624",
+      "source_url": "https://jlcpcb.com/partdetail/YAGEO-RC0603FR0749K9L/C114624",
+      "identity": "49.9 kohm 1%, 0603",
+      "verification": "Exact manufacturer part number matched on LCSC or JLCPCB catalog page"
+    },
+    "RC0603FR-076K49L": {
+      "lcsc": "C163421",
+      "source_url": "https://www.lcsc.com/pl/product-detail/C163421.html",
+      "identity": "6.49 kohm 1%, 0603",
+      "verification": "Exact manufacturer part number matched on LCSC or JLCPCB catalog page"
+    },
+    "GRM188R71H103KA01D": {
+      "lcsc": "C77053",
+      "source_url": "https://www.lcsc.com/product-detail/C77053.html",
+      "identity": "10 nF 50 V X7R 10%, 0603",
+      "verification": "Exact manufacturer part number matched on LCSC or JLCPCB catalog page"
+    },
+    "RC0603FR-0730K1L": {
+      "lcsc": "C137745",
+      "source_url": "https://www.lcsc.com/product-detail/C137745.html",
+      "identity": "30.1 kohm 1%, 0603",
+      "verification": "Exact manufacturer part number matched on LCSC or JLCPCB catalog page"
+    },
+    "GRM188R71H473KA61D": {
+      "lcsc": "C86027",
+      "source_url": "https://www.lcsc.com/product-detail/C86027.html",
+      "identity": "47 nF 50 V X7R 10%, 0603",
+      "verification": "Exact manufacturer part number matched on LCSC or JLCPCB catalog page"
+    },
+    "RT0603BRD0775KL": {
+      "lcsc": "C723587",
+      "source_url": "https://jlcpcb.com/partdetail/YAGEO-RT0603BRD0775KL/C723587",
+      "identity": "75 kohm 0.1%, 0603",
+      "verification": "Exact manufacturer part number matched on LCSC or JLCPCB catalog page"
+    },
+    "RT0603BRD0710KL": {
+      "lcsc": "C95204",
+      "source_url": "https://www.lcsc.com/ko/product-detail/C95204.html",
+      "identity": "10 kohm 0.1%, 0603",
+      "verification": "Exact manufacturer part number matched on LCSC or JLCPCB catalog page"
+    },
+    "GRM1885C1H151JA01D": {
+      "lcsc": "C85975",
+      "source_url": "https://www.lcsc.com/product-image/C85975.html",
+      "identity": "150 pF 50 V C0G 5%, 0603",
+      "verification": "Exact manufacturer part number matched on LCSC or JLCPCB catalog page"
+    },
+    "RC0603JR-070RL": {
+      "lcsc": "C95177",
+      "source_url": "https://www.lcsc.com/product-detail/C95177.html",
+      "identity": "0 ohm jumper, 0603",
+      "verification": "Exact manufacturer part number matched on LCSC or JLCPCB catalog page"
+    },
+    "SM03B-GHS-TB(LF)(SN)": {
+      "lcsc": "C514175",
+      "source_url": "https://www.lcsc.com/product-detail/C514175.html",
+      "identity": "JST GH 3P, side entry, SMT",
+      "verification": "Exact manufacturer part number matched on LCSC or JLCPCB catalog page"
+    },
+    "RT0603BRD0710RL": {
+      "lcsc": "C861082",
+      "source_url": "https://www.lcsc.com/product-detail/C861082.html",
+      "identity": "10 ohm 0.1%, 0603",
+      "verification": "Exact manufacturer part number matched on LCSC or JLCPCB catalog page"
+    },
+    "RC0603FR-07100RL": {
+      "lcsc": "C105588",
+      "source_url": "https://www.lcsc.com/product-detail/C105588.html",
+      "identity": "100 ohm 1%, 0603",
+      "verification": "Exact manufacturer part number matched on LCSC or JLCPCB catalog page"
+    },
+    "GRM188R71A105KA61D": {
+      "lcsc": "C97888",
+      "source_url": "https://www.lcsc.com/de/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_muRata_GRM188R71A105KA61D_1uF-105-10-10V_C97888.html",
+      "identity": "1 uF 10 V X7R 10%, 0603",
+      "verification": "Exact manufacturer part number matched on LCSC or JLCPCB catalog page"
+    },
+    "RC0603FR-0710KL": {
+      "lcsc": "C98220",
+      "source_url": "https://www.lcsc.com/product-detail/C98220.html",
+      "identity": "10 kohm 1%, 0603",
+      "verification": "Exact manufacturer part number matched on LCSC or JLCPCB catalog page"
+    },
+    "RC0603FR-0733RL": {
+      "lcsc": "C108661",
+      "source_url": "https://www.lcsc.com/product-detail/Chip-Resistor-Surface-Mount_YAGEO-RC0603FR-0733RL_C108661.html",
+      "identity": "33 ohm 1%, 0603",
+      "verification": "Exact manufacturer part number matched on LCSC or JLCPCB catalog page"
+    },
+    "RC0603FR-072KL": {
+      "lcsc": "C105576",
+      "source_url": "https://www.lcsc.com/product-detail/Chip-Resistor-Surface-Mount_2KR-2001-1_C105576.html",
+      "identity": "2 kohm 1%, 0603",
+      "verification": "Exact manufacturer part number matched on LCSC or JLCPCB catalog page"
+    },
+    "GRM21BR71A106KE51L": {
+      "lcsc": "C86038",
+      "source_url": "https://www.lcsc.com/product-detail/C86038.html",
+      "identity": "10 uF 10 V X7R 10%, 0805",
+      "verification": "Exact manufacturer part number matched on LCSC or JLCPCB catalog page"
+    },
+    "BLM21PG221SN1D": {
+      "lcsc": "C85840",
+      "source_url": "https://www.lcsc.com/product-detail/C85840.html",
+      "identity": "220 ohm at 100 MHz ferrite, 2 A, 0805",
+      "verification": "Exact manufacturer part number matched on LCSC or JLCPCB catalog page"
+    },
+    "GRM1885C1H102JA01D": {
+      "lcsc": "C77026",
+      "source_url": "https://www.lcsc.com/ko/product-detail/Multilayer-Ceramic-Capacitors-MLCC-SMD-SMT_Murata-Electronics-GRM1885C1H102JA01D_C77026.html",
+      "identity": "1 nF 50 V C0G 5%, 0603; C32/C33 are DNP",
+      "verification": "Exact manufacturer part number matched on LCSC or JLCPCB catalog page"
+    },
+    "S2B-PH-SM4-TB(LF)(SN)": {
+      "lcsc": "C295747",
+      "source_url": "https://www.lcsc.com/product-detail/Wire-To-Board-Connector_JST-S2B-PH-SM4-TB-LF-SN_C295747.html",
+      "identity": "JST PH 2P, side entry, SMT",
+      "verification": "Exact manufacturer part number matched on LCSC or JLCPCB catalog page"
+    },
+    "GRM188Z71A475KE15D": {
+      "lcsc": "C913474",
+      "source_url": "https://www.lcsc.com/product-detail/C913474.html",
+      "identity": "4.7 uF 10 V X7R(Murata) 10%, 0603; proposed replacement MPN for C15/C16",
+      "verification": "Exact manufacturer part number matched on LCSC or JLCPCB catalog page"
+    },
+    "RC0402JR-070RL": {
+      "lcsc": "C60485",
+      "source_url": "https://www.lcsc.com/product-detail/chip-resistor-surface-mount_yageo-rc0402jr-070rl_C60485.html",
+      "identity": "0 ohm jumper, 0402; final R8 replacement for local AGND/PGND routing",
+      "verification": "Exact MPN verified by power-design agent on LCSC catalog page"
+    }
+  },
+  "superseded_parts": {
+    "GRM188R71A475KE15D": {
+      "refs": [
+        "C15",
+        "C16"
+      ],
+      "reason": "No exact current manufacturer/LCSC/JLC catalog match established. Do not assign the replacement's C-number to this MPN.",
+      "proposed_replacement_mpn": "GRM188Z71A475KE15D",
+      "replacement_status": "Approved by power design review as engineering selection; use exact GRM188Z71A475KE15D/C913474 in source spec. Effective capacitance under bias and temperature remains a release check.",
+      "manufacturer_evidence": "https://www.murata.com/-/media/webrenewal/tool/library/common-pdf/dynamic-model/component-list-d-mlcc-2608.ashx?cvid=20261106010000000000&la=en-sg"
+    }
+  },
+  "unresolved_selected_parts": {}
+}

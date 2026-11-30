@@ -1,0 +1,74 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-30T19:37:21+0900",
+    "kicad_version": "9.0.2",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/25da7323-3f52-5766-9b03-2b8eebbdf184",
+            "violations": []
+        },
+        {
+            "path": "/Battery Input/",
+            "uuid_path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/90874fb1-d4a4-5e37-adfe-55d441f4b78a",
+            "violations": []
+        },
+        {
+            "path": "/Buck Converter/",
+            "uuid_path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/97091414-0601-59f8-8ad1-85fb8cbe80fc",
+            "violations": []
+        },
+        {
+            "path": "/Power Distribution/",
+            "uuid_path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/2943845c-c8b7-54dc-a2c5-e5abfe65a125",
+            "violations": []
+        },
+        {
+            "path": "/Mcu Core/",
+            "uuid_path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4",
+            "violations": []
+        },
+        {
+            "path": "/Mcu Service/",
+            "uuid_path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50",
+            "violations": []
+        },
+        {
+            "path": "/Servo Drivers/",
+            "uuid_path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/b10088ed-6437-5655-a21c-eb833026f2db",
+            "violations": []
+        },
+        {
+            "path": "/Pwm Front Head/",
+            "uuid_path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/17c1ee7e-8680-5962-a441-f41861b53d33",
+            "violations": []
+        },
+        {
+            "path": "/Pwm Rear/",
+            "uuid_path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/5e689bfb-269f-5f58-86cf-876ced0ff39a",
+            "violations": []
+        },
+        {
+            "path": "/Imu/",
+            "uuid_path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/33965963-b931-5063-99d9-526f70887398",
+            "violations": []
+        },
+        {
+            "path": "/Battery Monitor/",
+            "uuid_path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/fe573c80-0af4-5ba2-9e12-d49ef32933f9",
+            "violations": []
+        },
+        {
+            "path": "/Audio/",
+            "uuid_path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/f3e19e52-156c-5362-881d-2dfe9d054de8",
+            "violations": []
+        },
+        {
+            "path": "/Pi Interface/",
+            "uuid_path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/6f5c18ea-d0d0-51ed-99db-2919ed6c3661",
+            "violations": []
+        }
+    ],
+    "source": "robot_hat_rev_b.kicad_sch"
+}

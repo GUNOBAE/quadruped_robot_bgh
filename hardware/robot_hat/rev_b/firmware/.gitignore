@@ -1,0 +1,4 @@
+/build/
+/test_protocol
+/test_protocol_plain
+__pycache__/

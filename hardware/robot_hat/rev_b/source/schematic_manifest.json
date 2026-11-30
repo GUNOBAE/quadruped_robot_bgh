@@ -1,0 +1,1466 @@
+[
+  {
+    "ref": "J10",
+    "uuid": "b3ac4b43-1d9f-58ac-b558-1a83808634d8",
+    "sheet_uuid": "90874fb1-d4a4-5e37-adfe-55d441f4b78a",
+    "sheet": "battery_input",
+    "sheet_file": "01_battery_input.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/90874fb1-d4a4-5e37-adfe-55d441f4b78a/b3ac4b43-1d9f-58ac-b558-1a83808634d8"
+  },
+  {
+    "ref": "F1",
+    "uuid": "ce07faf7-c7ca-5a6c-b120-6e610fe9738d",
+    "sheet_uuid": "90874fb1-d4a4-5e37-adfe-55d441f4b78a",
+    "sheet": "battery_input",
+    "sheet_file": "01_battery_input.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/90874fb1-d4a4-5e37-adfe-55d441f4b78a/ce07faf7-c7ca-5a6c-b120-6e610fe9738d"
+  },
+  {
+    "ref": "Q1",
+    "uuid": "58f52cc3-a083-5adf-beab-8000098feb32",
+    "sheet_uuid": "90874fb1-d4a4-5e37-adfe-55d441f4b78a",
+    "sheet": "battery_input",
+    "sheet_file": "01_battery_input.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/90874fb1-d4a4-5e37-adfe-55d441f4b78a/58f52cc3-a083-5adf-beab-8000098feb32"
+  },
+  {
+    "ref": "R1",
+    "uuid": "dd617732-be69-50a7-81d6-068483d869eb",
+    "sheet_uuid": "90874fb1-d4a4-5e37-adfe-55d441f4b78a",
+    "sheet": "battery_input",
+    "sheet_file": "01_battery_input.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/90874fb1-d4a4-5e37-adfe-55d441f4b78a/dd617732-be69-50a7-81d6-068483d869eb"
+  },
+  {
+    "ref": "D1",
+    "uuid": "9d57bb58-0fcc-58c3-87d5-157dd164bfa2",
+    "sheet_uuid": "90874fb1-d4a4-5e37-adfe-55d441f4b78a",
+    "sheet": "battery_input",
+    "sheet_file": "01_battery_input.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/90874fb1-d4a4-5e37-adfe-55d441f4b78a/9d57bb58-0fcc-58c3-87d5-157dd164bfa2"
+  },
+  {
+    "ref": "D2",
+    "uuid": "83896930-5ddc-58bc-a7c6-1830d21ad118",
+    "sheet_uuid": "90874fb1-d4a4-5e37-adfe-55d441f4b78a",
+    "sheet": "battery_input",
+    "sheet_file": "01_battery_input.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/90874fb1-d4a4-5e37-adfe-55d441f4b78a/83896930-5ddc-58bc-a7c6-1830d21ad118"
+  },
+  {
+    "ref": "C1",
+    "uuid": "9e6ab58b-5427-5ada-8b32-77aa983833a0",
+    "sheet_uuid": "90874fb1-d4a4-5e37-adfe-55d441f4b78a",
+    "sheet": "battery_input",
+    "sheet_file": "01_battery_input.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/90874fb1-d4a4-5e37-adfe-55d441f4b78a/9e6ab58b-5427-5ada-8b32-77aa983833a0"
+  },
+  {
+    "ref": "C2",
+    "uuid": "d615e1f7-607f-5cee-b778-da3924775973",
+    "sheet_uuid": "90874fb1-d4a4-5e37-adfe-55d441f4b78a",
+    "sheet": "battery_input",
+    "sheet_file": "01_battery_input.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/90874fb1-d4a4-5e37-adfe-55d441f4b78a/d615e1f7-607f-5cee-b778-da3924775973"
+  },
+  {
+    "ref": "C3",
+    "uuid": "b4bf7735-6123-5ed8-944a-c3042a009417",
+    "sheet_uuid": "90874fb1-d4a4-5e37-adfe-55d441f4b78a",
+    "sheet": "battery_input",
+    "sheet_file": "01_battery_input.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/90874fb1-d4a4-5e37-adfe-55d441f4b78a/b4bf7735-6123-5ed8-944a-c3042a009417"
+  },
+  {
+    "ref": "U1",
+    "uuid": "687ef928-984f-5bcf-ac25-ce575334e628",
+    "sheet_uuid": "97091414-0601-59f8-8ad1-85fb8cbe80fc",
+    "sheet": "buck_converter",
+    "sheet_file": "02_buck_converter.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/97091414-0601-59f8-8ad1-85fb8cbe80fc/687ef928-984f-5bcf-ac25-ce575334e628"
+  },
+  {
+    "ref": "R2",
+    "uuid": "2137e14f-b91c-5a06-8317-b21377c3166b",
+    "sheet_uuid": "97091414-0601-59f8-8ad1-85fb8cbe80fc",
+    "sheet": "buck_converter",
+    "sheet_file": "02_buck_converter.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/97091414-0601-59f8-8ad1-85fb8cbe80fc/2137e14f-b91c-5a06-8317-b21377c3166b"
+  },
+  {
+    "ref": "R3",
+    "uuid": "b9cba8a7-223e-53c8-a3ed-d452ae8683af",
+    "sheet_uuid": "97091414-0601-59f8-8ad1-85fb8cbe80fc",
+    "sheet": "buck_converter",
+    "sheet_file": "02_buck_converter.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/97091414-0601-59f8-8ad1-85fb8cbe80fc/b9cba8a7-223e-53c8-a3ed-d452ae8683af"
+  },
+  {
+    "ref": "C5",
+    "uuid": "70d4a3a1-bef5-597d-8790-588b949c09f4",
+    "sheet_uuid": "97091414-0601-59f8-8ad1-85fb8cbe80fc",
+    "sheet": "buck_converter",
+    "sheet_file": "02_buck_converter.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/97091414-0601-59f8-8ad1-85fb8cbe80fc/70d4a3a1-bef5-597d-8790-588b949c09f4"
+  },
+  {
+    "ref": "R4",
+    "uuid": "fc563b6c-42e9-5410-a6e2-682635c89644",
+    "sheet_uuid": "97091414-0601-59f8-8ad1-85fb8cbe80fc",
+    "sheet": "buck_converter",
+    "sheet_file": "02_buck_converter.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/97091414-0601-59f8-8ad1-85fb8cbe80fc/fc563b6c-42e9-5410-a6e2-682635c89644"
+  },
+  {
+    "ref": "C6",
+    "uuid": "665b9471-ace2-5a3e-92a0-b8722717fde6",
+    "sheet_uuid": "97091414-0601-59f8-8ad1-85fb8cbe80fc",
+    "sheet": "buck_converter",
+    "sheet_file": "02_buck_converter.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/97091414-0601-59f8-8ad1-85fb8cbe80fc/665b9471-ace2-5a3e-92a0-b8722717fde6"
+  },
+  {
+    "ref": "C7",
+    "uuid": "2166eb2c-0eec-5f79-9fa4-e54d3b8f6588",
+    "sheet_uuid": "97091414-0601-59f8-8ad1-85fb8cbe80fc",
+    "sheet": "buck_converter",
+    "sheet_file": "02_buck_converter.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/97091414-0601-59f8-8ad1-85fb8cbe80fc/2166eb2c-0eec-5f79-9fa4-e54d3b8f6588"
+  },
+  {
+    "ref": "L1",
+    "uuid": "21e5a87b-4e84-587a-86f4-2ae0a039ca44",
+    "sheet_uuid": "97091414-0601-59f8-8ad1-85fb8cbe80fc",
+    "sheet": "buck_converter",
+    "sheet_file": "02_buck_converter.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/97091414-0601-59f8-8ad1-85fb8cbe80fc/21e5a87b-4e84-587a-86f4-2ae0a039ca44"
+  },
+  {
+    "ref": "C8",
+    "uuid": "2ffe3607-0959-577d-a742-7fdaef275c42",
+    "sheet_uuid": "97091414-0601-59f8-8ad1-85fb8cbe80fc",
+    "sheet": "buck_converter",
+    "sheet_file": "02_buck_converter.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/97091414-0601-59f8-8ad1-85fb8cbe80fc/2ffe3607-0959-577d-a742-7fdaef275c42"
+  },
+  {
+    "ref": "C9",
+    "uuid": "d8603952-1fc6-5594-8324-0ce68159da9f",
+    "sheet_uuid": "97091414-0601-59f8-8ad1-85fb8cbe80fc",
+    "sheet": "buck_converter",
+    "sheet_file": "02_buck_converter.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/97091414-0601-59f8-8ad1-85fb8cbe80fc/d8603952-1fc6-5594-8324-0ce68159da9f"
+  },
+  {
+    "ref": "R5",
+    "uuid": "19521fae-efbd-5f23-b242-6a8162800b91",
+    "sheet_uuid": "97091414-0601-59f8-8ad1-85fb8cbe80fc",
+    "sheet": "buck_converter",
+    "sheet_file": "02_buck_converter.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/97091414-0601-59f8-8ad1-85fb8cbe80fc/19521fae-efbd-5f23-b242-6a8162800b91"
+  },
+  {
+    "ref": "R6",
+    "uuid": "c674f893-0e17-553c-a91f-9d573975dd68",
+    "sheet_uuid": "97091414-0601-59f8-8ad1-85fb8cbe80fc",
+    "sheet": "buck_converter",
+    "sheet_file": "02_buck_converter.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/97091414-0601-59f8-8ad1-85fb8cbe80fc/c674f893-0e17-553c-a91f-9d573975dd68"
+  },
+  {
+    "ref": "C10",
+    "uuid": "f13dd17d-ee3e-5077-8d4c-d244b0dc26cb",
+    "sheet_uuid": "97091414-0601-59f8-8ad1-85fb8cbe80fc",
+    "sheet": "buck_converter",
+    "sheet_file": "02_buck_converter.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/97091414-0601-59f8-8ad1-85fb8cbe80fc/f13dd17d-ee3e-5077-8d4c-d244b0dc26cb"
+  },
+  {
+    "ref": "R7",
+    "uuid": "71886ef2-1eb1-5298-aded-be22044079ea",
+    "sheet_uuid": "97091414-0601-59f8-8ad1-85fb8cbe80fc",
+    "sheet": "buck_converter",
+    "sheet_file": "02_buck_converter.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/97091414-0601-59f8-8ad1-85fb8cbe80fc/71886ef2-1eb1-5298-aded-be22044079ea"
+  },
+  {
+    "ref": "R8",
+    "uuid": "f83d12c0-f3c2-521c-8f6d-1a50847ab18c",
+    "sheet_uuid": "97091414-0601-59f8-8ad1-85fb8cbe80fc",
+    "sheet": "buck_converter",
+    "sheet_file": "02_buck_converter.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/97091414-0601-59f8-8ad1-85fb8cbe80fc/f83d12c0-f3c2-521c-8f6d-1a50847ab18c"
+  },
+  {
+    "ref": "#FLG006",
+    "uuid": "594cc7fc-059c-539c-9204-72ca048a0831",
+    "sheet_uuid": "97091414-0601-59f8-8ad1-85fb8cbe80fc",
+    "sheet": "buck_converter",
+    "sheet_file": "02_buck_converter.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/97091414-0601-59f8-8ad1-85fb8cbe80fc/594cc7fc-059c-539c-9204-72ca048a0831"
+  },
+  {
+    "ref": "#FLG007",
+    "uuid": "4a6bfb19-181a-54ed-95ee-d0f1e1c97e1b",
+    "sheet_uuid": "97091414-0601-59f8-8ad1-85fb8cbe80fc",
+    "sheet": "buck_converter",
+    "sheet_file": "02_buck_converter.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/97091414-0601-59f8-8ad1-85fb8cbe80fc/4a6bfb19-181a-54ed-95ee-d0f1e1c97e1b"
+  },
+  {
+    "ref": "#FLG008",
+    "uuid": "964d0606-0034-5572-ab2f-1f9eb62804b9",
+    "sheet_uuid": "97091414-0601-59f8-8ad1-85fb8cbe80fc",
+    "sheet": "buck_converter",
+    "sheet_file": "02_buck_converter.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/97091414-0601-59f8-8ad1-85fb8cbe80fc/964d0606-0034-5572-ab2f-1f9eb62804b9"
+  },
+  {
+    "ref": "U2",
+    "uuid": "987e222c-4eca-5385-8469-2ac381cbcb8a",
+    "sheet_uuid": "2943845c-c8b7-54dc-a2c5-e5abfe65a125",
+    "sheet": "power_distribution",
+    "sheet_file": "03_power_distribution.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/2943845c-c8b7-54dc-a2c5-e5abfe65a125/987e222c-4eca-5385-8469-2ac381cbcb8a"
+  },
+  {
+    "ref": "Q2",
+    "uuid": "8a9cfb0a-ff4d-5567-aa46-3a92d79773d4",
+    "sheet_uuid": "2943845c-c8b7-54dc-a2c5-e5abfe65a125",
+    "sheet": "power_distribution",
+    "sheet_file": "03_power_distribution.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/2943845c-c8b7-54dc-a2c5-e5abfe65a125/8a9cfb0a-ff4d-5567-aa46-3a92d79773d4"
+  },
+  {
+    "ref": "C11",
+    "uuid": "5281f555-4008-5492-bf80-df93779e91bb",
+    "sheet_uuid": "2943845c-c8b7-54dc-a2c5-e5abfe65a125",
+    "sheet": "power_distribution",
+    "sheet_file": "03_power_distribution.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/2943845c-c8b7-54dc-a2c5-e5abfe65a125/5281f555-4008-5492-bf80-df93779e91bb"
+  },
+  {
+    "ref": "C12",
+    "uuid": "8121cd63-dcd9-5043-be02-bc6b507dc7fa",
+    "sheet_uuid": "2943845c-c8b7-54dc-a2c5-e5abfe65a125",
+    "sheet": "power_distribution",
+    "sheet_file": "03_power_distribution.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/2943845c-c8b7-54dc-a2c5-e5abfe65a125/8121cd63-dcd9-5043-be02-bc6b507dc7fa"
+  },
+  {
+    "ref": "C13",
+    "uuid": "df8fd015-3bfa-5ae0-86ef-8a0b21caf9ca",
+    "sheet_uuid": "2943845c-c8b7-54dc-a2c5-e5abfe65a125",
+    "sheet": "power_distribution",
+    "sheet_file": "03_power_distribution.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/2943845c-c8b7-54dc-a2c5-e5abfe65a125/df8fd015-3bfa-5ae0-86ef-8a0b21caf9ca"
+  },
+  {
+    "ref": "C14",
+    "uuid": "efb4a3e8-cb9a-5fe6-846f-14c42ed816e0",
+    "sheet_uuid": "2943845c-c8b7-54dc-a2c5-e5abfe65a125",
+    "sheet": "power_distribution",
+    "sheet_file": "03_power_distribution.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/2943845c-c8b7-54dc-a2c5-e5abfe65a125/efb4a3e8-cb9a-5fe6-846f-14c42ed816e0"
+  },
+  {
+    "ref": "U3",
+    "uuid": "9a723640-b278-562d-8df2-88b0c8d28788",
+    "sheet_uuid": "2943845c-c8b7-54dc-a2c5-e5abfe65a125",
+    "sheet": "power_distribution",
+    "sheet_file": "03_power_distribution.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/2943845c-c8b7-54dc-a2c5-e5abfe65a125/9a723640-b278-562d-8df2-88b0c8d28788"
+  },
+  {
+    "ref": "C15",
+    "uuid": "4826a633-1e16-5b00-9a68-146d825c4ba8",
+    "sheet_uuid": "2943845c-c8b7-54dc-a2c5-e5abfe65a125",
+    "sheet": "power_distribution",
+    "sheet_file": "03_power_distribution.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/2943845c-c8b7-54dc-a2c5-e5abfe65a125/4826a633-1e16-5b00-9a68-146d825c4ba8"
+  },
+  {
+    "ref": "C16",
+    "uuid": "dbd13676-1058-59bd-bdb0-d6737465f011",
+    "sheet_uuid": "2943845c-c8b7-54dc-a2c5-e5abfe65a125",
+    "sheet": "power_distribution",
+    "sheet_file": "03_power_distribution.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/2943845c-c8b7-54dc-a2c5-e5abfe65a125/dbd13676-1058-59bd-bdb0-d6737465f011"
+  },
+  {
+    "ref": "#FLG004",
+    "uuid": "6552f468-8d8e-5334-a1a5-2c9e963130b5",
+    "sheet_uuid": "2943845c-c8b7-54dc-a2c5-e5abfe65a125",
+    "sheet": "power_distribution",
+    "sheet_file": "03_power_distribution.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/2943845c-c8b7-54dc-a2c5-e5abfe65a125/6552f468-8d8e-5334-a1a5-2c9e963130b5"
+  },
+  {
+    "ref": "#FLG005",
+    "uuid": "ade01422-1bc6-50f0-b5a0-c30cf5c29ec6",
+    "sheet_uuid": "2943845c-c8b7-54dc-a2c5-e5abfe65a125",
+    "sheet": "power_distribution",
+    "sheet_file": "03_power_distribution.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/2943845c-c8b7-54dc-a2c5-e5abfe65a125/ade01422-1bc6-50f0-b5a0-c30cf5c29ec6"
+  },
+  {
+    "ref": "U10",
+    "uuid": "166d36f8-dd88-5256-a42f-6248beb6d3cd",
+    "sheet_uuid": "abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4",
+    "sheet": "mcu_core",
+    "sheet_file": "04_mcu_core.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4/166d36f8-dd88-5256-a42f-6248beb6d3cd"
+  },
+  {
+    "ref": "L10",
+    "uuid": "4a37c604-87be-5cdb-a0fa-a31a904e7ff9",
+    "sheet_uuid": "abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4",
+    "sheet": "mcu_core",
+    "sheet_file": "04_mcu_core.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4/4a37c604-87be-5cdb-a0fa-a31a904e7ff9"
+  },
+  {
+    "ref": "C100",
+    "uuid": "a3ed01fd-5f60-59c6-817d-e1fd8ba40b79",
+    "sheet_uuid": "abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4",
+    "sheet": "mcu_core",
+    "sheet_file": "04_mcu_core.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4/a3ed01fd-5f60-59c6-817d-e1fd8ba40b79"
+  },
+  {
+    "ref": "C101",
+    "uuid": "30f71110-6d45-50d7-b016-05ba93c3dcc5",
+    "sheet_uuid": "abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4",
+    "sheet": "mcu_core",
+    "sheet_file": "04_mcu_core.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4/30f71110-6d45-50d7-b016-05ba93c3dcc5"
+  },
+  {
+    "ref": "C102",
+    "uuid": "53ceaae6-0614-5005-979d-bd9d35b3ac1f",
+    "sheet_uuid": "abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4",
+    "sheet": "mcu_core",
+    "sheet_file": "04_mcu_core.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4/53ceaae6-0614-5005-979d-bd9d35b3ac1f"
+  },
+  {
+    "ref": "R100",
+    "uuid": "c8bf0ea9-06e0-55a7-8557-4629187d8b73",
+    "sheet_uuid": "abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4",
+    "sheet": "mcu_core",
+    "sheet_file": "04_mcu_core.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4/c8bf0ea9-06e0-55a7-8557-4629187d8b73"
+  },
+  {
+    "ref": "C103",
+    "uuid": "5750c053-3f8b-5b81-9043-bedd075a2838",
+    "sheet_uuid": "abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4",
+    "sheet": "mcu_core",
+    "sheet_file": "04_mcu_core.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4/5750c053-3f8b-5b81-9043-bedd075a2838"
+  },
+  {
+    "ref": "C104",
+    "uuid": "1bdc3b0f-3209-5b08-8370-8d42eb1fa4fb",
+    "sheet_uuid": "abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4",
+    "sheet": "mcu_core",
+    "sheet_file": "04_mcu_core.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4/1bdc3b0f-3209-5b08-8370-8d42eb1fa4fb"
+  },
+  {
+    "ref": "C105",
+    "uuid": "2435d345-602c-5c31-9ae6-b62441f7524a",
+    "sheet_uuid": "abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4",
+    "sheet": "mcu_core",
+    "sheet_file": "04_mcu_core.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4/2435d345-602c-5c31-9ae6-b62441f7524a"
+  },
+  {
+    "ref": "C106",
+    "uuid": "ae9a8627-c769-5347-9173-85387b95f700",
+    "sheet_uuid": "abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4",
+    "sheet": "mcu_core",
+    "sheet_file": "04_mcu_core.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4/ae9a8627-c769-5347-9173-85387b95f700"
+  },
+  {
+    "ref": "C107",
+    "uuid": "7e01d22e-5ca6-53de-a1f7-7acb9665f024",
+    "sheet_uuid": "abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4",
+    "sheet": "mcu_core",
+    "sheet_file": "04_mcu_core.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4/7e01d22e-5ca6-53de-a1f7-7acb9665f024"
+  },
+  {
+    "ref": "C108",
+    "uuid": "4ef2dd77-d7c0-516e-b316-9d98e4a4b3a3",
+    "sheet_uuid": "abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4",
+    "sheet": "mcu_core",
+    "sheet_file": "04_mcu_core.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4/4ef2dd77-d7c0-516e-b316-9d98e4a4b3a3"
+  },
+  {
+    "ref": "C109",
+    "uuid": "83f2d281-588f-5c54-bfe4-5689a801e361",
+    "sheet_uuid": "abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4",
+    "sheet": "mcu_core",
+    "sheet_file": "04_mcu_core.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4/83f2d281-588f-5c54-bfe4-5689a801e361"
+  },
+  {
+    "ref": "C110",
+    "uuid": "3adf218c-0a30-5861-8c85-4bdb93a89561",
+    "sheet_uuid": "abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4",
+    "sheet": "mcu_core",
+    "sheet_file": "04_mcu_core.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4/3adf218c-0a30-5861-8c85-4bdb93a89561"
+  },
+  {
+    "ref": "C111",
+    "uuid": "cc3f3b6b-a561-5f0e-bcfb-424a5c74a3eb",
+    "sheet_uuid": "abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4",
+    "sheet": "mcu_core",
+    "sheet_file": "04_mcu_core.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4/cc3f3b6b-a561-5f0e-bcfb-424a5c74a3eb"
+  },
+  {
+    "ref": "C112",
+    "uuid": "4336260e-8751-5692-b37d-8cb516c22268",
+    "sheet_uuid": "abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4",
+    "sheet": "mcu_core",
+    "sheet_file": "04_mcu_core.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4/4336260e-8751-5692-b37d-8cb516c22268"
+  },
+  {
+    "ref": "C113",
+    "uuid": "c50179d4-7131-52c1-927a-b4019c406e49",
+    "sheet_uuid": "abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4",
+    "sheet": "mcu_core",
+    "sheet_file": "04_mcu_core.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4/c50179d4-7131-52c1-927a-b4019c406e49"
+  },
+  {
+    "ref": "C114",
+    "uuid": "46e7295e-a158-513b-bbcb-80f737c42d8c",
+    "sheet_uuid": "abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4",
+    "sheet": "mcu_core",
+    "sheet_file": "04_mcu_core.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4/46e7295e-a158-513b-bbcb-80f737c42d8c"
+  },
+  {
+    "ref": "R101",
+    "uuid": "e4d1f3f5-7d2a-552b-bd60-255ab54a9932",
+    "sheet_uuid": "abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4",
+    "sheet": "mcu_core",
+    "sheet_file": "04_mcu_core.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4/e4d1f3f5-7d2a-552b-bd60-255ab54a9932"
+  },
+  {
+    "ref": "Y1",
+    "uuid": "74ba17d8-1054-58f0-9a7a-525d1938b9a5",
+    "sheet_uuid": "abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4",
+    "sheet": "mcu_core",
+    "sheet_file": "04_mcu_core.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4/74ba17d8-1054-58f0-9a7a-525d1938b9a5"
+  },
+  {
+    "ref": "C115",
+    "uuid": "e7cf33e7-17c7-5718-b5d2-7ef5e729fba7",
+    "sheet_uuid": "abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4",
+    "sheet": "mcu_core",
+    "sheet_file": "04_mcu_core.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4/e7cf33e7-17c7-5718-b5d2-7ef5e729fba7"
+  },
+  {
+    "ref": "#FLG001",
+    "uuid": "6f8b488a-0866-5bab-852d-c69c85447d07",
+    "sheet_uuid": "abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4",
+    "sheet": "mcu_core",
+    "sheet_file": "04_mcu_core.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4/6f8b488a-0866-5bab-852d-c69c85447d07"
+  },
+  {
+    "ref": "#FLG010",
+    "uuid": "268b3a21-4709-573d-8506-0f5e5dc4d0a5",
+    "sheet_uuid": "abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4",
+    "sheet": "mcu_core",
+    "sheet_file": "04_mcu_core.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/abc5eb0e-ffcd-5f28-ac5d-46eb3d2499e4/268b3a21-4709-573d-8506-0f5e5dc4d0a5"
+  },
+  {
+    "ref": "R102",
+    "uuid": "cea65cad-9545-517f-93c3-0f3be4eb8fb0",
+    "sheet_uuid": "f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50",
+    "sheet": "mcu_service",
+    "sheet_file": "05_mcu_service.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50/cea65cad-9545-517f-93c3-0f3be4eb8fb0"
+  },
+  {
+    "ref": "R103",
+    "uuid": "ea0a8778-d0e9-5156-908d-8cb433a6a792",
+    "sheet_uuid": "f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50",
+    "sheet": "mcu_service",
+    "sheet_file": "05_mcu_service.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50/ea0a8778-d0e9-5156-908d-8cb433a6a792"
+  },
+  {
+    "ref": "R104",
+    "uuid": "8767e218-bf70-5607-b61b-d1d657ce8227",
+    "sheet_uuid": "f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50",
+    "sheet": "mcu_service",
+    "sheet_file": "05_mcu_service.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50/8767e218-bf70-5607-b61b-d1d657ce8227"
+  },
+  {
+    "ref": "SW1",
+    "uuid": "36c42277-80dd-5480-a22b-8e59bf9d8a7a",
+    "sheet_uuid": "f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50",
+    "sheet": "mcu_service",
+    "sheet_file": "05_mcu_service.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50/36c42277-80dd-5480-a22b-8e59bf9d8a7a"
+  },
+  {
+    "ref": "SW2",
+    "uuid": "92f05a21-dbbd-5b81-abc5-23e0367e1adf",
+    "sheet_uuid": "f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50",
+    "sheet": "mcu_service",
+    "sheet_file": "05_mcu_service.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50/92f05a21-dbbd-5b81-abc5-23e0367e1adf"
+  },
+  {
+    "ref": "J8",
+    "uuid": "3e371150-47cc-50b6-b4a4-4f9f3ab9649f",
+    "sheet_uuid": "f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50",
+    "sheet": "mcu_service",
+    "sheet_file": "05_mcu_service.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50/3e371150-47cc-50b6-b4a4-4f9f3ab9649f"
+  },
+  {
+    "ref": "U15",
+    "uuid": "fb6fad49-69c4-51bd-a288-7fe560383e60",
+    "sheet_uuid": "f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50",
+    "sheet": "mcu_service",
+    "sheet_file": "05_mcu_service.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50/fb6fad49-69c4-51bd-a288-7fe560383e60"
+  },
+  {
+    "ref": "C116",
+    "uuid": "89712609-f5b9-526b-8800-599d82d8a482",
+    "sheet_uuid": "f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50",
+    "sheet": "mcu_service",
+    "sheet_file": "05_mcu_service.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50/89712609-f5b9-526b-8800-599d82d8a482"
+  },
+  {
+    "ref": "C117",
+    "uuid": "08e7f83e-b5ac-5046-96c0-9d06ff5ca86f",
+    "sheet_uuid": "f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50",
+    "sheet": "mcu_service",
+    "sheet_file": "05_mcu_service.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50/08e7f83e-b5ac-5046-96c0-9d06ff5ca86f"
+  },
+  {
+    "ref": "R115",
+    "uuid": "11c758b2-32e9-508b-8d01-da4566ed9da1",
+    "sheet_uuid": "f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50",
+    "sheet": "mcu_service",
+    "sheet_file": "05_mcu_service.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50/11c758b2-32e9-508b-8d01-da4566ed9da1"
+  },
+  {
+    "ref": "R116",
+    "uuid": "acb765fa-6566-59b4-a1bc-8ad5389ae374",
+    "sheet_uuid": "f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50",
+    "sheet": "mcu_service",
+    "sheet_file": "05_mcu_service.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50/acb765fa-6566-59b4-a1bc-8ad5389ae374"
+  },
+  {
+    "ref": "J7",
+    "uuid": "c66d6a00-807f-5df9-badf-c39d5f781d34",
+    "sheet_uuid": "f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50",
+    "sheet": "mcu_service",
+    "sheet_file": "05_mcu_service.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50/c66d6a00-807f-5df9-badf-c39d5f781d34"
+  },
+  {
+    "ref": "R105",
+    "uuid": "fe0dec87-c355-5ca1-9485-e6ed02b37678",
+    "sheet_uuid": "f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50",
+    "sheet": "mcu_service",
+    "sheet_file": "05_mcu_service.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50/fe0dec87-c355-5ca1-9485-e6ed02b37678"
+  },
+  {
+    "ref": "R106",
+    "uuid": "9993a4fd-2369-5fc3-8304-41cb707ed471",
+    "sheet_uuid": "f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50",
+    "sheet": "mcu_service",
+    "sheet_file": "05_mcu_service.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50/9993a4fd-2369-5fc3-8304-41cb707ed471"
+  },
+  {
+    "ref": "R107",
+    "uuid": "608b3212-15ab-5ca5-8ce8-07161928706a",
+    "sheet_uuid": "f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50",
+    "sheet": "mcu_service",
+    "sheet_file": "05_mcu_service.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50/608b3212-15ab-5ca5-8ce8-07161928706a"
+  },
+  {
+    "ref": "R108",
+    "uuid": "bc039c2b-935c-51ae-af9d-fee5d0d746e5",
+    "sheet_uuid": "f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50",
+    "sheet": "mcu_service",
+    "sheet_file": "05_mcu_service.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50/bc039c2b-935c-51ae-af9d-fee5d0d746e5"
+  },
+  {
+    "ref": "U17",
+    "uuid": "87d162f9-51be-53de-9e45-8769b7dbe847",
+    "sheet_uuid": "f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50",
+    "sheet": "mcu_service",
+    "sheet_file": "05_mcu_service.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50/87d162f9-51be-53de-9e45-8769b7dbe847"
+  },
+  {
+    "ref": "C118",
+    "uuid": "4e28fcd5-33b7-5bf4-a635-277c4d0ba368",
+    "sheet_uuid": "f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50",
+    "sheet": "mcu_service",
+    "sheet_file": "05_mcu_service.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50/4e28fcd5-33b7-5bf4-a635-277c4d0ba368"
+  },
+  {
+    "ref": "R109",
+    "uuid": "4b31a415-55eb-5dfb-a664-3fd9811c499b",
+    "sheet_uuid": "f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50",
+    "sheet": "mcu_service",
+    "sheet_file": "05_mcu_service.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50/4b31a415-55eb-5dfb-a664-3fd9811c499b"
+  },
+  {
+    "ref": "R110",
+    "uuid": "b158778d-7f52-5aee-8d2c-0508cf86da77",
+    "sheet_uuid": "f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50",
+    "sheet": "mcu_service",
+    "sheet_file": "05_mcu_service.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50/b158778d-7f52-5aee-8d2c-0508cf86da77"
+  },
+  {
+    "ref": "R111",
+    "uuid": "d4b3710c-022b-5b33-8daa-0b89ea79c9fc",
+    "sheet_uuid": "f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50",
+    "sheet": "mcu_service",
+    "sheet_file": "05_mcu_service.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50/d4b3710c-022b-5b33-8daa-0b89ea79c9fc"
+  },
+  {
+    "ref": "Q10",
+    "uuid": "bbd55595-e00d-539f-8b60-86e3dccfb4f4",
+    "sheet_uuid": "f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50",
+    "sheet": "mcu_service",
+    "sheet_file": "05_mcu_service.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50/bbd55595-e00d-539f-8b60-86e3dccfb4f4"
+  },
+  {
+    "ref": "R112",
+    "uuid": "9110bcdd-863b-5686-a616-a6cc93247b14",
+    "sheet_uuid": "f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50",
+    "sheet": "mcu_service",
+    "sheet_file": "05_mcu_service.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50/9110bcdd-863b-5686-a616-a6cc93247b14"
+  },
+  {
+    "ref": "D20",
+    "uuid": "bbffbd01-c645-5bee-818a-7e3a25c3d2a5",
+    "sheet_uuid": "f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50",
+    "sheet": "mcu_service",
+    "sheet_file": "05_mcu_service.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50/bbffbd01-c645-5bee-818a-7e3a25c3d2a5"
+  },
+  {
+    "ref": "#FLG003",
+    "uuid": "484ae15d-ab58-5126-9a05-140bbb5e132a",
+    "sheet_uuid": "f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50",
+    "sheet": "mcu_service",
+    "sheet_file": "05_mcu_service.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/f3cb8d2a-564a-5a2e-9f6c-5728a3f2da50/484ae15d-ab58-5126-9a05-140bbb5e132a"
+  },
+  {
+    "ref": "U11",
+    "uuid": "3c3e8885-c6ac-5fad-9899-e4dc2741dd59",
+    "sheet_uuid": "b10088ed-6437-5655-a21c-eb833026f2db",
+    "sheet": "servo_drivers",
+    "sheet_file": "06_servo_drivers.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/b10088ed-6437-5655-a21c-eb833026f2db/3c3e8885-c6ac-5fad-9899-e4dc2741dd59"
+  },
+  {
+    "ref": "U12",
+    "uuid": "03cc4943-b776-5c03-a7f0-60ffb6d56e10",
+    "sheet_uuid": "b10088ed-6437-5655-a21c-eb833026f2db",
+    "sheet": "servo_drivers",
+    "sheet_file": "06_servo_drivers.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/b10088ed-6437-5655-a21c-eb833026f2db/03cc4943-b776-5c03-a7f0-60ffb6d56e10"
+  },
+  {
+    "ref": "R130",
+    "uuid": "0e3dfa6c-12f3-573b-8131-d5a3c38925e5",
+    "sheet_uuid": "b10088ed-6437-5655-a21c-eb833026f2db",
+    "sheet": "servo_drivers",
+    "sheet_file": "06_servo_drivers.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/b10088ed-6437-5655-a21c-eb833026f2db/0e3dfa6c-12f3-573b-8131-d5a3c38925e5"
+  },
+  {
+    "ref": "R131",
+    "uuid": "0ad4098e-af46-5b69-9edf-68466356ed97",
+    "sheet_uuid": "b10088ed-6437-5655-a21c-eb833026f2db",
+    "sheet": "servo_drivers",
+    "sheet_file": "06_servo_drivers.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/b10088ed-6437-5655-a21c-eb833026f2db/0ad4098e-af46-5b69-9edf-68466356ed97"
+  },
+  {
+    "ref": "R132",
+    "uuid": "ca4199ea-53aa-5229-89ca-5cc0eeed94fb",
+    "sheet_uuid": "b10088ed-6437-5655-a21c-eb833026f2db",
+    "sheet": "servo_drivers",
+    "sheet_file": "06_servo_drivers.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/b10088ed-6437-5655-a21c-eb833026f2db/ca4199ea-53aa-5229-89ca-5cc0eeed94fb"
+  },
+  {
+    "ref": "R133",
+    "uuid": "4bbf4447-503c-5f2e-8eba-45b5911ff22d",
+    "sheet_uuid": "b10088ed-6437-5655-a21c-eb833026f2db",
+    "sheet": "servo_drivers",
+    "sheet_file": "06_servo_drivers.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/b10088ed-6437-5655-a21c-eb833026f2db/4bbf4447-503c-5f2e-8eba-45b5911ff22d"
+  },
+  {
+    "ref": "R134",
+    "uuid": "f0e6166d-7339-595b-a322-0a5fdb06dbcc",
+    "sheet_uuid": "b10088ed-6437-5655-a21c-eb833026f2db",
+    "sheet": "servo_drivers",
+    "sheet_file": "06_servo_drivers.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/b10088ed-6437-5655-a21c-eb833026f2db/f0e6166d-7339-595b-a322-0a5fdb06dbcc"
+  },
+  {
+    "ref": "R135",
+    "uuid": "467ef726-7e63-577f-8ac4-391eb8abf690",
+    "sheet_uuid": "b10088ed-6437-5655-a21c-eb833026f2db",
+    "sheet": "servo_drivers",
+    "sheet_file": "06_servo_drivers.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/b10088ed-6437-5655-a21c-eb833026f2db/467ef726-7e63-577f-8ac4-391eb8abf690"
+  },
+  {
+    "ref": "C130",
+    "uuid": "529a109f-4501-5923-a4e6-8dadf4e5999f",
+    "sheet_uuid": "b10088ed-6437-5655-a21c-eb833026f2db",
+    "sheet": "servo_drivers",
+    "sheet_file": "06_servo_drivers.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/b10088ed-6437-5655-a21c-eb833026f2db/529a109f-4501-5923-a4e6-8dadf4e5999f"
+  },
+  {
+    "ref": "C131",
+    "uuid": "6f1d8fa8-23c6-540d-9f27-0027654cf585",
+    "sheet_uuid": "b10088ed-6437-5655-a21c-eb833026f2db",
+    "sheet": "servo_drivers",
+    "sheet_file": "06_servo_drivers.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/b10088ed-6437-5655-a21c-eb833026f2db/6f1d8fa8-23c6-540d-9f27-0027654cf585"
+  },
+  {
+    "ref": "C132",
+    "uuid": "65af1bfe-5bb7-5276-ac34-edcc6a10c60f",
+    "sheet_uuid": "b10088ed-6437-5655-a21c-eb833026f2db",
+    "sheet": "servo_drivers",
+    "sheet_file": "06_servo_drivers.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/b10088ed-6437-5655-a21c-eb833026f2db/65af1bfe-5bb7-5276-ac34-edcc6a10c60f"
+  },
+  {
+    "ref": "C133",
+    "uuid": "095e1ca2-2629-58e0-8658-c68860467d20",
+    "sheet_uuid": "b10088ed-6437-5655-a21c-eb833026f2db",
+    "sheet": "servo_drivers",
+    "sheet_file": "06_servo_drivers.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/b10088ed-6437-5655-a21c-eb833026f2db/095e1ca2-2629-58e0-8658-c68860467d20"
+  },
+  {
+    "ref": "R140",
+    "uuid": "b75d1939-25b5-509c-a8b2-70ebe9d5ba56",
+    "sheet_uuid": "17c1ee7e-8680-5962-a441-f41861b53d33",
+    "sheet": "pwm_front_head",
+    "sheet_file": "07_pwm_front_head.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/17c1ee7e-8680-5962-a441-f41861b53d33/b75d1939-25b5-509c-a8b2-70ebe9d5ba56"
+  },
+  {
+    "ref": "R160",
+    "uuid": "5cd7ec09-c7bb-5f9a-8abb-bbd1c0eead17",
+    "sheet_uuid": "17c1ee7e-8680-5962-a441-f41861b53d33",
+    "sheet": "pwm_front_head",
+    "sheet_file": "07_pwm_front_head.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/17c1ee7e-8680-5962-a441-f41861b53d33/5cd7ec09-c7bb-5f9a-8abb-bbd1c0eead17"
+  },
+  {
+    "ref": "R141",
+    "uuid": "cfb29867-cc30-50d2-8699-7758dd2ed8b4",
+    "sheet_uuid": "17c1ee7e-8680-5962-a441-f41861b53d33",
+    "sheet": "pwm_front_head",
+    "sheet_file": "07_pwm_front_head.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/17c1ee7e-8680-5962-a441-f41861b53d33/cfb29867-cc30-50d2-8699-7758dd2ed8b4"
+  },
+  {
+    "ref": "R161",
+    "uuid": "631cbcfc-0a79-5676-ae09-b13846970778",
+    "sheet_uuid": "17c1ee7e-8680-5962-a441-f41861b53d33",
+    "sheet": "pwm_front_head",
+    "sheet_file": "07_pwm_front_head.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/17c1ee7e-8680-5962-a441-f41861b53d33/631cbcfc-0a79-5676-ae09-b13846970778"
+  },
+  {
+    "ref": "R142",
+    "uuid": "9159a1da-e45e-53e7-9acc-dda83a1e7126",
+    "sheet_uuid": "17c1ee7e-8680-5962-a441-f41861b53d33",
+    "sheet": "pwm_front_head",
+    "sheet_file": "07_pwm_front_head.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/17c1ee7e-8680-5962-a441-f41861b53d33/9159a1da-e45e-53e7-9acc-dda83a1e7126"
+  },
+  {
+    "ref": "R162",
+    "uuid": "73a7529a-0545-5edf-aa5c-15b516c059e6",
+    "sheet_uuid": "17c1ee7e-8680-5962-a441-f41861b53d33",
+    "sheet": "pwm_front_head",
+    "sheet_file": "07_pwm_front_head.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/17c1ee7e-8680-5962-a441-f41861b53d33/73a7529a-0545-5edf-aa5c-15b516c059e6"
+  },
+  {
+    "ref": "R143",
+    "uuid": "9c6ac8bd-4243-5320-97a4-7b6d92619d76",
+    "sheet_uuid": "17c1ee7e-8680-5962-a441-f41861b53d33",
+    "sheet": "pwm_front_head",
+    "sheet_file": "07_pwm_front_head.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/17c1ee7e-8680-5962-a441-f41861b53d33/9c6ac8bd-4243-5320-97a4-7b6d92619d76"
+  },
+  {
+    "ref": "R163",
+    "uuid": "dfc907a2-31ae-527b-84dc-6053a65cfa21",
+    "sheet_uuid": "17c1ee7e-8680-5962-a441-f41861b53d33",
+    "sheet": "pwm_front_head",
+    "sheet_file": "07_pwm_front_head.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/17c1ee7e-8680-5962-a441-f41861b53d33/dfc907a2-31ae-527b-84dc-6053a65cfa21"
+  },
+  {
+    "ref": "R144",
+    "uuid": "b0e9e7c7-9feb-5adc-90f9-36748da4216d",
+    "sheet_uuid": "17c1ee7e-8680-5962-a441-f41861b53d33",
+    "sheet": "pwm_front_head",
+    "sheet_file": "07_pwm_front_head.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/17c1ee7e-8680-5962-a441-f41861b53d33/b0e9e7c7-9feb-5adc-90f9-36748da4216d"
+  },
+  {
+    "ref": "R164",
+    "uuid": "3ff08fd3-0d36-587b-ace1-f5c605bcde67",
+    "sheet_uuid": "17c1ee7e-8680-5962-a441-f41861b53d33",
+    "sheet": "pwm_front_head",
+    "sheet_file": "07_pwm_front_head.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/17c1ee7e-8680-5962-a441-f41861b53d33/3ff08fd3-0d36-587b-ace1-f5c605bcde67"
+  },
+  {
+    "ref": "R145",
+    "uuid": "e0e243f7-7dda-5656-9d0c-63398f3a42b7",
+    "sheet_uuid": "17c1ee7e-8680-5962-a441-f41861b53d33",
+    "sheet": "pwm_front_head",
+    "sheet_file": "07_pwm_front_head.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/17c1ee7e-8680-5962-a441-f41861b53d33/e0e243f7-7dda-5656-9d0c-63398f3a42b7"
+  },
+  {
+    "ref": "R165",
+    "uuid": "6a3451e1-ad40-515a-9184-280e3b640e0a",
+    "sheet_uuid": "17c1ee7e-8680-5962-a441-f41861b53d33",
+    "sheet": "pwm_front_head",
+    "sheet_file": "07_pwm_front_head.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/17c1ee7e-8680-5962-a441-f41861b53d33/6a3451e1-ad40-515a-9184-280e3b640e0a"
+  },
+  {
+    "ref": "R152",
+    "uuid": "d4a67d8a-1773-5cd5-b438-dbaa8f79590d",
+    "sheet_uuid": "17c1ee7e-8680-5962-a441-f41861b53d33",
+    "sheet": "pwm_front_head",
+    "sheet_file": "07_pwm_front_head.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/17c1ee7e-8680-5962-a441-f41861b53d33/d4a67d8a-1773-5cd5-b438-dbaa8f79590d"
+  },
+  {
+    "ref": "R172",
+    "uuid": "ce664f35-d06f-59ed-93ed-6ebac24ac4c3",
+    "sheet_uuid": "17c1ee7e-8680-5962-a441-f41861b53d33",
+    "sheet": "pwm_front_head",
+    "sheet_file": "07_pwm_front_head.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/17c1ee7e-8680-5962-a441-f41861b53d33/ce664f35-d06f-59ed-93ed-6ebac24ac4c3"
+  },
+  {
+    "ref": "R153",
+    "uuid": "38484eea-896a-559e-8042-03b93a018370",
+    "sheet_uuid": "17c1ee7e-8680-5962-a441-f41861b53d33",
+    "sheet": "pwm_front_head",
+    "sheet_file": "07_pwm_front_head.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/17c1ee7e-8680-5962-a441-f41861b53d33/38484eea-896a-559e-8042-03b93a018370"
+  },
+  {
+    "ref": "R173",
+    "uuid": "8fb65fe5-bb0e-58a9-97ed-33c8b64f4779",
+    "sheet_uuid": "17c1ee7e-8680-5962-a441-f41861b53d33",
+    "sheet": "pwm_front_head",
+    "sheet_file": "07_pwm_front_head.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/17c1ee7e-8680-5962-a441-f41861b53d33/8fb65fe5-bb0e-58a9-97ed-33c8b64f4779"
+  },
+  {
+    "ref": "R154",
+    "uuid": "f7cfa4de-114b-5655-b6a0-3ab3304b708c",
+    "sheet_uuid": "17c1ee7e-8680-5962-a441-f41861b53d33",
+    "sheet": "pwm_front_head",
+    "sheet_file": "07_pwm_front_head.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/17c1ee7e-8680-5962-a441-f41861b53d33/f7cfa4de-114b-5655-b6a0-3ab3304b708c"
+  },
+  {
+    "ref": "R174",
+    "uuid": "8df9b24a-a1bf-558b-9804-57debb1924ac",
+    "sheet_uuid": "17c1ee7e-8680-5962-a441-f41861b53d33",
+    "sheet": "pwm_front_head",
+    "sheet_file": "07_pwm_front_head.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/17c1ee7e-8680-5962-a441-f41861b53d33/8df9b24a-a1bf-558b-9804-57debb1924ac"
+  },
+  {
+    "ref": "R155",
+    "uuid": "c4b236f6-92a1-546a-8001-c1fcc365297b",
+    "sheet_uuid": "17c1ee7e-8680-5962-a441-f41861b53d33",
+    "sheet": "pwm_front_head",
+    "sheet_file": "07_pwm_front_head.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/17c1ee7e-8680-5962-a441-f41861b53d33/c4b236f6-92a1-546a-8001-c1fcc365297b"
+  },
+  {
+    "ref": "R175",
+    "uuid": "2369d8ac-6ac4-5f61-8cf2-f8e70c78c17d",
+    "sheet_uuid": "17c1ee7e-8680-5962-a441-f41861b53d33",
+    "sheet": "pwm_front_head",
+    "sheet_file": "07_pwm_front_head.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/17c1ee7e-8680-5962-a441-f41861b53d33/2369d8ac-6ac4-5f61-8cf2-f8e70c78c17d"
+  },
+  {
+    "ref": "J2",
+    "uuid": "13017a3c-e3a8-515b-9576-088b5c5293bc",
+    "sheet_uuid": "17c1ee7e-8680-5962-a441-f41861b53d33",
+    "sheet": "pwm_front_head",
+    "sheet_file": "07_pwm_front_head.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/17c1ee7e-8680-5962-a441-f41861b53d33/13017a3c-e3a8-515b-9576-088b5c5293bc"
+  },
+  {
+    "ref": "J3",
+    "uuid": "86e03d16-26fb-55cf-b81f-d4aeb8d49ae8",
+    "sheet_uuid": "17c1ee7e-8680-5962-a441-f41861b53d33",
+    "sheet": "pwm_front_head",
+    "sheet_file": "07_pwm_front_head.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/17c1ee7e-8680-5962-a441-f41861b53d33/86e03d16-26fb-55cf-b81f-d4aeb8d49ae8"
+  },
+  {
+    "ref": "R146",
+    "uuid": "bf9a6395-ec86-59d6-8e5d-a52bea507863",
+    "sheet_uuid": "5e689bfb-269f-5f58-86cf-876ced0ff39a",
+    "sheet": "pwm_rear",
+    "sheet_file": "08_pwm_rear.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/5e689bfb-269f-5f58-86cf-876ced0ff39a/bf9a6395-ec86-59d6-8e5d-a52bea507863"
+  },
+  {
+    "ref": "R166",
+    "uuid": "8b30b711-47b8-51ca-b11d-2bd3f7dcc293",
+    "sheet_uuid": "5e689bfb-269f-5f58-86cf-876ced0ff39a",
+    "sheet": "pwm_rear",
+    "sheet_file": "08_pwm_rear.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/5e689bfb-269f-5f58-86cf-876ced0ff39a/8b30b711-47b8-51ca-b11d-2bd3f7dcc293"
+  },
+  {
+    "ref": "R147",
+    "uuid": "b6ddeaa4-7282-5b38-9162-f82904097069",
+    "sheet_uuid": "5e689bfb-269f-5f58-86cf-876ced0ff39a",
+    "sheet": "pwm_rear",
+    "sheet_file": "08_pwm_rear.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/5e689bfb-269f-5f58-86cf-876ced0ff39a/b6ddeaa4-7282-5b38-9162-f82904097069"
+  },
+  {
+    "ref": "R167",
+    "uuid": "1b178e32-240d-5b14-9bf4-e696afdea686",
+    "sheet_uuid": "5e689bfb-269f-5f58-86cf-876ced0ff39a",
+    "sheet": "pwm_rear",
+    "sheet_file": "08_pwm_rear.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/5e689bfb-269f-5f58-86cf-876ced0ff39a/1b178e32-240d-5b14-9bf4-e696afdea686"
+  },
+  {
+    "ref": "R148",
+    "uuid": "fd0f286f-3155-51d3-99eb-8be0774d84c6",
+    "sheet_uuid": "5e689bfb-269f-5f58-86cf-876ced0ff39a",
+    "sheet": "pwm_rear",
+    "sheet_file": "08_pwm_rear.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/5e689bfb-269f-5f58-86cf-876ced0ff39a/fd0f286f-3155-51d3-99eb-8be0774d84c6"
+  },
+  {
+    "ref": "R168",
+    "uuid": "38484b54-f866-546d-a3f7-ac98a0122d13",
+    "sheet_uuid": "5e689bfb-269f-5f58-86cf-876ced0ff39a",
+    "sheet": "pwm_rear",
+    "sheet_file": "08_pwm_rear.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/5e689bfb-269f-5f58-86cf-876ced0ff39a/38484b54-f866-546d-a3f7-ac98a0122d13"
+  },
+  {
+    "ref": "R149",
+    "uuid": "54d12593-c14b-5d54-a7b1-663f7e2acd2a",
+    "sheet_uuid": "5e689bfb-269f-5f58-86cf-876ced0ff39a",
+    "sheet": "pwm_rear",
+    "sheet_file": "08_pwm_rear.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/5e689bfb-269f-5f58-86cf-876ced0ff39a/54d12593-c14b-5d54-a7b1-663f7e2acd2a"
+  },
+  {
+    "ref": "R169",
+    "uuid": "a6facd74-43ac-544e-a6e7-af6c18c096a2",
+    "sheet_uuid": "5e689bfb-269f-5f58-86cf-876ced0ff39a",
+    "sheet": "pwm_rear",
+    "sheet_file": "08_pwm_rear.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/5e689bfb-269f-5f58-86cf-876ced0ff39a/a6facd74-43ac-544e-a6e7-af6c18c096a2"
+  },
+  {
+    "ref": "R150",
+    "uuid": "45b35374-ba56-52ef-aeed-6f63101b9d93",
+    "sheet_uuid": "5e689bfb-269f-5f58-86cf-876ced0ff39a",
+    "sheet": "pwm_rear",
+    "sheet_file": "08_pwm_rear.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/5e689bfb-269f-5f58-86cf-876ced0ff39a/45b35374-ba56-52ef-aeed-6f63101b9d93"
+  },
+  {
+    "ref": "R170",
+    "uuid": "118ce900-6a72-5763-b305-d33e4396ed46",
+    "sheet_uuid": "5e689bfb-269f-5f58-86cf-876ced0ff39a",
+    "sheet": "pwm_rear",
+    "sheet_file": "08_pwm_rear.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/5e689bfb-269f-5f58-86cf-876ced0ff39a/118ce900-6a72-5763-b305-d33e4396ed46"
+  },
+  {
+    "ref": "R151",
+    "uuid": "88d028e5-d6c2-5971-996c-1131308f8998",
+    "sheet_uuid": "5e689bfb-269f-5f58-86cf-876ced0ff39a",
+    "sheet": "pwm_rear",
+    "sheet_file": "08_pwm_rear.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/5e689bfb-269f-5f58-86cf-876ced0ff39a/88d028e5-d6c2-5971-996c-1131308f8998"
+  },
+  {
+    "ref": "R171",
+    "uuid": "f46cc183-3976-5be2-a8b3-5c0caa7551df",
+    "sheet_uuid": "5e689bfb-269f-5f58-86cf-876ced0ff39a",
+    "sheet": "pwm_rear",
+    "sheet_file": "08_pwm_rear.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/5e689bfb-269f-5f58-86cf-876ced0ff39a/f46cc183-3976-5be2-a8b3-5c0caa7551df"
+  },
+  {
+    "ref": "R156",
+    "uuid": "bbe9b407-c3cc-5e9d-93fe-e77c4209027d",
+    "sheet_uuid": "5e689bfb-269f-5f58-86cf-876ced0ff39a",
+    "sheet": "pwm_rear",
+    "sheet_file": "08_pwm_rear.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/5e689bfb-269f-5f58-86cf-876ced0ff39a/bbe9b407-c3cc-5e9d-93fe-e77c4209027d"
+  },
+  {
+    "ref": "R176",
+    "uuid": "95ee3a14-dea0-5782-82af-dc1fa690e340",
+    "sheet_uuid": "5e689bfb-269f-5f58-86cf-876ced0ff39a",
+    "sheet": "pwm_rear",
+    "sheet_file": "08_pwm_rear.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/5e689bfb-269f-5f58-86cf-876ced0ff39a/95ee3a14-dea0-5782-82af-dc1fa690e340"
+  },
+  {
+    "ref": "J4",
+    "uuid": "26bfad0c-3403-5bb3-a48d-3bf3169c6d78",
+    "sheet_uuid": "5e689bfb-269f-5f58-86cf-876ced0ff39a",
+    "sheet": "pwm_rear",
+    "sheet_file": "08_pwm_rear.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/5e689bfb-269f-5f58-86cf-876ced0ff39a/26bfad0c-3403-5bb3-a48d-3bf3169c6d78"
+  },
+  {
+    "ref": "U13",
+    "uuid": "449127f7-108d-5497-abc2-7b79b31de931",
+    "sheet_uuid": "33965963-b931-5063-99d9-526f70887398",
+    "sheet": "imu",
+    "sheet_file": "09_imu.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/33965963-b931-5063-99d9-526f70887398/449127f7-108d-5497-abc2-7b79b31de931"
+  },
+  {
+    "ref": "FB1",
+    "uuid": "fd9ec032-9d67-5ec6-beea-8c89653d6c5a",
+    "sheet_uuid": "33965963-b931-5063-99d9-526f70887398",
+    "sheet": "imu",
+    "sheet_file": "09_imu.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/33965963-b931-5063-99d9-526f70887398/fd9ec032-9d67-5ec6-beea-8c89653d6c5a"
+  },
+  {
+    "ref": "C150",
+    "uuid": "e3f7dde5-b949-5088-9949-48d9bb4f9933",
+    "sheet_uuid": "33965963-b931-5063-99d9-526f70887398",
+    "sheet": "imu",
+    "sheet_file": "09_imu.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/33965963-b931-5063-99d9-526f70887398/e3f7dde5-b949-5088-9949-48d9bb4f9933"
+  },
+  {
+    "ref": "C151",
+    "uuid": "61f09ee5-909b-5ae5-adca-a274d9820ca9",
+    "sheet_uuid": "33965963-b931-5063-99d9-526f70887398",
+    "sheet": "imu",
+    "sheet_file": "09_imu.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/33965963-b931-5063-99d9-526f70887398/61f09ee5-909b-5ae5-adca-a274d9820ca9"
+  },
+  {
+    "ref": "C152",
+    "uuid": "693091af-0bf1-54ca-8a26-9f79018b48e2",
+    "sheet_uuid": "33965963-b931-5063-99d9-526f70887398",
+    "sheet": "imu",
+    "sheet_file": "09_imu.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/33965963-b931-5063-99d9-526f70887398/693091af-0bf1-54ca-8a26-9f79018b48e2"
+  },
+  {
+    "ref": "C153",
+    "uuid": "88c6ddd3-37df-5285-97e3-85091adc9716",
+    "sheet_uuid": "33965963-b931-5063-99d9-526f70887398",
+    "sheet": "imu",
+    "sheet_file": "09_imu.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/33965963-b931-5063-99d9-526f70887398/88c6ddd3-37df-5285-97e3-85091adc9716"
+  },
+  {
+    "ref": "R180",
+    "uuid": "aded1a17-3246-5b8e-af91-a29f41f90aa1",
+    "sheet_uuid": "33965963-b931-5063-99d9-526f70887398",
+    "sheet": "imu",
+    "sheet_file": "09_imu.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/33965963-b931-5063-99d9-526f70887398/aded1a17-3246-5b8e-af91-a29f41f90aa1"
+  },
+  {
+    "ref": "R181",
+    "uuid": "39a816ee-0bae-5640-ade4-45571790c6e8",
+    "sheet_uuid": "33965963-b931-5063-99d9-526f70887398",
+    "sheet": "imu",
+    "sheet_file": "09_imu.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/33965963-b931-5063-99d9-526f70887398/39a816ee-0bae-5640-ade4-45571790c6e8"
+  },
+  {
+    "ref": "R182",
+    "uuid": "2f608432-5d5b-5a87-a166-0314baa21180",
+    "sheet_uuid": "33965963-b931-5063-99d9-526f70887398",
+    "sheet": "imu",
+    "sheet_file": "09_imu.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/33965963-b931-5063-99d9-526f70887398/2f608432-5d5b-5a87-a166-0314baa21180"
+  },
+  {
+    "ref": "R183",
+    "uuid": "7fa8233d-533b-59a5-bed8-c316693c9522",
+    "sheet_uuid": "33965963-b931-5063-99d9-526f70887398",
+    "sheet": "imu",
+    "sheet_file": "09_imu.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/33965963-b931-5063-99d9-526f70887398/7fa8233d-533b-59a5-bed8-c316693c9522"
+  },
+  {
+    "ref": "R184",
+    "uuid": "087d8786-c962-5819-b300-ca236497246c",
+    "sheet_uuid": "33965963-b931-5063-99d9-526f70887398",
+    "sheet": "imu",
+    "sheet_file": "09_imu.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/33965963-b931-5063-99d9-526f70887398/087d8786-c962-5819-b300-ca236497246c"
+  },
+  {
+    "ref": "TP101",
+    "uuid": "2907041d-9e9d-5bcf-a630-6da08ee18bc9",
+    "sheet_uuid": "33965963-b931-5063-99d9-526f70887398",
+    "sheet": "imu",
+    "sheet_file": "09_imu.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/33965963-b931-5063-99d9-526f70887398/2907041d-9e9d-5bcf-a630-6da08ee18bc9"
+  },
+  {
+    "ref": "R185",
+    "uuid": "e967c84c-2295-571d-a655-f32842e28c50",
+    "sheet_uuid": "33965963-b931-5063-99d9-526f70887398",
+    "sheet": "imu",
+    "sheet_file": "09_imu.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/33965963-b931-5063-99d9-526f70887398/e967c84c-2295-571d-a655-f32842e28c50"
+  },
+  {
+    "ref": "R186",
+    "uuid": "416c8dfe-8a06-5789-9cec-5769d15b1ea9",
+    "sheet_uuid": "33965963-b931-5063-99d9-526f70887398",
+    "sheet": "imu",
+    "sheet_file": "09_imu.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/33965963-b931-5063-99d9-526f70887398/416c8dfe-8a06-5789-9cec-5769d15b1ea9"
+  },
+  {
+    "ref": "#FLG009",
+    "uuid": "2da21765-c7c0-53bb-8095-84079ea14a07",
+    "sheet_uuid": "33965963-b931-5063-99d9-526f70887398",
+    "sheet": "imu",
+    "sheet_file": "09_imu.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/33965963-b931-5063-99d9-526f70887398/2da21765-c7c0-53bb-8095-84079ea14a07"
+  },
+  {
+    "ref": "J11",
+    "uuid": "fd71ecec-e1fd-564c-87fb-6407bdf70cdd",
+    "sheet_uuid": "fe573c80-0af4-5ba2-9e12-d49ef32933f9",
+    "sheet": "battery_monitor",
+    "sheet_file": "10_battery_monitor.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/fe573c80-0af4-5ba2-9e12-d49ef32933f9/fd71ecec-e1fd-564c-87fb-6407bdf70cdd"
+  },
+  {
+    "ref": "U4",
+    "uuid": "2dd4a89b-9ffd-5223-9db7-d1a744cc660b",
+    "sheet_uuid": "fe573c80-0af4-5ba2-9e12-d49ef32933f9",
+    "sheet": "battery_monitor",
+    "sheet_file": "10_battery_monitor.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/fe573c80-0af4-5ba2-9e12-d49ef32933f9/2dd4a89b-9ffd-5223-9db7-d1a744cc660b"
+  },
+  {
+    "ref": "R20",
+    "uuid": "9adaaf28-927f-56f4-ad52-c0345d03bd5b",
+    "sheet_uuid": "fe573c80-0af4-5ba2-9e12-d49ef32933f9",
+    "sheet": "battery_monitor",
+    "sheet_file": "10_battery_monitor.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/fe573c80-0af4-5ba2-9e12-d49ef32933f9/9adaaf28-927f-56f4-ad52-c0345d03bd5b"
+  },
+  {
+    "ref": "R21",
+    "uuid": "6464191b-a013-5f2a-8d38-5d7d463fdea4",
+    "sheet_uuid": "fe573c80-0af4-5ba2-9e12-d49ef32933f9",
+    "sheet": "battery_monitor",
+    "sheet_file": "10_battery_monitor.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/fe573c80-0af4-5ba2-9e12-d49ef32933f9/6464191b-a013-5f2a-8d38-5d7d463fdea4"
+  },
+  {
+    "ref": "R22",
+    "uuid": "cada4ece-d6d4-5701-95ac-3a82fc33f62e",
+    "sheet_uuid": "fe573c80-0af4-5ba2-9e12-d49ef32933f9",
+    "sheet": "battery_monitor",
+    "sheet_file": "10_battery_monitor.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/fe573c80-0af4-5ba2-9e12-d49ef32933f9/cada4ece-d6d4-5701-95ac-3a82fc33f62e"
+  },
+  {
+    "ref": "C20",
+    "uuid": "2dbd1296-485a-5682-8fca-b23f114d3eea",
+    "sheet_uuid": "fe573c80-0af4-5ba2-9e12-d49ef32933f9",
+    "sheet": "battery_monitor",
+    "sheet_file": "10_battery_monitor.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/fe573c80-0af4-5ba2-9e12-d49ef32933f9/2dbd1296-485a-5682-8fca-b23f114d3eea"
+  },
+  {
+    "ref": "C21",
+    "uuid": "e3e801fc-a692-52e1-a57a-d16d9721b647",
+    "sheet_uuid": "fe573c80-0af4-5ba2-9e12-d49ef32933f9",
+    "sheet": "battery_monitor",
+    "sheet_file": "10_battery_monitor.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/fe573c80-0af4-5ba2-9e12-d49ef32933f9/e3e801fc-a692-52e1-a57a-d16d9721b647"
+  },
+  {
+    "ref": "C22",
+    "uuid": "952af1be-882c-52a8-994c-092cbc3e6413",
+    "sheet_uuid": "fe573c80-0af4-5ba2-9e12-d49ef32933f9",
+    "sheet": "battery_monitor",
+    "sheet_file": "10_battery_monitor.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/fe573c80-0af4-5ba2-9e12-d49ef32933f9/952af1be-882c-52a8-994c-092cbc3e6413"
+  },
+  {
+    "ref": "C23",
+    "uuid": "2933a652-79ee-56e0-be57-7d67027f555c",
+    "sheet_uuid": "fe573c80-0af4-5ba2-9e12-d49ef32933f9",
+    "sheet": "battery_monitor",
+    "sheet_file": "10_battery_monitor.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/fe573c80-0af4-5ba2-9e12-d49ef32933f9/2933a652-79ee-56e0-be57-7d67027f555c"
+  },
+  {
+    "ref": "R23",
+    "uuid": "cd229eff-77a5-5f15-9012-fc5f19166f2b",
+    "sheet_uuid": "fe573c80-0af4-5ba2-9e12-d49ef32933f9",
+    "sheet": "battery_monitor",
+    "sheet_file": "10_battery_monitor.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/fe573c80-0af4-5ba2-9e12-d49ef32933f9/cd229eff-77a5-5f15-9012-fc5f19166f2b"
+  },
+  {
+    "ref": "R24",
+    "uuid": "0627fa29-89fc-57ad-a07b-7ee5a0d08e68",
+    "sheet_uuid": "fe573c80-0af4-5ba2-9e12-d49ef32933f9",
+    "sheet": "battery_monitor",
+    "sheet_file": "10_battery_monitor.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/fe573c80-0af4-5ba2-9e12-d49ef32933f9/0627fa29-89fc-57ad-a07b-7ee5a0d08e68"
+  },
+  {
+    "ref": "U5",
+    "uuid": "ac54c9b0-ce25-591f-a662-cdd16897a5a1",
+    "sheet_uuid": "f3e19e52-156c-5362-881d-2dfe9d054de8",
+    "sheet": "audio",
+    "sheet_file": "11_audio.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/f3e19e52-156c-5362-881d-2dfe9d054de8/ac54c9b0-ce25-591f-a662-cdd16897a5a1"
+  },
+  {
+    "ref": "R30",
+    "uuid": "56626595-3b19-5f79-9714-c91540ee9c74",
+    "sheet_uuid": "f3e19e52-156c-5362-881d-2dfe9d054de8",
+    "sheet": "audio",
+    "sheet_file": "11_audio.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/f3e19e52-156c-5362-881d-2dfe9d054de8/56626595-3b19-5f79-9714-c91540ee9c74"
+  },
+  {
+    "ref": "R31",
+    "uuid": "d8741258-7e12-530b-9117-28f92b1a41e0",
+    "sheet_uuid": "f3e19e52-156c-5362-881d-2dfe9d054de8",
+    "sheet": "audio",
+    "sheet_file": "11_audio.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/f3e19e52-156c-5362-881d-2dfe9d054de8/d8741258-7e12-530b-9117-28f92b1a41e0"
+  },
+  {
+    "ref": "R32",
+    "uuid": "6603c736-0ae4-5a0e-9f05-ca250527adc9",
+    "sheet_uuid": "f3e19e52-156c-5362-881d-2dfe9d054de8",
+    "sheet": "audio",
+    "sheet_file": "11_audio.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/f3e19e52-156c-5362-881d-2dfe9d054de8/6603c736-0ae4-5a0e-9f05-ca250527adc9"
+  },
+  {
+    "ref": "R33",
+    "uuid": "37ebf368-a27e-5fe4-b238-c782a90ed0d8",
+    "sheet_uuid": "f3e19e52-156c-5362-881d-2dfe9d054de8",
+    "sheet": "audio",
+    "sheet_file": "11_audio.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/f3e19e52-156c-5362-881d-2dfe9d054de8/37ebf368-a27e-5fe4-b238-c782a90ed0d8"
+  },
+  {
+    "ref": "C30",
+    "uuid": "758734c1-260c-5b53-8f29-224666d14dc3",
+    "sheet_uuid": "f3e19e52-156c-5362-881d-2dfe9d054de8",
+    "sheet": "audio",
+    "sheet_file": "11_audio.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/f3e19e52-156c-5362-881d-2dfe9d054de8/758734c1-260c-5b53-8f29-224666d14dc3"
+  },
+  {
+    "ref": "C31",
+    "uuid": "bf4c2980-bfba-5255-9c3a-d9889c0d801e",
+    "sheet_uuid": "f3e19e52-156c-5362-881d-2dfe9d054de8",
+    "sheet": "audio",
+    "sheet_file": "11_audio.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/f3e19e52-156c-5362-881d-2dfe9d054de8/bf4c2980-bfba-5255-9c3a-d9889c0d801e"
+  },
+  {
+    "ref": "L2",
+    "uuid": "cb01535b-b23f-5f24-b410-e97b31440de1",
+    "sheet_uuid": "f3e19e52-156c-5362-881d-2dfe9d054de8",
+    "sheet": "audio",
+    "sheet_file": "11_audio.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/f3e19e52-156c-5362-881d-2dfe9d054de8/cb01535b-b23f-5f24-b410-e97b31440de1"
+  },
+  {
+    "ref": "L3",
+    "uuid": "938d0d19-c09c-595f-aca8-df0cb83a407f",
+    "sheet_uuid": "f3e19e52-156c-5362-881d-2dfe9d054de8",
+    "sheet": "audio",
+    "sheet_file": "11_audio.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/f3e19e52-156c-5362-881d-2dfe9d054de8/938d0d19-c09c-595f-aca8-df0cb83a407f"
+  },
+  {
+    "ref": "J12",
+    "uuid": "8ebaf6be-af10-5a0a-8ce4-2ba38f5c3d02",
+    "sheet_uuid": "f3e19e52-156c-5362-881d-2dfe9d054de8",
+    "sheet": "audio",
+    "sheet_file": "11_audio.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/f3e19e52-156c-5362-881d-2dfe9d054de8/8ebaf6be-af10-5a0a-8ce4-2ba38f5c3d02"
+  },
+  {
+    "ref": "U14",
+    "uuid": "fa087422-4855-5528-8b7d-8cb84374a085",
+    "sheet_uuid": "6f5c18ea-d0d0-51ed-99db-2919ed6c3661",
+    "sheet": "pi_interface",
+    "sheet_file": "12_pi_interface.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/6f5c18ea-d0d0-51ed-99db-2919ed6c3661/fa087422-4855-5528-8b7d-8cb84374a085"
+  },
+  {
+    "ref": "R190",
+    "uuid": "b2f8611f-729a-5c10-b28f-5e6fb14a790b",
+    "sheet_uuid": "6f5c18ea-d0d0-51ed-99db-2919ed6c3661",
+    "sheet": "pi_interface",
+    "sheet_file": "12_pi_interface.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/6f5c18ea-d0d0-51ed-99db-2919ed6c3661/b2f8611f-729a-5c10-b28f-5e6fb14a790b"
+  },
+  {
+    "ref": "R191",
+    "uuid": "4d6a50c7-20b8-5fb5-b391-ba6b685ea4fe",
+    "sheet_uuid": "6f5c18ea-d0d0-51ed-99db-2919ed6c3661",
+    "sheet": "pi_interface",
+    "sheet_file": "12_pi_interface.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/6f5c18ea-d0d0-51ed-99db-2919ed6c3661/4d6a50c7-20b8-5fb5-b391-ba6b685ea4fe"
+  },
+  {
+    "ref": "R192",
+    "uuid": "a1c2c4ad-b59e-5643-8c3a-e887aac33228",
+    "sheet_uuid": "6f5c18ea-d0d0-51ed-99db-2919ed6c3661",
+    "sheet": "pi_interface",
+    "sheet_file": "12_pi_interface.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/6f5c18ea-d0d0-51ed-99db-2919ed6c3661/a1c2c4ad-b59e-5643-8c3a-e887aac33228"
+  },
+  {
+    "ref": "C160",
+    "uuid": "72a6498e-61ef-5d5a-b9de-65edd682efa6",
+    "sheet_uuid": "6f5c18ea-d0d0-51ed-99db-2919ed6c3661",
+    "sheet": "pi_interface",
+    "sheet_file": "12_pi_interface.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/6f5c18ea-d0d0-51ed-99db-2919ed6c3661/72a6498e-61ef-5d5a-b9de-65edd682efa6"
+  },
+  {
+    "ref": "TP102",
+    "uuid": "1e57b182-dcfb-5c3f-b8ce-9518e6ffa03b",
+    "sheet_uuid": "6f5c18ea-d0d0-51ed-99db-2919ed6c3661",
+    "sheet": "pi_interface",
+    "sheet_file": "12_pi_interface.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/6f5c18ea-d0d0-51ed-99db-2919ed6c3661/1e57b182-dcfb-5c3f-b8ce-9518e6ffa03b"
+  },
+  {
+    "ref": "U16",
+    "uuid": "2361d0d2-4d98-5ee2-896b-d5f8907e0b69",
+    "sheet_uuid": "6f5c18ea-d0d0-51ed-99db-2919ed6c3661",
+    "sheet": "pi_interface",
+    "sheet_file": "12_pi_interface.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/6f5c18ea-d0d0-51ed-99db-2919ed6c3661/2361d0d2-4d98-5ee2-896b-d5f8907e0b69"
+  },
+  {
+    "ref": "C161",
+    "uuid": "5b8c6b01-8cd4-5a55-b8ed-f2518d1b6d81",
+    "sheet_uuid": "6f5c18ea-d0d0-51ed-99db-2919ed6c3661",
+    "sheet": "pi_interface",
+    "sheet_file": "12_pi_interface.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/6f5c18ea-d0d0-51ed-99db-2919ed6c3661/5b8c6b01-8cd4-5a55-b8ed-f2518d1b6d81"
+  },
+  {
+    "ref": "C162",
+    "uuid": "0e39d599-6468-5a35-ae34-d254e78044ab",
+    "sheet_uuid": "6f5c18ea-d0d0-51ed-99db-2919ed6c3661",
+    "sheet": "pi_interface",
+    "sheet_file": "12_pi_interface.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/6f5c18ea-d0d0-51ed-99db-2919ed6c3661/0e39d599-6468-5a35-ae34-d254e78044ab"
+  },
+  {
+    "ref": "J5",
+    "uuid": "7d153dee-face-5bfa-8f8e-7ad38554fa49",
+    "sheet_uuid": "6f5c18ea-d0d0-51ed-99db-2919ed6c3661",
+    "sheet": "pi_interface",
+    "sheet_file": "12_pi_interface.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/6f5c18ea-d0d0-51ed-99db-2919ed6c3661/7d153dee-face-5bfa-8f8e-7ad38554fa49"
+  },
+  {
+    "ref": "J6",
+    "uuid": "d68d2631-7168-59db-b141-586b285cc578",
+    "sheet_uuid": "6f5c18ea-d0d0-51ed-99db-2919ed6c3661",
+    "sheet": "pi_interface",
+    "sheet_file": "12_pi_interface.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/6f5c18ea-d0d0-51ed-99db-2919ed6c3661/d68d2631-7168-59db-b141-586b285cc578"
+  },
+  {
+    "ref": "J1",
+    "uuid": "136704f9-f920-5e3f-92df-761edcc5b1c6",
+    "sheet_uuid": "6f5c18ea-d0d0-51ed-99db-2919ed6c3661",
+    "sheet": "pi_interface",
+    "sheet_file": "12_pi_interface.kicad_sch",
+    "path": "/25da7323-3f52-5766-9b03-2b8eebbdf184/6f5c18ea-d0d0-51ed-99db-2919ed6c3661/136704f9-f920-5e3f-92df-761edcc5b1c6"
+  }
+]

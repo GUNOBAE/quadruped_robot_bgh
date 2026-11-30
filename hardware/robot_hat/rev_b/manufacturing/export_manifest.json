@@ -1,0 +1,36 @@
+{
+  "revision": "B.0",
+  "fabrication_quantity": 5,
+  "assembly_quantity": 2,
+  "physical_components": 174,
+  "smt_components_per_board": 170,
+  "smt_bom_rows": 75,
+  "manual_components": [
+    "J10",
+    "J1"
+  ],
+  "bom_cpl_designators_match": true,
+  "order_submitted": false,
+  "validation_report": "../validation/VALIDATION.md",
+  "files": {
+    "ALL_FILL_CAP.csv": "2c4b2806da06604d125dedd8c20833e8d5b22587de7f99f350faa874ea5b1012",
+    "DO_NOT_FILL.csv": "c47595ad8d3fd86d5167c0c3632e6385b1f71b106e2cfa8d38d3da5ed555f3fb",
+    "FABRICATION_NOTES.txt": "7bc9222324616ab42db5a0679865a42c6297a24568d611352904846dfe362b5b",
+    "VIP_SUBSET.csv": "44749933b870ccad0487f8aab65383c3e07281e85e7fcbcada2aed073756f7b3",
+    "assembly_top.pdf": "9f0dbb6540f78c622b8e36d63248635ee501cf463d7bb0624908085b80ab7a66",
+    "board_only.step": "99c4177b37e618ce1ead7885ffc99ada3794b877947e125e0e9a2f75a5daee09",
+    "jlcpcb_bom.csv": "8459e4ac5f90a8a2a9cd11937aac8e5377917cc55900f11650b39cc45221422e",
+    "jlcpcb_cpl.csv": "c09755718b6b87d73056566539b6e83bb2da1885cb3e962477b0627d80378015",
+    "kicad_positions.csv": "355c29495e8899b12c759489f60f71193a956acbf23d51ea0ebd614e2e5d2a6d",
+    "manual_parts.csv": "c80f7bc7704a52b837cc08a8a64432911b543a9597435b14c336135f9df00e0a",
+    "master_bom.csv": "94769a98b8ed7c51e6c62b02c2f78dbf2af7b71fe19d6dc26df03ec7cfcba9d8",
+    "robot_hat_rev_b_gerbers.zip": "95342ddff19ca494067be71d4b782dee24986624b6fe7125b784b294e9b05250",
+    "schematic.pdf": "14957f0cf6212253b6c84417452a994e2a1bac7416219810d99db8c91ec25168"
+  },
+  "board_sha256": "eeeceb920d5cfa37a9331faa7a6eb1a2f85b8ad674011e4e6a4a34e542653ec3",
+  "fabrication_notes_in_archive": true,
+  "via_fill_cap_holes": 322,
+  "via_in_pad_subset": 40,
+  "keep_open_holes_slots": 52,
+  "manufacturing_readback": "../validation/manufacturing_readback/manufacturing_readback.json"
+}
