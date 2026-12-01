@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "review_date": "2026-12-01",
+  "status": "Evidence record; does not release manufacturing or establish all as-built servo ratings.",
+  "scope": {
+    "total_requested_ports": 17,
+    "leg_ports": 12,
+    "head_and_ear_ports": 4,
+    "tail_ports": 1
+  },
+  "sources": {
+    "original_archive": {
+      "filename": "Quadruped Robot dog(1).zip",
+      "sha256": "a45734ef7bcbc70b507fcc31c0e8c8af55e2e2c38b6c4a75976c102287515228"
+    },
+    "prototype_photo": {
+      "archive_member": "KakaoTalk_20260409_221747780.jpg",
+      "sha256": "4f13b68749926879229a306416bcf514fdcbcb179c85850f60e17cdf1d749c78",
+      "capture_date_status": "2026-04-09 inferred from filename only; capture metadata not validated"
+    },
+    "photo_crop": {
+      "path": "docs/images/leg-servo-label.png",
+      "sha256": "bfbdcbc7e355d517a143588ff172f78aedc6ead642dea4bca2f398e37ed1ae1c",
+      "processing": "Crop original pixel rectangle (1180,800)-(1450,1080); rotate 66 degrees CCW; scale to 1000x1000; crop (225,410)-(712,625). No generative processing."
+    },
+    "complete_assembly_step": {
+      "filename": "assamble(완성형)(1).step",
+      "sha256": "ea26d19e247a7fa959e377f34445e4c12c8e204c94ec02c421df790ceabe4af8",
+      "root_product": "assamble(완성형) v17",
+      "source_kind": "user-supplied CAD; not an as-built BOM"
+    },
+    "archive_fusion": {
+      "archive_member": "assamble.f3d",
+      "sha256": "ea21782ab0fa70eed1fe3554391d6569aa79b3777de997ea58221608b2a874d5",
+      "evidence": "Embedded component strings include spt5435LV and FL/FR/BL/BR_Coxa_motor."
+    },
+    "head_step": {
+      "filename": "head&gear.stp",
+      "finding": "One PRODUCT named Document; no independently identifiable servo product."
+    }
+  },
+  "identification": {
+    "legs": {
+      "model_family": "SPT5435LV",
+      "photo_label": "SPT5435LV-180",
+      "photo_observation_status": "Readable on one photographed leg servo; other visible blue labels are consistent but every installed unit was not individually inspected.",
+      "cad_instance_count": 12,
+      "cad_subassembly_instances": [
+        {
+          "assembly": "FL-V2",
+          "occurrence_ids": [
+            26562,
+            26563
+          ]
+        },
+        {
+          "assembly": "FR-V2",
+          "occurrence_ids": [
+            26599,
+            26600
+          ]
+        },
+        {
+          "assembly": "BR-V2 / TESTING motion",
+          "occurrence_ids": [
+            26639,
+            26640
+          ]
+        },
+        {
+          "assembly": "BL-V2",
+          "occurrence_ids": [
+            26687,
+            26688
+          ]
+        }
+      ],
+      "cad_root_coxa_occurrence_ids": [
+        26813,
+        26815,
+        26816,
+        26817
+      ],
+      "suffix_caution": "CAD omits -180/-180W/-270 suffix. Photo shows -180; do not substitute waterproof or 270-degree ratings.",
+      "full_as_built_inventory_verified": false
+    },
+    "tail": {
+      "cad_model": "SG90 - Micro Servo 9g - Tower Pro",
+      "cad_instance_count": 1,
+      "cad_top_level_occurrence_id": 26832,
+      "cad_nested_geometry_occurrence_id": 26809,
+      "cad_transform_origin_mm": [
+        -23.1462394531957,
+        128.102362639237,
+        44.2990389810489
+      ],
+      "assignment_status": "Rear/tail position inferred from CAD placement, not a physically verified tail label.",
+      "inference_evidence": "Rear leg root origins y=+118.66 mm; front legs y=-104.64 mm; camera origins y approximately -160.83 and -174.16 mm.",
+      "analog_or_digital_variant_verified": false,
+      "as_built_model_verified": false
+    },
+    "head_and_ears": {
+      "port_count": 4,
+      "models": null,
+      "voltage_rating": null,
+      "stall_current": null,
+      "status": "Not identified in accessible supplied model/product names or readable labels."
+    }
+  },
+  "electrical_evidence": {
+    "spt5435lv": {
+      "manufacturer_datasheet_verified": false,
+      "supplier_provisional_only": {
+        "url": "https://www.reacherbrushless.com/product/product-80-792.html",
+        "source_kind": "Reacher supplier's SPT5435LV-180 listing; Reacher-to-SPT manufacturer relationship unverified",
+        "supply_voltage_V": [
+          4.8,
+          6
+        ],
+        "listed_pwm_voltage_V": [
+          3.3,
+          5
+        ],
+        "listed_rated_current_A": 1.4,
+        "listed_blocking_current_A": 3.5,
+        "listed_wire_functions": {
+          "brown": "GND",
+          "red": "V+",
+          "orange": "signal"
+        },
+        "limitations": [
+          "No complete worst-case current test conditions.",
+          "No guaranteed VIH/VIL table.",
+          "Listing contains inconsistent timing fields and a quiescent-current unit typo.",
+          "Do not present these values as a verified SPT manufacturer datasheet or sufficient production acceptance."
+        ]
+      },
+      "attempted_manufacturer_source": {
+        "url": "http://www.spt-servo.com/",
+        "status": "Could not retrieve authoritative model documentation during review."
+      }
+    },
+    "sg90": {
+      "manufacturer_sources": [
+        {
+          "url": "https://towerpro.com.tw/product/sg90-analog/",
+          "variant": "Analog",
+          "specification_operating_voltage_V": 4.8,
+          "plug_description": "JR (Fits JR and Futaba)"
+        },
+        {
+          "url": "https://towerpro.com.tw/product/sg90-7/",
+          "variant": "Digital",
+          "specification_operating_voltage_V": 4.8,
+          "plug_description": "JR (Fits JR and Futaba)",
+          "manufacturer_admin_reply": {
+            "date": "2021-11-07",
+            "accepted_voltage_V": [
+              4.8,
+              6
+            ],
+            "approximate_operation_current_A": [
+              0.5,
+              2
+            ],
+            "status": "Manufacturer reply on product page, not a guaranteed stall-current datasheet."
+          }
+        }
+      ],
+      "actual_variant_match_verified": false,
+      "guaranteed_stall_current_A": null,
+      "guaranteed_pwm_input_thresholds_V": null,
+      "restriction": "Do not interpret the 4.8 V headline alone as proof that all SG90 variants prohibit 6 V; do not extend the Digital-page reply to an unidentified installed servo."
+    }
+  },
+  "connector_evidence": {
+    "design_proposal": {
+      "male_header_pins": 3,
+      "pitch_mm": 2.54,
+      "pin_functions": {
+        "1": "GND",
+        "2": "V_SERVO (drive power)",
+        "3": "PWM (3.3 V logic)"
+      }
+    },
+    "actual_factory_plug_pitch_measured": false,
+    "actual_factory_plug_pin_order_verified": false,
+    "actual_factory_plug_body_or_key_clearance_measured": false,
+    "actual_factory_contact_current_rating_verified": false,
+    "reference_sources": [
+      {
+        "url": "https://www.pololu.com/blog/16/electrical-characteristics-of-servos-and-introduction-to-the-servo-control-interface",
+        "supports": "Common RC servo female contact spacing 0.1 inch; centre power, outer ground/signal; JR and Futaba housings differ."
+      },
+      {
+        "url": "https://www.pololu.com/product/786",
+        "supports": "Pololu's JR cable mates 0.1 inch male headers; common brown/black ground, red power, other colour signal. Reference product only, not this robot's actual plug."
+      }
+    ],
+    "physical_acceptance": [
+      "Measure adjacent contact centres and outer-contact span: nominal 2.54 mm and 5.08 mm.",
+      "Check actual ground/power/signal order by exact model documentation or traced wiring.",
+      "Fit an intact plug to the selected header and verify housing/key clearance, insertion depth and retention.",
+      "Rate selected male contacts and existing female contacts for measured per-servo current; pitch alone gives no current rating."
+    ]
+  },
+  "migration": {
+    "previous_wiring": "Earlier user configuration removed the power and ground terminals from the servo housing and powered servos separately; some housings therefore carry PWM only.",
+    "required_before_full_three_pin_use": [
+      "Restore intact original GND and V+ terminals to their correct housing positions if they were only de-pinned and remain undamaged.",
+      "If wires were cut or terminals damaged, use intact factory leads/approved replacement cable or deliberate repair; a new board cannot restore them.",
+      "Disconnect the superseded direct V+/GND feed before powering through the new three-pin port; do not parallel converter outputs through duplicate feeds.",
+      "Perform continuity and polarity verification with all power off."
+    ],
+    "unmodified_plug_and_play_claim_applies_only_to": "An intact factory three-wire plug with verified pitch, pin order and current capacity."
+  },
+  "fabrication_dependencies": [
+    "Confirm head/ear servo models and supply ratings.",
+    "Confirm installed tail model and analog/digital variant.",
+    "Verify actual factory connector pitch, polarity, body/key fit and contact current.",
+    "Measure application current transients and verify converter, fuse, copper and connector margins.",
+    "Confirm 3.3 V signal acceptance for every installed model; 3.3 V PWM is distinct from drive V+."
+  ]
+}

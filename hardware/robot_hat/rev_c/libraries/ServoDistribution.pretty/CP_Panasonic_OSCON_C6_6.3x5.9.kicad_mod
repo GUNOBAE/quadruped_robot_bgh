@@ -1,0 +1,229 @@
+(footprint "CP_Panasonic_OSCON_C6_6.3x5.9"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Panasonic OS-CON C6,16SVPK220M;D6.3,H5.9,base6.6;recommended lands a2.1,b9.1,c1.6. Source AAB8000COL10.pdf.")
+	(property "Reference" "REF**"
+		(at 0 -4.2 0)
+		(layer "F.SilkS")
+		(uuid "66baf682-c4a5-4987-8ba1-9fb0fe5707ba")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CP_Panasonic_OSCON_C6_6.3x5.9"
+		(at 0 4.2 0)
+		(layer "F.Fab")
+		(uuid "b96d99da-6626-457e-821b-a6a89dc3c155")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ce928f5f-d361-4e97-a69b-b9ff84ad1a17")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "86156e6a-2a9f-47fe-911c-2762572223e2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -4.5 -2.1)
+		(end -3.8 -2.1)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "3ba18a65-4501-4953-a314-f05ce79244f1")
+	)
+	(fp_line
+		(start -4.15 -2.45)
+		(end -4.15 -1.75)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "aaa7f150-e902-49cc-ba70-18b13bb62bcb")
+	)
+	(fp_line
+		(start -3.42 -3.42)
+		(end 3.42 -3.42)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "b9af8e7a-6933-425d-9ea4-e259268c6080")
+	)
+	(fp_line
+		(start -3.42 -1.1)
+		(end -3.42 -3.42)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "d63ee5e3-4344-46fe-97f8-a4936b110141")
+	)
+	(fp_line
+		(start -3.42 1.1)
+		(end -3.42 3.42)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "cbf75401-61bb-4cdb-8fd8-1e5d4b672108")
+	)
+	(fp_line
+		(start -3.42 3.42)
+		(end 3.42 3.42)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "0225a285-659f-47b9-a65f-d3c70c41dc16")
+	)
+	(fp_line
+		(start 3.42 -3.42)
+		(end 3.42 -1.1)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "904c3181-8e49-4517-b1c4-ed03fec0bc7f")
+	)
+	(fp_line
+		(start 3.42 3.42)
+		(end 3.42 1.1)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "d080d5f9-9ea8-4237-88f5-7f577dbf7277")
+	)
+	(fp_line
+		(start -4.85 -3.6)
+		(end 4.85 -3.6)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "0f180184-5bf1-4b02-894c-5825b37261e1")
+	)
+	(fp_line
+		(start -4.85 3.6)
+		(end -4.85 -3.6)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "a6f93834-404c-4464-a0c4-4d317b16e3d3")
+	)
+	(fp_line
+		(start 4.85 -3.6)
+		(end 4.85 3.6)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "1575da73-9c8f-4c31-ae0c-c99190105022")
+	)
+	(fp_line
+		(start 4.85 3.6)
+		(end -4.85 3.6)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "67eba654-f3ba-43eb-87a0-dc7128f9eed4")
+	)
+	(fp_line
+		(start -3.3 -3.3)
+		(end 3.3 -3.3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "43952e83-2db3-4879-8e4f-b662fc124ad9")
+	)
+	(fp_line
+		(start -3.3 3.3)
+		(end -3.3 -3.3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "58358fc8-dc0f-4ba2-8743-93ad54146860")
+	)
+	(fp_line
+		(start 3.3 -3.3)
+		(end 3.3 3.3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "3a002725-0e70-40f3-a022-fc5bc1730f61")
+	)
+	(fp_line
+		(start 3.3 3.3)
+		(end -3.3 3.3)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "63d86cf6-130f-4112-a37b-a89384b5a28c")
+	)
+	(pad "1" smd rect
+		(at -2.8 0)
+		(size 3.5 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "6ae983c9-4c5c-4090-aef6-5ad87e41f466")
+	)
+	(pad "2" smd rect
+		(at 2.8 0)
+		(size 3.5 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "feb50676-b8f9-460e-b05c-20b11159e9b3")
+	)
+	(embedded_fonts no)
+)

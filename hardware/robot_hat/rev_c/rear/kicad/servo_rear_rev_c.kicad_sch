@@ -1,0 +1,2676 @@
+(kicad_sch
+  (version 20250114)
+  (generator "servo_distribution_source")
+  (generator_version "1.0")
+  (uuid "9cf8569b-5e95-558c-8bf2-f3da1b5dc916")
+  (paper "A3")
+  (title_block
+    (title "Servo distribution - rear")
+    (date "2026-12-01")
+    (rev "C.0")
+    (company "Quadruped Robot Dog")
+    (comment 1 "PROTOTYPE - see ../../validation/VALIDATION.md"))
+  (lib_symbols
+    (symbol "Connector_Generic:Conn_01x02"
+      (pin_names
+        (offset 1.016)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "J"
+        (at 0 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "Conn_01x02"
+        (at 0 -5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "ki_keywords" "connector"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "ki_fp_filters" "Connector*:*_1x??_*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "Conn_01x02_1_1"
+        (rectangle
+          (start -1.27 1.27)
+          (end 1.27 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background)))
+        (rectangle
+          (start -1.27 0.127)
+          (end 0 -0.127)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start -1.27 -2.413)
+          (end 0 -2.667)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 3.81)
+          (name "Pin_1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -5.08 -2.54 0)
+          (length 3.81)
+          (name "Pin_2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "Connector_Generic:Conn_01x03"
+      (pin_names
+        (offset 1.016)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "J"
+        (at 0 5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "Conn_01x03"
+        (at 0 -5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "ki_keywords" "connector"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "ki_fp_filters" "Connector*:*_1x??_*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "Conn_01x03_1_1"
+        (rectangle
+          (start -1.27 3.81)
+          (end 1.27 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background)))
+        (rectangle
+          (start -1.27 2.667)
+          (end 0 2.413)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start -1.27 0.127)
+          (end 0 -0.127)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start -1.27 -2.413)
+          (end 0 -2.667)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 2.54 0)
+          (length 3.81)
+          (name "Pin_1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 3.81)
+          (name "Pin_2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -5.08 -2.54 0)
+          (length 3.81)
+          (name "Pin_3"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "Connector_Generic:Conn_01x07"
+      (pin_names
+        (offset 1.016)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "J"
+        (at 0 10.16 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "Conn_01x07"
+        (at 0 -10.16 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Description" "Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "ki_keywords" "connector"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "ki_fp_filters" "Connector*:*_1x??_*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "Conn_01x07_1_1"
+        (rectangle
+          (start -1.27 8.89)
+          (end 1.27 -8.89)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background)))
+        (rectangle
+          (start -1.27 7.747)
+          (end 0 7.493)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start -1.27 5.207)
+          (end 0 4.953)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start -1.27 2.667)
+          (end 0 2.413)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start -1.27 0.127)
+          (end 0 -0.127)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start -1.27 -2.413)
+          (end 0 -2.667)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start -1.27 -4.953)
+          (end 0 -5.207)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start -1.27 -7.493)
+          (end 0 -7.747)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 7.62 0)
+          (length 3.81)
+          (name "Pin_1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -5.08 5.08 0)
+          (length 3.81)
+          (name "Pin_2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -5.08 2.54 0)
+          (length 3.81)
+          (name "Pin_3"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 3.81)
+          (name "Pin_4"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -5.08 -2.54 0)
+          (length 3.81)
+          (name "Pin_5"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "5"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -5.08 -5.08 0)
+          (length 3.81)
+          (name "Pin_6"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "6"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -5.08 -7.62 0)
+          (length 3.81)
+          (name "Pin_7"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "7"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "Device:C"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0.254))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C"
+        (at 0.635 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Value" "C"
+        (at 0.635 -2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Footprint" ""
+        (at 0.9652 -3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Description" "Unpolarized capacitor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "ki_keywords" "cap capacitor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "ki_fp_filters" "C_*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "C_0_1"
+        (polyline
+          (pts
+            (xy -2.032 0.762)
+            (xy 2.032 0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -2.032 -0.762)
+            (xy 2.032 -0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "C_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 2.794)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 2.794)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "Device:C_Polarized"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0.254))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C"
+        (at 0.635 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Value" "C_Polarized"
+        (at 0.635 -2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Footprint" ""
+        (at 0.9652 -3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Description" "Polarized capacitor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "ki_keywords" "cap capacitor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "ki_fp_filters" "CP_*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "C_Polarized_0_1"
+        (rectangle
+          (start -2.286 0.508)
+          (end 2.286 1.016)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.778 2.286)
+            (xy -0.762 2.286))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.27 2.794)
+            (xy -1.27 1.778))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start 2.286 -0.508)
+          (end -2.286 -1.016)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type outline))))
+      (symbol "C_Polarized_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 2.794)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 2.794)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no)))
+  (text "SERVO DISTRIBUTION / REAR / REV C"
+    (at 15 13 0)
+    (effects
+      (font
+        (size 3 3))
+      (justify left top))
+    (uuid "fc635142-57a1-5660-8ca5-25ac94f95f23"))
+  (text "Passive distribution: drive V+ and 3.3 V PWM are separate nets."
+    (at 15 23 0)
+    (effects
+      (font
+        (size 1.5 1.5))
+      (justify left top))
+    (uuid "050994b9-93dc-5c66-8ec5-42d7fd2a0ace"))
+  (text "GND reference comes through the external power wiring. GH links contain PWM only."
+    (at 15 30 0)
+    (effects
+      (font
+        (size 1.5 1.5))
+      (justify left top))
+    (uuid "b3aacdf0-9c73-5cf5-9194-4f04f3f3e080"))
+  (text "VLEG and VAUX are independent external inputs; no regulator or rail-joining jumper."
+    (at 15 37 0)
+    (effects
+      (font
+        (size 1.5 1.5))
+      (justify left top))
+    (uuid "0b99124b-b3ef-57ed-92cf-e2e539b8c6db"))
+  (symbol
+    (lib_id "Connector_Generic:Conn_01x07")
+    (at 58.42 71.12 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bbcd8ded-eb8a-5af4-80a3-324bd0575fd7")
+    (property "Reference" "J4"
+      (at 58.42 55.88000000000001 0)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Value" "J4 PWM LINK"
+      (at 58.42 58.42000000000001 0)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Footprint" "Connector_JST:JST_GH_SM07B-GHS-TB_1x07-1MP_P1.25mm_Horizontal"
+      (at 58.42 71.12 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 58.42 71.12 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "MPN" "SM07B-GHS-TB(LF)(SN)"
+      (at 58.42 71.12 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Manufacturer" "JST"
+      (at 58.42 71.12 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "LCSC" "C495552"
+      (at 58.42 71.12 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Assembly" "top_smt"
+      (at 58.42 71.12 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (pin "1"
+      (uuid "3db79420-9d72-56c8-9518-f51ece7eb20e"))
+    (pin "2"
+      (uuid "e7dffe5e-ae91-57bc-acf6-e9be676181e4"))
+    (pin "3"
+      (uuid "8f18d893-fbed-50ff-bf78-5de2115f27f1"))
+    (pin "4"
+      (uuid "e000b302-3ed5-5e73-a014-0a8bb5cc321b"))
+    (pin "5"
+      (uuid "54706133-8286-50cc-95c8-c02682212498"))
+    (pin "6"
+      (uuid "29dac37f-2504-585e-8e87-d3a9fa2817e4"))
+    (pin "7"
+      (uuid "52e4cc3f-8840-572f-a838-b40c7c993b83"))
+    (instances
+      (project "servo_rear_rev_c"
+        (path "/9cf8569b-5e95-558c-8bf2-f3da1b5dc916"
+          (reference "J4")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 53.34 63.5)
+      (xy 48.26 63.5))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0d152671-a895-59a2-aa6b-1d3a7ce9736c"))
+  (global_label "PWM_RL_COXA"
+    (shape passive)
+    (at 48.26 63.5 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "98b9d6c8-130c-5d83-96b8-6bc7830899f4")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 48.26 63.5 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 53.34 66.04)
+      (xy 48.26 66.04))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "339941df-0d41-514f-9930-d3560712657f"))
+  (global_label "PWM_RL_FEMUR"
+    (shape passive)
+    (at 48.26 66.04 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "f29977ba-9933-54f0-ae75-01ad12522f43")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 48.26 66.04 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 53.34 68.58)
+      (xy 48.26 68.58))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "21b1f003-8920-5fef-9336-169dab4e1b01"))
+  (global_label "PWM_RL_TIBIA"
+    (shape passive)
+    (at 48.26 68.58 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "f3e4f8ef-3b63-5423-9003-9cfe482705cd")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 48.26 68.58 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 53.34 71.12)
+      (xy 48.26 71.12))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8241e3ed-b631-5841-9dce-37d7c30d1767"))
+  (global_label "PWM_RR_COXA"
+    (shape passive)
+    (at 48.26 71.12 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "b659192e-af1a-5dc5-8e1e-3409eb28682b")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 48.26 71.12 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 53.34 73.66)
+      (xy 48.26 73.66))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "34a16267-ead7-5172-9006-1def750e0c98"))
+  (global_label "PWM_RR_FEMUR"
+    (shape passive)
+    (at 48.26 73.66 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "46625d7a-c0f8-56fe-8b23-b2e0a7c33c45")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 48.26 73.66 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 53.34 76.2)
+      (xy 48.26 76.2))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "eb151997-9dfa-55eb-912e-31acf55114e9"))
+  (global_label "PWM_RR_TIBIA"
+    (shape passive)
+    (at 48.26 76.2 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "e5d7d40a-c790-55c7-9887-999959852591")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 48.26 76.2 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 53.34 78.74)
+      (xy 48.26 78.74))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ed13a846-87ee-5d5f-b8e0-318536e1b342"))
+  (global_label "PWM_TAIL"
+    (shape passive)
+    (at 48.26 78.74 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "ec91f5df-1c6c-5e8a-aaac-3dd9883fe8ad")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 48.26 78.74 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (symbol
+    (lib_id "Connector_Generic:Conn_01x02")
+    (at 58.42 111.76 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "220442a1-84e0-5fd6-903b-c054fd1916d2")
+    (property "Reference" "J90"
+      (at 58.42 104.14 0)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Value" "VLEG IN"
+      (at 58.42 106.68 0)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal"
+      (at 58.42 111.76 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 58.42 111.76 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "MPN" "1711725"
+      (at 58.42 111.76 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Manufacturer" "Phoenix Contact"
+      (at 58.42 111.76 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "LCSC" ""
+      (at 58.42 111.76 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Assembly" "hand"
+      (at 58.42 111.76 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (pin "1"
+      (uuid "853a4c58-4ea3-5a27-ae7a-98dead457352"))
+    (pin "2"
+      (uuid "a533b139-682d-5f0e-a6b8-d6d42f7fca11"))
+    (instances
+      (project "servo_rear_rev_c"
+        (path "/9cf8569b-5e95-558c-8bf2-f3da1b5dc916"
+          (reference "J90")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 53.34 111.76)
+      (xy 48.26 111.76))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "be56cc09-1744-5a49-a856-3d5a7d5cf9f3"))
+  (global_label "VLEG"
+    (shape passive)
+    (at 48.26 111.76 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "9bf25e58-b081-5671-8ccb-5d8bcd9642d9")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 48.26 111.76 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 53.34 114.3)
+      (xy 48.26 114.3))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "cd59251e-c186-59b6-9c47-120e3b947057"))
+  (global_label "GND"
+    (shape passive)
+    (at 48.26 114.3 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "4b5e0625-9cb9-53b6-bc64-3a11bc6a13f5")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 48.26 114.3 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (symbol
+    (lib_id "Connector_Generic:Conn_01x02")
+    (at 58.42 152.4 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "00185b30-5504-5f55-a370-e6279344d4a5")
+    (property "Reference" "J91"
+      (at 58.42 144.78 0)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Value" "VAUX IN"
+      (at 58.42 147.32 0)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal"
+      (at 58.42 152.4 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 58.42 152.4 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "MPN" "1711725"
+      (at 58.42 152.4 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Manufacturer" "Phoenix Contact"
+      (at 58.42 152.4 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "LCSC" ""
+      (at 58.42 152.4 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Assembly" "hand"
+      (at 58.42 152.4 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (pin "1"
+      (uuid "564da258-ef8e-5f2e-965e-7be6cb6415ad"))
+    (pin "2"
+      (uuid "12a810ae-25b4-5bf1-9373-5ac6dfb11486"))
+    (instances
+      (project "servo_rear_rev_c"
+        (path "/9cf8569b-5e95-558c-8bf2-f3da1b5dc916"
+          (reference "J91")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 53.34 152.4)
+      (xy 48.26 152.4))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8b9da31a-9ef1-5b4f-b2bb-d997c636c612"))
+  (global_label "VAUX"
+    (shape passive)
+    (at 48.26 152.4 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "98d777fa-87f3-5d4c-aa81-837e48da6ee9")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 48.26 152.4 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 53.34 154.94)
+      (xy 48.26 154.94))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ceb0a66a-cc1e-5a3e-8086-7f39fc187e74"))
+  (global_label "GND"
+    (shape passive)
+    (at 48.26 154.94 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "8865dfea-6583-5a95-a3b4-6a2b6ac84714")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 48.26 154.94 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (symbol
+    (lib_id "Device:C_Polarized")
+    (at 58.42 193.04000000000002 90)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "fecd16ea-6ca9-5db1-b305-da4c766b51bf")
+    (property "Reference" "C1"
+      (at 58.42 185.42000000000002 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Value" "220uF 16V polymer"
+      (at 58.42 187.96 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Footprint" "ServoDistribution:CP_Panasonic_OSCON_C6_6.3x5.9"
+      (at 58.42 193.04000000000002 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 58.42 193.04000000000002 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "MPN" "16SVPK220M"
+      (at 58.42 193.04000000000002 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Manufacturer" "Panasonic"
+      (at 58.42 193.04000000000002 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "LCSC" "C542293"
+      (at 58.42 193.04000000000002 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Assembly" "top_smt"
+      (at 58.42 193.04000000000002 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (pin "1"
+      (uuid "31b50fa2-91e5-5121-a1f7-d00c8948202e"))
+    (pin "2"
+      (uuid "556d8f78-6ab6-55f7-829a-3bcd0b642b2a"))
+    (instances
+      (project "servo_rear_rev_c"
+        (path "/9cf8569b-5e95-558c-8bf2-f3da1b5dc916"
+          (reference "C1")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 54.61 193.04)
+      (xy 49.53 193.04))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "1ea97606-9f69-5f4e-83a5-4641b8f71d4b"))
+  (global_label "VLEG"
+    (shape passive)
+    (at 49.53 193.04 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "4110100f-e88a-5322-81db-7c44bbb2ba46")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 49.53 193.04 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 62.23 193.04)
+      (xy 67.31 193.04))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "1a477672-ca5f-5773-9d6b-cdb3b233e5e8"))
+  (global_label "GND"
+    (shape passive)
+    (at 67.31 193.04 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "f0b24cf4-6e42-50af-8f55-52b79a9f8979")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 67.31 193.04 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (symbol
+    (lib_id "Device:C_Polarized")
+    (at 58.42 233.68 90)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bc0635e6-cbf9-55ee-a1cc-1937bc0b3ac6")
+    (property "Reference" "C2"
+      (at 58.42 226.06 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Value" "220uF 16V polymer"
+      (at 58.42 228.6 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Footprint" "ServoDistribution:CP_Panasonic_OSCON_C6_6.3x5.9"
+      (at 58.42 233.68 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 58.42 233.68 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "MPN" "16SVPK220M"
+      (at 58.42 233.68 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Manufacturer" "Panasonic"
+      (at 58.42 233.68 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "LCSC" "C542293"
+      (at 58.42 233.68 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Assembly" "top_smt"
+      (at 58.42 233.68 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (pin "1"
+      (uuid "5e94a8b0-36c1-511d-a38b-d4fe53bbd8da"))
+    (pin "2"
+      (uuid "8bb132b9-02e5-50a3-b501-66c28e69fcee"))
+    (instances
+      (project "servo_rear_rev_c"
+        (path "/9cf8569b-5e95-558c-8bf2-f3da1b5dc916"
+          (reference "C2")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 54.61 233.68)
+      (xy 49.53 233.68))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "91ac8cca-bf1f-5a94-8eb7-4e9f0fd61165"))
+  (global_label "VLEG"
+    (shape passive)
+    (at 49.53 233.68 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "13b79061-fd76-5097-86fd-c98691b26c0c")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 49.53 233.68 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 62.23 233.68)
+      (xy 67.31 233.68))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "7eb2d84b-d15b-596b-9fda-0773e8e9390e"))
+  (global_label "GND"
+    (shape passive)
+    (at 67.31 233.68 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "22415bfa-b626-5d79-9dcc-d4bd201cf5c9")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 67.31 233.68 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (symbol
+    (lib_id "Device:C_Polarized")
+    (at 154.94 71.12 90)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "68c4f1fd-0b27-51b9-be81-7f4b2b5f8eb5")
+    (property "Reference" "C3"
+      (at 154.94 63.50000000000001 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Value" "220uF 16V polymer"
+      (at 154.94 66.04 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Footprint" "ServoDistribution:CP_Panasonic_OSCON_C6_6.3x5.9"
+      (at 154.94 71.12 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 154.94 71.12 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "MPN" "16SVPK220M"
+      (at 154.94 71.12 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Manufacturer" "Panasonic"
+      (at 154.94 71.12 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "LCSC" "C542293"
+      (at 154.94 71.12 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Assembly" "top_smt"
+      (at 154.94 71.12 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (pin "1"
+      (uuid "6f0a14f2-3a3c-51e3-8126-a8ff233e6b86"))
+    (pin "2"
+      (uuid "125e225a-9991-55fd-bbd6-d96ea0a0182f"))
+    (instances
+      (project "servo_rear_rev_c"
+        (path "/9cf8569b-5e95-558c-8bf2-f3da1b5dc916"
+          (reference "C3")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 151.13 71.12)
+      (xy 146.05 71.12))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "6b904dc6-b1de-5426-b180-d2118f1ddc1e"))
+  (global_label "VAUX"
+    (shape passive)
+    (at 146.05 71.12 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "e27e2eb9-3301-5e7c-b738-f8e6d7b114b1")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 146.05 71.12 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 158.75 71.12)
+      (xy 163.83 71.12))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "30eb346e-9fca-5dd5-805c-8a3777a11bbc"))
+  (global_label "GND"
+    (shape passive)
+    (at 163.83 71.12 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "777a95fd-1606-5b60-93ce-4c4040b966c2")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 163.83 71.12 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (symbol
+    (lib_id "Device:C_Polarized")
+    (at 154.94 111.76 90)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "9b977203-af84-5f26-8f10-2d9d22e3c931")
+    (property "Reference" "C4"
+      (at 154.94 104.14 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Value" "220uF 16V polymer"
+      (at 154.94 106.68 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Footprint" "ServoDistribution:CP_Panasonic_OSCON_C6_6.3x5.9"
+      (at 154.94 111.76 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 154.94 111.76 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "MPN" "16SVPK220M"
+      (at 154.94 111.76 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Manufacturer" "Panasonic"
+      (at 154.94 111.76 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "LCSC" "C542293"
+      (at 154.94 111.76 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Assembly" "top_smt"
+      (at 154.94 111.76 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (pin "1"
+      (uuid "27155764-b896-58ac-9dab-52f982f33ca6"))
+    (pin "2"
+      (uuid "d18569a0-36ca-5001-88eb-b4f07de2f6aa"))
+    (instances
+      (project "servo_rear_rev_c"
+        (path "/9cf8569b-5e95-558c-8bf2-f3da1b5dc916"
+          (reference "C4")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 151.13 111.76)
+      (xy 146.05 111.76))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "50525a4e-e7a3-54d4-9064-f3ab48c7ecfb"))
+  (global_label "VAUX"
+    (shape passive)
+    (at 146.05 111.76 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "90b3320f-d225-5011-8d61-0d10a07c6d1d")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 146.05 111.76 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 158.75 111.76)
+      (xy 163.83 111.76))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "722b7a16-e7f4-5f6c-9abb-8736b8815f5f"))
+  (global_label "GND"
+    (shape passive)
+    (at 163.83 111.76 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "9a8a8595-e780-5c1d-8a26-6ab4ec83b4f5")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 163.83 111.76 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (symbol
+    (lib_id "Device:C")
+    (at 154.94 152.4 90)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "1875442c-e130-58f9-b2d5-10099bd64051")
+    (property "Reference" "C5"
+      (at 154.94 144.78 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Value" "100nF 25V X7R"
+      (at 154.94 147.32 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+      (at 154.94 152.4 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 154.94 152.4 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "MPN" "CL10B104KA8NNNC"
+      (at 154.94 152.4 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Manufacturer" "Samsung Electro-Mechanics"
+      (at 154.94 152.4 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "LCSC" "C1590"
+      (at 154.94 152.4 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Assembly" "top_smt"
+      (at 154.94 152.4 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (pin "1"
+      (uuid "77604818-863a-5a21-8a15-ba6a834448cd"))
+    (pin "2"
+      (uuid "d53e5257-9f6a-5c56-883f-0fe548e5e160"))
+    (instances
+      (project "servo_rear_rev_c"
+        (path "/9cf8569b-5e95-558c-8bf2-f3da1b5dc916"
+          (reference "C5")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 151.13 152.4)
+      (xy 146.05 152.4))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d63d30d4-ab27-599d-8dd2-a15ecaf7b98f"))
+  (global_label "VLEG"
+    (shape passive)
+    (at 146.05 152.4 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "a123feb2-6596-5ac5-9a93-346b32ee66f6")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 146.05 152.4 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 158.75 152.4)
+      (xy 163.83 152.4))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "5b046c22-a6e0-55a9-a0d6-77a2e6bec212"))
+  (global_label "GND"
+    (shape passive)
+    (at 163.83 152.4 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "94506ad1-a4fa-5d3a-8034-312921bf904f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 163.83 152.4 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (symbol
+    (lib_id "Device:C")
+    (at 154.94 193.04000000000002 90)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "5a258043-28e3-5adf-98ec-0f077e625013")
+    (property "Reference" "C6"
+      (at 154.94 185.42000000000002 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Value" "100nF 25V X7R"
+      (at 154.94 187.96 90)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+      (at 154.94 193.04000000000002 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 154.94 193.04000000000002 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "MPN" "CL10B104KA8NNNC"
+      (at 154.94 193.04000000000002 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Manufacturer" "Samsung Electro-Mechanics"
+      (at 154.94 193.04000000000002 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "LCSC" "C1590"
+      (at 154.94 193.04000000000002 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Assembly" "top_smt"
+      (at 154.94 193.04000000000002 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (pin "1"
+      (uuid "30b3f1db-5402-53a2-ad5f-1e924cb3293e"))
+    (pin "2"
+      (uuid "1edd1f85-810f-53f1-b59b-3961bf016a5e"))
+    (instances
+      (project "servo_rear_rev_c"
+        (path "/9cf8569b-5e95-558c-8bf2-f3da1b5dc916"
+          (reference "C6")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 151.13 193.04)
+      (xy 146.05 193.04))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a0f5a471-7379-5416-8630-3a51a2bda2da"))
+  (global_label "VAUX"
+    (shape passive)
+    (at 146.05 193.04 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "59d9de71-ce4d-5dbd-a8ab-b39a239e5a22")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 146.05 193.04 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 158.75 193.04)
+      (xy 163.83 193.04))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ae73a757-da12-5f46-8394-e7c52614c610"))
+  (global_label "GND"
+    (shape passive)
+    (at 163.83 193.04 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "9dc55fb7-22d4-57fa-a02e-6f9852e1fd6f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 163.83 193.04 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (symbol
+    (lib_id "Connector_Generic:Conn_01x03")
+    (at 251.46 71.12 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "8f61a04a-be26-5f00-ba10-d667bd69c7a0")
+    (property "Reference" "J201"
+      (at 251.46 60.96 0)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Value" "RL_COXA"
+      (at 251.46 63.5 0)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+      (at 251.46 71.12 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 251.46 71.12 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "MPN" "TSW-103-07-G-S"
+      (at 251.46 71.12 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Manufacturer" "Samtec"
+      (at 251.46 71.12 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "LCSC" ""
+      (at 251.46 71.12 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Assembly" "hand"
+      (at 251.46 71.12 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (pin "1"
+      (uuid "6c4418e6-8b2a-51eb-9de6-21f2408672d6"))
+    (pin "2"
+      (uuid "cedcb0b1-3d50-58c5-98c2-006a181a2907"))
+    (pin "3"
+      (uuid "da2d9e39-7de0-502a-97f6-f3d3ac9955ae"))
+    (instances
+      (project "servo_rear_rev_c"
+        (path "/9cf8569b-5e95-558c-8bf2-f3da1b5dc916"
+          (reference "J201")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 246.38 68.58)
+      (xy 241.3 68.58))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e9e28325-3833-573a-ab80-f6e4dcb258fc"))
+  (global_label "GND"
+    (shape passive)
+    (at 241.3 68.58 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "046c5b0b-0f89-562a-9038-b81a7d993e3c")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 241.3 68.58 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 246.38 71.12)
+      (xy 241.3 71.12))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "87d951ce-d485-5c25-bb6c-4a88619f66f2"))
+  (global_label "VLEG"
+    (shape passive)
+    (at 241.3 71.12 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "d028df58-22b0-5bc8-b8f8-e7762e701aa0")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 241.3 71.12 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 246.38 73.66)
+      (xy 241.3 73.66))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "dd6a960e-54db-5c12-89b9-0b03a8e2bd82"))
+  (global_label "PWM_RL_COXA"
+    (shape passive)
+    (at 241.3 73.66 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "d98ca8d1-8d87-5b02-b79e-f608175aac25")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 241.3 73.66 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (symbol
+    (lib_id "Connector_Generic:Conn_01x03")
+    (at 251.46 111.76 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "f21a5f87-8891-566f-9af9-9ce3f1ea8fbf")
+    (property "Reference" "J202"
+      (at 251.46 101.6 0)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Value" "RL_FEMUR"
+      (at 251.46 104.14 0)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+      (at 251.46 111.76 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 251.46 111.76 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "MPN" "TSW-103-07-G-S"
+      (at 251.46 111.76 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Manufacturer" "Samtec"
+      (at 251.46 111.76 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "LCSC" ""
+      (at 251.46 111.76 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Assembly" "hand"
+      (at 251.46 111.76 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (pin "1"
+      (uuid "7988a005-f750-5edf-aeee-30a646c007b3"))
+    (pin "2"
+      (uuid "32dcbef8-7912-5910-bf55-151ad2ab26f9"))
+    (pin "3"
+      (uuid "c393b2d5-d82c-57fd-a434-46953787ac2b"))
+    (instances
+      (project "servo_rear_rev_c"
+        (path "/9cf8569b-5e95-558c-8bf2-f3da1b5dc916"
+          (reference "J202")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 246.38 109.22)
+      (xy 241.3 109.22))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "21067f27-a069-54a5-98e8-25f441e3dbcb"))
+  (global_label "GND"
+    (shape passive)
+    (at 241.3 109.22 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "0f30d703-76e5-55fb-82e1-c28e36d1cc6c")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 241.3 109.22 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 246.38 111.76)
+      (xy 241.3 111.76))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "96601598-7121-5cf0-86a0-f3aecc8920a0"))
+  (global_label "VLEG"
+    (shape passive)
+    (at 241.3 111.76 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "290d521f-494b-5eda-9cf3-1b2df881d989")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 241.3 111.76 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 246.38 114.3)
+      (xy 241.3 114.3))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e2cfa054-f0c4-535e-848b-29379f85f773"))
+  (global_label "PWM_RL_FEMUR"
+    (shape passive)
+    (at 241.3 114.3 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "01962744-16e0-5c16-ba25-bdb2f8f67ca3")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 241.3 114.3 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (symbol
+    (lib_id "Connector_Generic:Conn_01x03")
+    (at 251.46 152.4 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "9d72d9f4-c7a7-5ee8-a632-465ec70d49d8")
+    (property "Reference" "J203"
+      (at 251.46 142.24 0)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Value" "RL_TIBIA"
+      (at 251.46 144.78 0)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+      (at 251.46 152.4 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 251.46 152.4 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "MPN" "TSW-103-07-G-S"
+      (at 251.46 152.4 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Manufacturer" "Samtec"
+      (at 251.46 152.4 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "LCSC" ""
+      (at 251.46 152.4 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Assembly" "hand"
+      (at 251.46 152.4 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (pin "1"
+      (uuid "8f05e63c-1341-51f8-880e-a3f4298dac50"))
+    (pin "2"
+      (uuid "f0dcfc52-cca2-583e-992f-ac7eeedafbae"))
+    (pin "3"
+      (uuid "d2f9e5c4-edab-5a05-90c2-14b4f6043f26"))
+    (instances
+      (project "servo_rear_rev_c"
+        (path "/9cf8569b-5e95-558c-8bf2-f3da1b5dc916"
+          (reference "J203")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 246.38 149.86)
+      (xy 241.3 149.86))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "1d94641c-640d-5675-81f7-e4583beab35d"))
+  (global_label "GND"
+    (shape passive)
+    (at 241.3 149.86 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "bf9f354d-2aa6-5702-a9e4-7d39efe9c634")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 241.3 149.86 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 246.38 152.4)
+      (xy 241.3 152.4))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ab9c4181-445e-512e-b8ce-9118ac963317"))
+  (global_label "VLEG"
+    (shape passive)
+    (at 241.3 152.4 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "64c948c9-027a-594b-9b4d-d674c1136fd8")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 241.3 152.4 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 246.38 154.94)
+      (xy 241.3 154.94))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "be3c7cac-250b-53d3-b30c-db5e32852f01"))
+  (global_label "PWM_RL_TIBIA"
+    (shape passive)
+    (at 241.3 154.94 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "0cab68ed-a12d-5423-aa93-0a1886073816")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 241.3 154.94 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (symbol
+    (lib_id "Connector_Generic:Conn_01x03")
+    (at 251.46 193.04000000000002 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "9d8d3e34-20c6-546e-a8cf-ecbcf3404f7e")
+    (property "Reference" "J204"
+      (at 251.46 182.88000000000002 0)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Value" "RR_COXA"
+      (at 251.46 185.42000000000002 0)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+      (at 251.46 193.04000000000002 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 251.46 193.04000000000002 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "MPN" "TSW-103-07-G-S"
+      (at 251.46 193.04000000000002 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Manufacturer" "Samtec"
+      (at 251.46 193.04000000000002 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "LCSC" ""
+      (at 251.46 193.04000000000002 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Assembly" "hand"
+      (at 251.46 193.04000000000002 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (pin "1"
+      (uuid "61735a0f-489a-54ab-b547-1634b62840cc"))
+    (pin "2"
+      (uuid "627257e4-1389-59a7-a6af-dc551ed0488f"))
+    (pin "3"
+      (uuid "9c161b24-4882-5200-8f96-db3a52137d7e"))
+    (instances
+      (project "servo_rear_rev_c"
+        (path "/9cf8569b-5e95-558c-8bf2-f3da1b5dc916"
+          (reference "J204")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 246.38 190.5)
+      (xy 241.3 190.5))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "bd5c5a90-3c82-52ee-94f5-18aa4a3fef61"))
+  (global_label "GND"
+    (shape passive)
+    (at 241.3 190.5 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "d17e0e59-85a9-5c8f-b34b-c893bad00f15")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 241.3 190.5 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 246.38 193.04)
+      (xy 241.3 193.04))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "733d54f2-e521-5c13-9ce2-780af91d217d"))
+  (global_label "VLEG"
+    (shape passive)
+    (at 241.3 193.04 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "32f780c4-ebae-5b4a-9147-286a8a50df4a")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 241.3 193.04 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 246.38 195.58)
+      (xy 241.3 195.58))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "aceb7daf-87cd-5f82-833d-6708a75d71fe"))
+  (global_label "PWM_RR_COXA"
+    (shape passive)
+    (at 241.3 195.58 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "9a3c2e99-1f23-5991-8f26-4a585a797fde")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 241.3 195.58 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (symbol
+    (lib_id "Connector_Generic:Conn_01x03")
+    (at 251.46 233.68 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "58e435ce-3e45-579e-8778-073737fb18e7")
+    (property "Reference" "J205"
+      (at 251.46 223.52 0)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Value" "RR_FEMUR"
+      (at 251.46 226.06 0)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+      (at 251.46 233.68 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 251.46 233.68 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "MPN" "TSW-103-07-G-S"
+      (at 251.46 233.68 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Manufacturer" "Samtec"
+      (at 251.46 233.68 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "LCSC" ""
+      (at 251.46 233.68 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Assembly" "hand"
+      (at 251.46 233.68 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (pin "1"
+      (uuid "3c9e9f43-d2d0-5dc8-bac5-7c954988fa23"))
+    (pin "2"
+      (uuid "fd799df6-f5be-5499-907d-5672700dc5d4"))
+    (pin "3"
+      (uuid "f8ab8488-0b90-5aec-a949-95d8bd245c47"))
+    (instances
+      (project "servo_rear_rev_c"
+        (path "/9cf8569b-5e95-558c-8bf2-f3da1b5dc916"
+          (reference "J205")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 246.38 231.14)
+      (xy 241.3 231.14))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d30108bb-1973-51ea-b548-805638b0dfec"))
+  (global_label "GND"
+    (shape passive)
+    (at 241.3 231.14 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "a2be6f1e-a336-54b9-9dca-cf1995ca90c4")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 241.3 231.14 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 246.38 233.68)
+      (xy 241.3 233.68))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "3f669260-cf50-5c8e-813d-5445f9171517"))
+  (global_label "VLEG"
+    (shape passive)
+    (at 241.3 233.68 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "b136fc6b-e911-5304-bb0e-20d0063ae218")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 241.3 233.68 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 246.38 236.22)
+      (xy 241.3 236.22))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c561b61a-1def-5a82-957e-37ebe5338636"))
+  (global_label "PWM_RR_FEMUR"
+    (shape passive)
+    (at 241.3 236.22 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "d3ae69f5-0429-5475-a19c-293d1062a6b7")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 241.3 236.22 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (symbol
+    (lib_id "Connector_Generic:Conn_01x03")
+    (at 347.98 71.12 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "d1fde2b9-ee47-5d56-b665-9a500ac8c9e6")
+    (property "Reference" "J206"
+      (at 347.98 60.96 0)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Value" "RR_TIBIA"
+      (at 347.98 63.5 0)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+      (at 347.98 71.12 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 347.98 71.12 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "MPN" "TSW-103-07-G-S"
+      (at 347.98 71.12 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Manufacturer" "Samtec"
+      (at 347.98 71.12 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "LCSC" ""
+      (at 347.98 71.12 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Assembly" "hand"
+      (at 347.98 71.12 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (pin "1"
+      (uuid "88eb40e1-b741-5e0f-9327-51a7ff162c0b"))
+    (pin "2"
+      (uuid "c63fe62a-d8df-586b-8c1d-e955f4079d3b"))
+    (pin "3"
+      (uuid "2d4a2124-f0f9-56cd-b705-0cda22047a75"))
+    (instances
+      (project "servo_rear_rev_c"
+        (path "/9cf8569b-5e95-558c-8bf2-f3da1b5dc916"
+          (reference "J206")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 342.9 68.58)
+      (xy 337.82 68.58))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0501cda1-0d0b-595a-80c4-166030f93b2f"))
+  (global_label "GND"
+    (shape passive)
+    (at 337.82 68.58 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "2c275509-e6a4-55cc-9d12-77c20a8f0867")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 337.82 68.58 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 342.9 71.12)
+      (xy 337.82 71.12))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "00244613-65cd-5879-bb64-26c985493789"))
+  (global_label "VLEG"
+    (shape passive)
+    (at 337.82 71.12 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "900ee0d1-2dba-5e3a-8cc6-ff450257aeae")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 337.82 71.12 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 342.9 73.66)
+      (xy 337.82 73.66))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "978ef1aa-532d-5f15-a66c-83150c23b039"))
+  (global_label "PWM_RR_TIBIA"
+    (shape passive)
+    (at 337.82 73.66 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "e1ccb175-0e84-57f3-bcb6-40b75345004a")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 337.82 73.66 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (symbol
+    (lib_id "Connector_Generic:Conn_01x03")
+    (at 347.98 111.76 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "9f1da995-2f0d-5b95-bd1c-329694548206")
+    (property "Reference" "J207"
+      (at 347.98 101.6 0)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Value" "TAIL"
+      (at 347.98 104.14 0)
+      (effects
+        (font
+          (size 1.1 1.1))))
+    (property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical"
+      (at 347.98 111.76 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 347.98 111.76 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "MPN" "TSW-103-07-G-S"
+      (at 347.98 111.76 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Manufacturer" "Samtec"
+      (at 347.98 111.76 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "LCSC" ""
+      (at 347.98 111.76 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (property "Assembly" "hand"
+      (at 347.98 111.76 0)
+      (effects
+        (font
+          (size 1.1 1.1))
+        (hide yes)))
+    (pin "1"
+      (uuid "749c19e0-9429-5908-bbde-b1dcef5bccb3"))
+    (pin "2"
+      (uuid "6a795dd3-a0d6-5c33-a4fe-0c033334e682"))
+    (pin "3"
+      (uuid "71b44e6b-8052-5f06-aca1-d74c94368b93"))
+    (instances
+      (project "servo_rear_rev_c"
+        (path "/9cf8569b-5e95-558c-8bf2-f3da1b5dc916"
+          (reference "J207")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 342.9 109.22)
+      (xy 337.82 109.22))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "38ace9fd-e62d-54b1-930b-2684592a1bdc"))
+  (global_label "GND"
+    (shape passive)
+    (at 337.82 109.22 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "a5321152-d8eb-5197-ae9f-19d3750bd400")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 337.82 109.22 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 342.9 111.76)
+      (xy 337.82 111.76))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "36422e84-d58a-5c4d-9fec-066339d62c93"))
+  (global_label "VAUX"
+    (shape passive)
+    (at 337.82 111.76 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "f73dc196-5e13-5156-adc7-2f309fac5db3")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 337.82 111.76 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 342.9 114.3)
+      (xy 337.82 114.3))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ae2026bf-11d9-5f72-81f7-b17b4ceada8b"))
+  (global_label "PWM_TAIL"
+    (shape passive)
+    (at 337.82 114.3 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify right))
+    (uuid "19239dab-a8eb-5648-a204-9fc9b052e909")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 337.82 114.3 0)
+      (effects
+        (font
+          (size 0.8 0.8))
+        (hide yes))))
+  (text "PORT: pin 1 GND | pin 2 rated servo V+ | pin 3 PWM. Check the actual factory plug."
+    (at 15 270 0)
+    (effects
+      (font
+        (size 1.3 1.3))
+      (justify left top))
+    (uuid "4272d1ee-0596-59ee-b468-5cf3f4c55309"))
+  (text "Fusing, rail settings, connector polarity, temperature rise and simultaneous-load tests are required."
+    (at 15 277 0)
+    (effects
+      (font
+        (size 1.3 1.3))
+      (justify left top))
+    (uuid "c7bcc1ab-92eb-5e16-8bc5-37c1dd3ee0ef"))
+  (sheet_instances
+    (path "/"
+      (page "1")))
+  (embedded_fonts no))

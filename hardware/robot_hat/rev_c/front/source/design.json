@@ -1,0 +1,422 @@
+{
+  "revision": "C",
+  "variant": "front",
+  "status": "Engineering prototype CAD; confirm model/plug/assembly details for prototype fabrication, then qualify voltage, noise and current temperature rise on assembled hardware before operational release",
+  "date": "2026-12-01",
+  "board": {
+    "width_mm": 64.0,
+    "height_mm": 42.0,
+    "layers": 4,
+    "thickness_mm": 1.6,
+    "outer_copper_oz": 2,
+    "inner_copper_oz": 1,
+    "servo_port_pitch_mm": 5.08,
+    "plug_reference_envelope_mm": [
+      8.15,
+      3.0,
+      14.25
+    ],
+    "mounting_hole_diameter_mm": 2.75
+  },
+  "rail_policy": {
+    "VLEG": "External regulated voltage to match SPT5435LV-180 actual rating; 6.0V candidate only",
+    "VAUX": "Unassigned; determine all four installed head-servo model ratings before energizing",
+    "GND": "Local common return for both external supplies; join correctly to main-controller ground outside this board"
+  },
+  "components": [
+    {
+      "ref": "J101",
+      "value": "FL_COXA",
+      "mpn": "TSW-103-07-G-S",
+      "manufacturer": "Samtec",
+      "symbol": "Connector_Generic:Conn_01x03",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "pins": {
+        "1": "GND",
+        "2": "VLEG",
+        "3": "PWM_FL_COXA"
+      },
+      "sheet": "servo_outputs",
+      "assembly": "hand",
+      "alias": "FL_C",
+      "joint": "FL_COXA",
+      "upstream_connector": "J2",
+      "upstream_pin": 1,
+      "notes": "Factory servo plug direct insertion; pin1 GND / pin2 rated drive V+ / pin3 3.3V PWM. Actual factory plug fit remains an acceptance check; 2.54mm reference JR envelope."
+    },
+    {
+      "ref": "J102",
+      "value": "FL_FEMUR",
+      "mpn": "TSW-103-07-G-S",
+      "manufacturer": "Samtec",
+      "symbol": "Connector_Generic:Conn_01x03",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "pins": {
+        "1": "GND",
+        "2": "VLEG",
+        "3": "PWM_FL_FEMUR"
+      },
+      "sheet": "servo_outputs",
+      "assembly": "hand",
+      "alias": "FL_F",
+      "joint": "FL_FEMUR",
+      "upstream_connector": "J2",
+      "upstream_pin": 2,
+      "notes": "Factory servo plug direct insertion; pin1 GND / pin2 rated drive V+ / pin3 3.3V PWM. Actual factory plug fit remains an acceptance check; 2.54mm reference JR envelope."
+    },
+    {
+      "ref": "J103",
+      "value": "FL_TIBIA",
+      "mpn": "TSW-103-07-G-S",
+      "manufacturer": "Samtec",
+      "symbol": "Connector_Generic:Conn_01x03",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "pins": {
+        "1": "GND",
+        "2": "VLEG",
+        "3": "PWM_FL_TIBIA"
+      },
+      "sheet": "servo_outputs",
+      "assembly": "hand",
+      "alias": "FL_T",
+      "joint": "FL_TIBIA",
+      "upstream_connector": "J2",
+      "upstream_pin": 3,
+      "notes": "Factory servo plug direct insertion; pin1 GND / pin2 rated drive V+ / pin3 3.3V PWM. Actual factory plug fit remains an acceptance check; 2.54mm reference JR envelope."
+    },
+    {
+      "ref": "J104",
+      "value": "FR_COXA",
+      "mpn": "TSW-103-07-G-S",
+      "manufacturer": "Samtec",
+      "symbol": "Connector_Generic:Conn_01x03",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "pins": {
+        "1": "GND",
+        "2": "VLEG",
+        "3": "PWM_FR_COXA"
+      },
+      "sheet": "servo_outputs",
+      "assembly": "hand",
+      "alias": "FR_C",
+      "joint": "FR_COXA",
+      "upstream_connector": "J2",
+      "upstream_pin": 4,
+      "notes": "Factory servo plug direct insertion; pin1 GND / pin2 rated drive V+ / pin3 3.3V PWM. Actual factory plug fit remains an acceptance check; 2.54mm reference JR envelope."
+    },
+    {
+      "ref": "J105",
+      "value": "FR_FEMUR",
+      "mpn": "TSW-103-07-G-S",
+      "manufacturer": "Samtec",
+      "symbol": "Connector_Generic:Conn_01x03",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "pins": {
+        "1": "GND",
+        "2": "VLEG",
+        "3": "PWM_FR_FEMUR"
+      },
+      "sheet": "servo_outputs",
+      "assembly": "hand",
+      "alias": "FR_F",
+      "joint": "FR_FEMUR",
+      "upstream_connector": "J2",
+      "upstream_pin": 5,
+      "notes": "Factory servo plug direct insertion; pin1 GND / pin2 rated drive V+ / pin3 3.3V PWM. Actual factory plug fit remains an acceptance check; 2.54mm reference JR envelope."
+    },
+    {
+      "ref": "J106",
+      "value": "FR_TIBIA",
+      "mpn": "TSW-103-07-G-S",
+      "manufacturer": "Samtec",
+      "symbol": "Connector_Generic:Conn_01x03",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "pins": {
+        "1": "GND",
+        "2": "VLEG",
+        "3": "PWM_FR_TIBIA"
+      },
+      "sheet": "servo_outputs",
+      "assembly": "hand",
+      "alias": "FR_T",
+      "joint": "FR_TIBIA",
+      "upstream_connector": "J2",
+      "upstream_pin": 6,
+      "notes": "Factory servo plug direct insertion; pin1 GND / pin2 rated drive V+ / pin3 3.3V PWM. Actual factory plug fit remains an acceptance check; 2.54mm reference JR envelope."
+    },
+    {
+      "ref": "J107",
+      "value": "EAR_L",
+      "mpn": "TSW-103-07-G-S",
+      "manufacturer": "Samtec",
+      "symbol": "Connector_Generic:Conn_01x03",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "pins": {
+        "1": "GND",
+        "2": "VAUX",
+        "3": "PWM_EAR_L"
+      },
+      "sheet": "servo_outputs",
+      "assembly": "hand",
+      "alias": "EAR_L",
+      "joint": "EAR_L",
+      "upstream_connector": "J3",
+      "upstream_pin": 1,
+      "notes": "Factory servo plug direct insertion; pin1 GND / pin2 rated drive V+ / pin3 3.3V PWM. Actual factory plug fit remains an acceptance check; 2.54mm reference JR envelope."
+    },
+    {
+      "ref": "J108",
+      "value": "EAR_R",
+      "mpn": "TSW-103-07-G-S",
+      "manufacturer": "Samtec",
+      "symbol": "Connector_Generic:Conn_01x03",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "pins": {
+        "1": "GND",
+        "2": "VAUX",
+        "3": "PWM_EAR_R"
+      },
+      "sheet": "servo_outputs",
+      "assembly": "hand",
+      "alias": "EAR_R",
+      "joint": "EAR_R",
+      "upstream_connector": "J3",
+      "upstream_pin": 2,
+      "notes": "Factory servo plug direct insertion; pin1 GND / pin2 rated drive V+ / pin3 3.3V PWM. Actual factory plug fit remains an acceptance check; 2.54mm reference JR envelope."
+    },
+    {
+      "ref": "J109",
+      "value": "HEAD",
+      "mpn": "TSW-103-07-G-S",
+      "manufacturer": "Samtec",
+      "symbol": "Connector_Generic:Conn_01x03",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "pins": {
+        "1": "GND",
+        "2": "VAUX",
+        "3": "PWM_HEAD"
+      },
+      "sheet": "servo_outputs",
+      "assembly": "hand",
+      "alias": "HEAD",
+      "joint": "HEAD",
+      "upstream_connector": "J3",
+      "upstream_pin": 3,
+      "notes": "Factory servo plug direct insertion; pin1 GND / pin2 rated drive V+ / pin3 3.3V PWM. Actual factory plug fit remains an acceptance check; 2.54mm reference JR envelope."
+    },
+    {
+      "ref": "J110",
+      "value": "NECK",
+      "mpn": "TSW-103-07-G-S",
+      "manufacturer": "Samtec",
+      "symbol": "Connector_Generic:Conn_01x03",
+      "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical",
+      "pins": {
+        "1": "GND",
+        "2": "VAUX",
+        "3": "PWM_NECK"
+      },
+      "sheet": "servo_outputs",
+      "assembly": "hand",
+      "alias": "NECK",
+      "joint": "NECK",
+      "upstream_connector": "J3",
+      "upstream_pin": 4,
+      "notes": "Factory servo plug direct insertion; pin1 GND / pin2 rated drive V+ / pin3 3.3V PWM. Actual factory plug fit remains an acceptance check; 2.54mm reference JR envelope."
+    },
+    {
+      "ref": "J2",
+      "value": "J2 PWM LINK",
+      "mpn": "SM06B-GHS-TB(LF)(SN)",
+      "manufacturer": "JST",
+      "symbol": "Connector_Generic:Conn_01x06",
+      "footprint": "Connector_JST:JST_GH_SM06B-GHS-TB_1x06-1MP_P1.25mm_Horizontal",
+      "pins": {
+        "1": "PWM_FL_COXA",
+        "2": "PWM_FL_FEMUR",
+        "3": "PWM_FL_TIBIA",
+        "4": "PWM_FR_COXA",
+        "5": "PWM_FR_FEMUR",
+        "6": "PWM_FR_TIBIA"
+      },
+      "sheet": "signal_inputs",
+      "assembly": "top_smt",
+      "notes": "Purchased fully assembled straight-through 1:1 female-female GH-compatible cable; PWM only, no power or ground. Shared return is provided by external power grounding.",
+      "lcsc": "C133065",
+      "supplier_url": "https://www.lcsc.com/product-detail/C133065.html"
+    },
+    {
+      "ref": "J3",
+      "value": "J3 PWM LINK",
+      "mpn": "SM04B-GHS-TB(LF)(SN)",
+      "manufacturer": "JST",
+      "symbol": "Connector_Generic:Conn_01x04",
+      "footprint": "Connector_JST:JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal",
+      "pins": {
+        "1": "PWM_EAR_L",
+        "2": "PWM_EAR_R",
+        "3": "PWM_HEAD",
+        "4": "PWM_NECK"
+      },
+      "sheet": "signal_inputs",
+      "assembly": "top_smt",
+      "notes": "Purchased fully assembled straight-through 1:1 female-female GH-compatible cable; PWM only, no power or ground. Shared return is provided by external power grounding.",
+      "lcsc": "C189895",
+      "supplier_url": "https://www.lcsc.com/product-detail/C189895.html"
+    },
+    {
+      "ref": "J90",
+      "value": "VLEG IN",
+      "mpn": "1711725",
+      "manufacturer": "Phoenix Contact",
+      "symbol": "Connector_Generic:Conn_01x02",
+      "footprint": "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal",
+      "pins": {
+        "1": "VLEG",
+        "2": "GND"
+      },
+      "sheet": "power_inputs",
+      "assembly": "hand",
+      "notes": "MKDS 3/2-5.08;24A component rating does not establish board continuous-current rating. Height18mm. Pin1+ / pin2GND. External protected and regulated supply."
+    },
+    {
+      "ref": "J91",
+      "value": "VAUX IN",
+      "mpn": "1711725",
+      "manufacturer": "Phoenix Contact",
+      "symbol": "Connector_Generic:Conn_01x02",
+      "footprint": "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal",
+      "pins": {
+        "1": "VAUX",
+        "2": "GND"
+      },
+      "sheet": "power_inputs",
+      "assembly": "hand",
+      "notes": "MKDS 3/2-5.08;24A component rating does not establish board continuous-current rating. Height18mm. Pin1+ / pin2GND. External protected and regulated supply."
+    },
+    {
+      "ref": "C1",
+      "value": "220uF 16V polymer",
+      "mpn": "16SVPK220M",
+      "manufacturer": "Panasonic",
+      "symbol": "Device:C_Polarized",
+      "footprint": "ServoDistribution:CP_Panasonic_OSCON_C6_6.3x5.9",
+      "pins": {
+        "1": "VLEG",
+        "2": "GND"
+      },
+      "sheet": "power_inputs",
+      "assembly": "top_smt",
+      "notes": "D6.3xH5.9mm C6;22mOhm@100kHz; two parallel per rail, no transient hold-up claim.",
+      "lcsc": "C542293",
+      "supplier_url": "https://www.lcsc.com/product-detail/C542293.html"
+    },
+    {
+      "ref": "C2",
+      "value": "220uF 16V polymer",
+      "mpn": "16SVPK220M",
+      "manufacturer": "Panasonic",
+      "symbol": "Device:C_Polarized",
+      "footprint": "ServoDistribution:CP_Panasonic_OSCON_C6_6.3x5.9",
+      "pins": {
+        "1": "VLEG",
+        "2": "GND"
+      },
+      "sheet": "power_inputs",
+      "assembly": "top_smt",
+      "notes": "D6.3xH5.9mm C6;22mOhm@100kHz; two parallel per rail, no transient hold-up claim.",
+      "lcsc": "C542293",
+      "supplier_url": "https://www.lcsc.com/product-detail/C542293.html"
+    },
+    {
+      "ref": "C3",
+      "value": "220uF 16V polymer",
+      "mpn": "16SVPK220M",
+      "manufacturer": "Panasonic",
+      "symbol": "Device:C_Polarized",
+      "footprint": "ServoDistribution:CP_Panasonic_OSCON_C6_6.3x5.9",
+      "pins": {
+        "1": "VAUX",
+        "2": "GND"
+      },
+      "sheet": "power_inputs",
+      "assembly": "top_smt",
+      "notes": "D6.3xH5.9mm C6;22mOhm@100kHz; two parallel per rail, no transient hold-up claim.",
+      "lcsc": "C542293",
+      "supplier_url": "https://www.lcsc.com/product-detail/C542293.html"
+    },
+    {
+      "ref": "C4",
+      "value": "220uF 16V polymer",
+      "mpn": "16SVPK220M",
+      "manufacturer": "Panasonic",
+      "symbol": "Device:C_Polarized",
+      "footprint": "ServoDistribution:CP_Panasonic_OSCON_C6_6.3x5.9",
+      "pins": {
+        "1": "VAUX",
+        "2": "GND"
+      },
+      "sheet": "power_inputs",
+      "assembly": "top_smt",
+      "notes": "D6.3xH5.9mm C6;22mOhm@100kHz; two parallel per rail, no transient hold-up claim.",
+      "lcsc": "C542293",
+      "supplier_url": "https://www.lcsc.com/product-detail/C542293.html"
+    },
+    {
+      "ref": "C5",
+      "value": "100nF 25V X7R",
+      "mpn": "CL10B104KA8NNNC",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "symbol": "Device:C",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "pins": {
+        "1": "VLEG",
+        "2": "GND"
+      },
+      "sheet": "power_inputs",
+      "assembly": "top_smt",
+      "notes": "HF bypass; 0603 100nF25V X7R\u00b110%.",
+      "lcsc": "C1590",
+      "supplier_url": "https://www.lcsc.com/product-detail/C1590.html"
+    },
+    {
+      "ref": "C6",
+      "value": "100nF 25V X7R",
+      "mpn": "CL10B104KA8NNNC",
+      "manufacturer": "Samsung Electro-Mechanics",
+      "symbol": "Device:C",
+      "footprint": "Capacitor_SMD:C_0603_1608Metric",
+      "pins": {
+        "1": "VAUX",
+        "2": "GND"
+      },
+      "sheet": "power_inputs",
+      "assembly": "top_smt",
+      "notes": "HF bypass; 0603 100nF25V X7R\u00b110%.",
+      "lcsc": "C1590",
+      "supplier_url": "https://www.lcsc.com/product-detail/C1590.html"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Rev B PINOUT",
+      "url": "https://github.com/GUNOBAE/quadruped_robot_bgh/blob/ab331a8a52abd1797f6f2230fcfacbaac0573a9f/hardware/robot_hat/rev_b/docs/PINOUT.md"
+    },
+    {
+      "title": "Panasonic16SVPK220M",
+      "url": "https://industrial.panasonic.com/ww/products/pt/os-con/models/16SVPK220M"
+    },
+    {
+      "title": "JR reference housing",
+      "url": "https://www.pololu.com/product/1924/pictures"
+    },
+    {
+      "title": "Panasonic C6 land pattern",
+      "url": "https://industrial.panasonic.com/cdbs/www-data/pdf/AAB8000/AAB8000COL10.pdf"
+    },
+    {
+      "title": "Samsung MLCC",
+      "url": "https://product.samsungsem.com/mlcc/CL10B104KA8NNN.do"
+    }
+  ]
+}

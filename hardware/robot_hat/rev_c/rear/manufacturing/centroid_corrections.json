@@ -1,0 +1,58 @@
+[
+  {
+    "ref": "C1",
+    "local_x_mm": 0,
+    "local_y_mm": 0.0,
+    "reason": "Footprint origin at component body centre",
+    "mpn": "16SVPK220M",
+    "footprint": "ServoDistribution:CP_Panasonic_OSCON_C6_6.3x5.9"
+  },
+  {
+    "ref": "C2",
+    "local_x_mm": 0,
+    "local_y_mm": 0.0,
+    "reason": "Footprint origin at component body centre",
+    "mpn": "16SVPK220M",
+    "footprint": "ServoDistribution:CP_Panasonic_OSCON_C6_6.3x5.9"
+  },
+  {
+    "ref": "C3",
+    "local_x_mm": 0,
+    "local_y_mm": 0.0,
+    "reason": "Footprint origin at component body centre",
+    "mpn": "16SVPK220M",
+    "footprint": "ServoDistribution:CP_Panasonic_OSCON_C6_6.3x5.9"
+  },
+  {
+    "ref": "C4",
+    "local_x_mm": 0,
+    "local_y_mm": 0.0,
+    "reason": "Footprint origin at component body centre",
+    "mpn": "16SVPK220M",
+    "footprint": "ServoDistribution:CP_Panasonic_OSCON_C6_6.3x5.9"
+  },
+  {
+    "ref": "C5",
+    "local_x_mm": 0,
+    "local_y_mm": 0.0,
+    "reason": "Footprint origin at component body centre",
+    "mpn": "CL10B104KA8NNNC",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric"
+  },
+  {
+    "ref": "C6",
+    "local_x_mm": 0,
+    "local_y_mm": 0.0,
+    "reason": "Footprint origin at component body centre",
+    "mpn": "CL10B104KA8NNNC",
+    "footprint": "Capacitor_SMD:C_0603_1608Metric"
+  },
+  {
+    "ref": "J4",
+    "local_x_mm": 0,
+    "local_y_mm": 0.425,
+    "reason": "GH housing centre, Y=(-1.60+2.45)/2",
+    "mpn": "SM07B-GHS-TB(LF)(SN)",
+    "footprint": "Connector_JST:JST_GH_SM07B-GHS-TB_1x07-1MP_P1.25mm_Horizontal"
+  }
+]

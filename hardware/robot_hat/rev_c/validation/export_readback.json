@@ -1,0 +1,180 @@
+{
+  "status": "pass",
+  "boards": {
+    "front": {
+      "top_copper_electrical_pad_flashes_matched": 56,
+      "plated_holes_matched": 77,
+      "nonplated_holes_matched": 6,
+      "bom_cpl_designators_matched": 8,
+      "cpl_body_centres_matched": {
+        "C1": {
+          "fabrication_body_centre_mm": [
+            14.0,
+            20.0
+          ],
+          "cpl_mm": [
+            14.0,
+            20.0
+          ]
+        },
+        "C2": {
+          "fabrication_body_centre_mm": [
+            26.0,
+            20.0
+          ],
+          "cpl_mm": [
+            26.0,
+            20.0
+          ]
+        },
+        "C3": {
+          "fabrication_body_centre_mm": [
+            42.0,
+            20.0
+          ],
+          "cpl_mm": [
+            42.0,
+            20.0
+          ]
+        },
+        "C4": {
+          "fabrication_body_centre_mm": [
+            54.0,
+            20.0
+          ],
+          "cpl_mm": [
+            54.0,
+            20.0
+          ]
+        },
+        "C5": {
+          "fabrication_body_centre_mm": [
+            26.0,
+            27.5
+          ],
+          "cpl_mm": [
+            26.0,
+            27.5
+          ]
+        },
+        "C6": {
+          "fabrication_body_centre_mm": [
+            42.0,
+            27.5
+          ],
+          "cpl_mm": [
+            42.0,
+            27.5
+          ]
+        },
+        "J2": {
+          "fabrication_body_centre_mm": [
+            26.0,
+            36.575
+          ],
+          "cpl_mm": [
+            26.0,
+            36.575
+          ]
+        },
+        "J3": {
+          "fabrication_body_centre_mm": [
+            39.5,
+            36.575
+          ],
+          "cpl_mm": [
+            39.5,
+            36.575
+          ]
+        }
+      },
+      "export_manifest_hashes_match": true,
+      "native_pcb_sha256": "cc47eb65c86021eb4bcd320324611ef94db54ee8c023b302c10bea842c0e87c8"
+    },
+    "rear": {
+      "top_copper_electrical_pad_flashes_matched": 44,
+      "plated_holes_matched": 62,
+      "nonplated_holes_matched": 6,
+      "bom_cpl_designators_matched": 7,
+      "cpl_body_centres_matched": {
+        "C1": {
+          "fabrication_body_centre_mm": [
+            16.0,
+            22.8
+          ],
+          "cpl_mm": [
+            16.0,
+            22.8
+          ]
+        },
+        "C2": {
+          "fabrication_body_centre_mm": [
+            27.0,
+            22.8
+          ],
+          "cpl_mm": [
+            27.0,
+            22.8
+          ]
+        },
+        "C3": {
+          "fabrication_body_centre_mm": [
+            42.0,
+            22.8
+          ],
+          "cpl_mm": [
+            42.0,
+            22.8
+          ]
+        },
+        "C4": {
+          "fabrication_body_centre_mm": [
+            42.0,
+            14.8
+          ],
+          "cpl_mm": [
+            42.0,
+            14.8
+          ]
+        },
+        "C5": {
+          "fabrication_body_centre_mm": [
+            22.0,
+            16.0
+          ],
+          "cpl_mm": [
+            22.0,
+            16.0
+          ]
+        },
+        "C6": {
+          "fabrication_body_centre_mm": [
+            46.5,
+            27.200000000000003
+          ],
+          "cpl_mm": [
+            46.5,
+            27.2
+          ]
+        },
+        "J4": {
+          "fabrication_body_centre_mm": [
+            25.0,
+            36.575
+          ],
+          "cpl_mm": [
+            25.0,
+            36.575
+          ]
+        }
+      },
+      "export_manifest_hashes_match": true,
+      "native_pcb_sha256": "6d045be4f9fcbb37df0bd62a0e0fb50d6ba41e9e8d6d8467b4ee5a6639f574e4"
+    }
+  },
+  "limits": [
+    "Not a general Gerber geometry/DFM parser.",
+    "Checks exported electrical pad coordinates/nets, every round drill, SMT designators/body centres and file hashes.",
+    "Supplier stackup, panelization, stock and assembly-preview approval remain open."
+  ]
+}

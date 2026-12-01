@@ -1,0 +1,4 @@
+(sym_lib_table
+  (lib (name "Connector_Generic") (type "KiCad") (uri "${KICAD9_SYMBOL_DIR}/Connector_Generic.kicad_sym") (options "") (descr "KiCad standard connectors"))
+  (lib (name "Device") (type "KiCad") (uri "${KICAD9_SYMBOL_DIR}/Device.kicad_sym") (options "") (descr "KiCad standard passives"))
+)

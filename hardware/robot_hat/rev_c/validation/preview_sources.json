@@ -1,0 +1,7 @@
+{
+  "native_pcb_sha256": {
+    "front": "cc47eb65c86021eb4bcd320324611ef94db54ee8c023b302c10bea842c0e87c8",
+    "rear": "6d045be4f9fcbb37df0bd62a0e0fb50d6ba41e9e8d6d8467b4ee5a6639f574e4"
+  },
+  "source": "KiCad native layer export; same scale for both boards"
+}

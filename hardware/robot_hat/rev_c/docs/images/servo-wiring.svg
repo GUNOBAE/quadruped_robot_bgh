@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#f4f7fb"/><g font-family="Noto Sans CJK KR,DejaVu Sans,sans-serif">
+<text x="48" y="58" font-size="20" fill="#52667c" font-weight="600" text-anchor="start">REV C / SERVO DISTRIBUTION</text>
+<text x="48" y="108" font-size="36" fill="#152435" font-weight="700" text-anchor="start">One servo connects with its complete factory plug.</text>
+<text x="48" y="145" font-size="21" fill="#52667c" font-weight="400" text-anchor="start">Example: FL_COXA. Electrical connection diagram; not to scale.</text>
+<rect x="48" y="202" width="342" height="205" rx="16" fill="#ffffff" stroke="#cbd5df" stroke-width="2"/>
+<text x="70" y="242" font-size="25" fill="#152435" font-weight="700" text-anchor="start">MAIN CONTROLLER / Rev B</text>
+<text x="70" y="279" font-size="22" fill="#152435" font-weight="400" text-anchor="start">PCA9685 U11 · CH0</text>
+<text x="70" y="314" font-size="22" fill="#7654c4" font-weight="600" text-anchor="start">100 Ω → J2 pin 1</text>
+<text x="70" y="365" font-size="19" fill="#52667c" font-weight="400" text-anchor="start">Existing circuit is unchanged.</text>
+<rect x="484" y="202" width="526" height="478" rx="16" fill="#eaf5ef" stroke="#6cab87" stroke-width="2"/>
+<text x="506" y="240" font-size="25" fill="#185f3b" font-weight="700" text-anchor="start">FRONT DISTRIBUTOR</text>
+<text x="506" y="274" font-size="20" fill="#185f3b" font-weight="400" text-anchor="start">J2.1 → J101.3 / FL_COXA</text>
+<path d="M 390,310 H 854" fill="none" stroke="#7654c4" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="407" y="296" font-size="17" fill="#7654c4" font-weight="600" text-anchor="start">6P GH</text>
+<text x="522" y="342" font-size="21" fill="#7654c4" font-weight="600" text-anchor="start">3.3 V PWM signal</text>
+<text x="400" y="382" font-size="18" fill="#52667c" font-weight="400" text-anchor="start">Ready-made 1:1 cable</text>
+<rect x="48" y="490" width="342" height="197" rx="16" fill="#fff4e6" stroke="#d7aa6b" stroke-width="2"/>
+<text x="70" y="530" font-size="24" fill="#85531c" font-weight="700" text-anchor="start">EXTERNAL LEG BUCK</text>
+<text x="70" y="565" font-size="19" fill="#152435" font-weight="400" text-anchor="start">Vout = servo-rated voltage</text>
+<text x="70" y="598" font-size="22" fill="#d24a42" font-weight="700" text-anchor="start">OUT +</text>
+<text x="70" y="654" font-size="22" fill="#343c49" font-weight="700" text-anchor="start">OUT − / GND</text>
+<path d="M 268,590 H 598 V 400 H 854" fill="none" stroke="#d24a42" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 282,650 H 716 V 490 H 854" fill="none" stroke="#343c49" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="608" y="428" font-size="21" fill="#d24a42" font-weight="700" text-anchor="start">VLEG</text>
+<text x="735" y="543" font-size="21" fill="#343c49" font-weight="700" text-anchor="start">GND</text>
+<text x="506" y="622" font-size="21" fill="#185f3b" font-weight="400" text-anchor="start">J90: local drive-power input</text>
+<text x="1084" y="698" font-size="18" fill="#185f3b" font-weight="400" text-anchor="start">HEAD V+: separate J91 input (not shown).</text>
+<rect x="828" y="286" width="112" height="231" rx="8" fill="#243649" stroke="#243649" stroke-width="2"/>
+<circle cx="854" cy="310" r="8" fill="#f4d675"/>
+<text x="879" y="317" font-size="21" fill="#ffffff" font-weight="700" text-anchor="start">3</text>
+<path d="M 941,310 H 1120" fill="none" stroke="#e79a35" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="965" y="295" font-size="20" fill="#e79a35" font-weight="700" text-anchor="start">PWM</text>
+<circle cx="854" cy="400" r="8" fill="#f4d675"/>
+<text x="879" y="407" font-size="21" fill="#ffffff" font-weight="700" text-anchor="start">2</text>
+<path d="M 941,400 H 1120" fill="none" stroke="#df554d" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="965" y="385" font-size="20" fill="#df554d" font-weight="700" text-anchor="start">V+</text>
+<rect x="846" y="482" width="16" height="16" fill="#f4d675"/>
+<text x="879" y="497" font-size="21" fill="#ffffff" font-weight="700" text-anchor="start">1</text>
+<path d="M 941,490 H 1120" fill="none" stroke="#8b6246" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="965" y="475" font-size="20" fill="#8b6246" font-weight="700" text-anchor="start">GND</text>
+<text x="818" y="566" font-size="23" fill="#185f3b" font-weight="700" text-anchor="start">J101 · FL_C</text>
+<text x="816" y="594" font-size="17" fill="#185f3b" font-weight="400" text-anchor="start">GND at outer edge</text>
+<rect x="1120" y="286" width="156" height="231" rx="9" fill="#303743" stroke="#303743" stroke-width="2"/>
+<rect x="1134" y="300" width="20" height="20" rx="2" fill="#111820" stroke="#d8dde4"/>
+<text x="1171" y="317" font-size="21" fill="#ffffff" font-weight="700" text-anchor="start">3</text>
+<path d="M 1276,310 H 1370" fill="none" stroke="#e79a35" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1134" y="390" width="20" height="20" rx="2" fill="#111820" stroke="#d8dde4"/>
+<text x="1171" y="407" font-size="21" fill="#ffffff" font-weight="700" text-anchor="start">2</text>
+<path d="M 1276,400 H 1370" fill="none" stroke="#df554d" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1134" y="480" width="20" height="20" rx="2" fill="#111820" stroke="#d8dde4"/>
+<text x="1171" y="497" font-size="21" fill="#ffffff" font-weight="700" text-anchor="start">1</text>
+<path d="M 1276,490 H 1370" fill="none" stroke="#8b6246" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1084" y="229" font-size="23" fill="#152435" font-weight="700" text-anchor="start">ORIGINAL 3-PIN PLUG</text>
+<text x="1084" y="262" font-size="20" fill="#52667c" font-weight="400" text-anchor="start">Keep all three contacts.</text>
+<rect x="1370" y="273" width="180" height="260" rx="12" fill="#455363" stroke="#455363" stroke-width="2"/>
+<rect x="1408" y="248" width="105" height="48" rx="7" fill="#d1d8df" stroke="#d1d8df" stroke-width="2"/>
+<text x="1460" y="578" font-size="22" fill="#152435" font-weight="700" text-anchor="middle">SPT5435LV</text>
+<text x="1460" y="608" font-size="21" fill="#52667c" font-weight="400" text-anchor="middle">leg servo</text>
+<text x="1084" y="650" font-size="18" fill="#52667c" font-weight="400" text-anchor="start">Brown / red / orange: verify the actual lead.</text>
+<path d="M 180,407 V 446 H 24 V 714 H 282 V 650" fill="none" stroke="#596775" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7"/>
+<circle cx="282" cy="650" r="6" fill="#343c49"/>
+<text x="48" y="766" font-size="21" fill="#334a60" font-weight="400" text-anchor="start">Common GND already exists in the external power harness. The GH cable carries PWM only.</text>
+<rect x="48" y="800" width="1502" height="68" rx="10" fill="#e6edf5" stroke="#cbd5df" stroke-width="2"/>
+<text x="70" y="828" font-size="21" fill="#152435" font-weight="600" text-anchor="start">Drive V+ ≠ 3.3 V PWM. Motor current returns to the local buck, not through the Pi header.</text>
+<text x="70" y="853" font-size="18" fill="#52667c" font-weight="400" text-anchor="start">Bare headers are not keyed. Confirm GND / V+ / PWM; restore previously removed contacts before use.</text>
+</g></svg>

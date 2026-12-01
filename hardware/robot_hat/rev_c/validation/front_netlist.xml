@@ -1,0 +1,717 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source>/workspace/scratch/803f17b23847/quadruped_robot_bgh/hardware/robot_hat/rev_c/front/kicad/servo_front_rev_c.kicad_sch</source>
+    <date>2026-12-01T12:31:14+0900</date>
+    <tool>Eeschema 9.0.2+dfsg-1</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>Servo distribution - front</title>
+        <company>Quadruped Robot Dog</company>
+        <rev>C.0</rev>
+        <date>2026-12-01</date>
+        <source>servo_front_rev_c.kicad_sch</source>
+        <comment number="1" value="PROTOTYPE - see ../../validation/VALIDATION.md"/>
+        <comment number="2" value=""/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>220uF 16V polymer</value>
+      <footprint>ServoDistribution:CP_Panasonic_OSCON_C6_6.3x5.9</footprint>
+      <fields>
+        <field name="MPN">16SVPK220M</field>
+        <field name="Manufacturer">Panasonic</field>
+        <field name="LCSC">C542293</field>
+        <field name="Assembly">top_smt</field>
+        <field name="Footprint">ServoDistribution:CP_Panasonic_OSCON_C6_6.3x5.9</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="MPN" value="16SVPK220M"/>
+      <property name="Manufacturer" value="Panasonic"/>
+      <property name="LCSC" value="C542293"/>
+      <property name="Assembly" value="top_smt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="servo_front_rev_c.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>fecd16ea-6ca9-5db1-b305-da4c766b51bf</tstamps>
+    </comp>
+    <comp ref="C2">
+      <value>220uF 16V polymer</value>
+      <footprint>ServoDistribution:CP_Panasonic_OSCON_C6_6.3x5.9</footprint>
+      <fields>
+        <field name="MPN">16SVPK220M</field>
+        <field name="Manufacturer">Panasonic</field>
+        <field name="LCSC">C542293</field>
+        <field name="Assembly">top_smt</field>
+        <field name="Footprint">ServoDistribution:CP_Panasonic_OSCON_C6_6.3x5.9</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="MPN" value="16SVPK220M"/>
+      <property name="Manufacturer" value="Panasonic"/>
+      <property name="LCSC" value="C542293"/>
+      <property name="Assembly" value="top_smt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="servo_front_rev_c.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>bc0635e6-cbf9-55ee-a1cc-1937bc0b3ac6</tstamps>
+    </comp>
+    <comp ref="C3">
+      <value>220uF 16V polymer</value>
+      <footprint>ServoDistribution:CP_Panasonic_OSCON_C6_6.3x5.9</footprint>
+      <fields>
+        <field name="MPN">16SVPK220M</field>
+        <field name="Manufacturer">Panasonic</field>
+        <field name="LCSC">C542293</field>
+        <field name="Assembly">top_smt</field>
+        <field name="Footprint">ServoDistribution:CP_Panasonic_OSCON_C6_6.3x5.9</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="MPN" value="16SVPK220M"/>
+      <property name="Manufacturer" value="Panasonic"/>
+      <property name="LCSC" value="C542293"/>
+      <property name="Assembly" value="top_smt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="servo_front_rev_c.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>68c4f1fd-0b27-51b9-be81-7f4b2b5f8eb5</tstamps>
+    </comp>
+    <comp ref="C4">
+      <value>220uF 16V polymer</value>
+      <footprint>ServoDistribution:CP_Panasonic_OSCON_C6_6.3x5.9</footprint>
+      <fields>
+        <field name="MPN">16SVPK220M</field>
+        <field name="Manufacturer">Panasonic</field>
+        <field name="LCSC">C542293</field>
+        <field name="Assembly">top_smt</field>
+        <field name="Footprint">ServoDistribution:CP_Panasonic_OSCON_C6_6.3x5.9</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="MPN" value="16SVPK220M"/>
+      <property name="Manufacturer" value="Panasonic"/>
+      <property name="LCSC" value="C542293"/>
+      <property name="Assembly" value="top_smt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="servo_front_rev_c.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>9b977203-af84-5f26-8f10-2d9d22e3c931</tstamps>
+    </comp>
+    <comp ref="C5">
+      <value>100nF 25V X7R</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">CL10B104KA8NNNC</field>
+        <field name="Manufacturer">Samsung Electro-Mechanics</field>
+        <field name="LCSC">C1590</field>
+        <field name="Assembly">top_smt</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL10B104KA8NNNC"/>
+      <property name="Manufacturer" value="Samsung Electro-Mechanics"/>
+      <property name="LCSC" value="C1590"/>
+      <property name="Assembly" value="top_smt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="servo_front_rev_c.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1875442c-e130-58f9-b2d5-10099bd64051</tstamps>
+    </comp>
+    <comp ref="C6">
+      <value>100nF 25V X7R</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <fields>
+        <field name="MPN">CL10B104KA8NNNC</field>
+        <field name="Manufacturer">Samsung Electro-Mechanics</field>
+        <field name="LCSC">C1590</field>
+        <field name="Assembly">top_smt</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="MPN" value="CL10B104KA8NNNC"/>
+      <property name="Manufacturer" value="Samsung Electro-Mechanics"/>
+      <property name="LCSC" value="C1590"/>
+      <property name="Assembly" value="top_smt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="servo_front_rev_c.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5a258043-28e3-5adf-98ec-0f077e625013</tstamps>
+    </comp>
+    <comp ref="J2">
+      <value>J2 PWM LINK</value>
+      <footprint>Connector_JST:JST_GH_SM06B-GHS-TB_1x06-1MP_P1.25mm_Horizontal</footprint>
+      <fields>
+        <field name="MPN">SM06B-GHS-TB(LF)(SN)</field>
+        <field name="Manufacturer">JST</field>
+        <field name="LCSC">C133065</field>
+        <field name="Assembly">top_smt</field>
+        <field name="Footprint">Connector_JST:JST_GH_SM06B-GHS-TB_1x06-1MP_P1.25mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x06" description="Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="SM06B-GHS-TB(LF)(SN)"/>
+      <property name="Manufacturer" value="JST"/>
+      <property name="LCSC" value="C133065"/>
+      <property name="Assembly" value="top_smt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="servo_front_rev_c.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>61ec9566-7efc-5b99-a7a3-353efb006256</tstamps>
+    </comp>
+    <comp ref="J3">
+      <value>J3 PWM LINK</value>
+      <footprint>Connector_JST:JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal</footprint>
+      <fields>
+        <field name="MPN">SM04B-GHS-TB(LF)(SN)</field>
+        <field name="Manufacturer">JST</field>
+        <field name="LCSC">C189895</field>
+        <field name="Assembly">top_smt</field>
+        <field name="Footprint">Connector_JST:JST_GH_SM04B-GHS-TB_1x04-1MP_P1.25mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x04" description="Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="SM04B-GHS-TB(LF)(SN)"/>
+      <property name="Manufacturer" value="JST"/>
+      <property name="LCSC" value="C189895"/>
+      <property name="Assembly" value="top_smt"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="servo_front_rev_c.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>1401940f-6afb-5cd9-b635-1145dc601678</tstamps>
+    </comp>
+    <comp ref="J90">
+      <value>VLEG IN</value>
+      <footprint>TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal</footprint>
+      <fields>
+        <field name="MPN">1711725</field>
+        <field name="Manufacturer">Phoenix Contact</field>
+        <field name="LCSC"/>
+        <field name="Assembly">hand</field>
+        <field name="Footprint">TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="1711725"/>
+      <property name="Manufacturer" value="Phoenix Contact"/>
+      <property name="LCSC" value=""/>
+      <property name="Assembly" value="hand"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="servo_front_rev_c.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>220442a1-84e0-5fd6-903b-c054fd1916d2</tstamps>
+    </comp>
+    <comp ref="J91">
+      <value>VAUX IN</value>
+      <footprint>TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal</footprint>
+      <fields>
+        <field name="MPN">1711725</field>
+        <field name="Manufacturer">Phoenix Contact</field>
+        <field name="LCSC"/>
+        <field name="Assembly">hand</field>
+        <field name="Footprint">TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="1711725"/>
+      <property name="Manufacturer" value="Phoenix Contact"/>
+      <property name="LCSC" value=""/>
+      <property name="Assembly" value="hand"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="servo_front_rev_c.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>00185b30-5504-5f55-a370-e6279344d4a5</tstamps>
+    </comp>
+    <comp ref="J101">
+      <value>FL_COXA</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="MPN">TSW-103-07-G-S</field>
+        <field name="Manufacturer">Samtec</field>
+        <field name="LCSC"/>
+        <field name="Assembly">hand</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x03" description="Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="TSW-103-07-G-S"/>
+      <property name="Manufacturer" value="Samtec"/>
+      <property name="LCSC" value=""/>
+      <property name="Assembly" value="hand"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="servo_front_rev_c.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>5190dfc1-0b61-5678-8484-393ac675a36c</tstamps>
+    </comp>
+    <comp ref="J102">
+      <value>FL_FEMUR</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="MPN">TSW-103-07-G-S</field>
+        <field name="Manufacturer">Samtec</field>
+        <field name="LCSC"/>
+        <field name="Assembly">hand</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x03" description="Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="TSW-103-07-G-S"/>
+      <property name="Manufacturer" value="Samtec"/>
+      <property name="LCSC" value=""/>
+      <property name="Assembly" value="hand"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="servo_front_rev_c.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>d4d7b7d1-ccc5-5e25-be05-e3bc0231667d</tstamps>
+    </comp>
+    <comp ref="J103">
+      <value>FL_TIBIA</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="MPN">TSW-103-07-G-S</field>
+        <field name="Manufacturer">Samtec</field>
+        <field name="LCSC"/>
+        <field name="Assembly">hand</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x03" description="Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="TSW-103-07-G-S"/>
+      <property name="Manufacturer" value="Samtec"/>
+      <property name="LCSC" value=""/>
+      <property name="Assembly" value="hand"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="servo_front_rev_c.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c6c3892a-c4b1-5aef-af0f-02f8549d9085</tstamps>
+    </comp>
+    <comp ref="J104">
+      <value>FR_COXA</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="MPN">TSW-103-07-G-S</field>
+        <field name="Manufacturer">Samtec</field>
+        <field name="LCSC"/>
+        <field name="Assembly">hand</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x03" description="Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="TSW-103-07-G-S"/>
+      <property name="Manufacturer" value="Samtec"/>
+      <property name="LCSC" value=""/>
+      <property name="Assembly" value="hand"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="servo_front_rev_c.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>3160b068-a83a-57fe-ac6b-65ceec3b6dde</tstamps>
+    </comp>
+    <comp ref="J105">
+      <value>FR_FEMUR</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="MPN">TSW-103-07-G-S</field>
+        <field name="Manufacturer">Samtec</field>
+        <field name="LCSC"/>
+        <field name="Assembly">hand</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x03" description="Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="TSW-103-07-G-S"/>
+      <property name="Manufacturer" value="Samtec"/>
+      <property name="LCSC" value=""/>
+      <property name="Assembly" value="hand"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="servo_front_rev_c.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>c0b1f5ea-27f0-5485-b748-f49c0404599f</tstamps>
+    </comp>
+    <comp ref="J106">
+      <value>FR_TIBIA</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="MPN">TSW-103-07-G-S</field>
+        <field name="Manufacturer">Samtec</field>
+        <field name="LCSC"/>
+        <field name="Assembly">hand</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x03" description="Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="TSW-103-07-G-S"/>
+      <property name="Manufacturer" value="Samtec"/>
+      <property name="LCSC" value=""/>
+      <property name="Assembly" value="hand"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="servo_front_rev_c.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4d4452d1-7fa3-5e11-baa4-8fd6ba3fda2d</tstamps>
+    </comp>
+    <comp ref="J107">
+      <value>EAR_L</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="MPN">TSW-103-07-G-S</field>
+        <field name="Manufacturer">Samtec</field>
+        <field name="LCSC"/>
+        <field name="Assembly">hand</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x03" description="Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="TSW-103-07-G-S"/>
+      <property name="Manufacturer" value="Samtec"/>
+      <property name="LCSC" value=""/>
+      <property name="Assembly" value="hand"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="servo_front_rev_c.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>7406b7f7-7d2a-52f2-b38b-50596ec07e91</tstamps>
+    </comp>
+    <comp ref="J108">
+      <value>EAR_R</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="MPN">TSW-103-07-G-S</field>
+        <field name="Manufacturer">Samtec</field>
+        <field name="LCSC"/>
+        <field name="Assembly">hand</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x03" description="Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="TSW-103-07-G-S"/>
+      <property name="Manufacturer" value="Samtec"/>
+      <property name="LCSC" value=""/>
+      <property name="Assembly" value="hand"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="servo_front_rev_c.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>80dd83e4-b079-5ff5-b35d-a5f5c2db2dc8</tstamps>
+    </comp>
+    <comp ref="J109">
+      <value>HEAD</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="MPN">TSW-103-07-G-S</field>
+        <field name="Manufacturer">Samtec</field>
+        <field name="LCSC"/>
+        <field name="Assembly">hand</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x03" description="Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="TSW-103-07-G-S"/>
+      <property name="Manufacturer" value="Samtec"/>
+      <property name="LCSC" value=""/>
+      <property name="Assembly" value="hand"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="servo_front_rev_c.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>6a6b3121-f0cb-5ef2-a4b2-fe54639c2099</tstamps>
+    </comp>
+    <comp ref="J110">
+      <value>NECK</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <fields>
+        <field name="MPN">TSW-103-07-G-S</field>
+        <field name="Manufacturer">Samtec</field>
+        <field name="LCSC"/>
+        <field name="Assembly">hand</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet"/>
+        <field name="Description"/>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x03" description="Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="TSW-103-07-G-S"/>
+      <property name="Manufacturer" value="Samtec"/>
+      <property name="LCSC" value=""/>
+      <property name="Assembly" value="hand"/>
+      <property name="Sheetname" value=""/>
+      <property name="Sheetfile" value="servo_front_rev_c.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/" tstamps="/"/>
+      <tstamps>4739c97a-2076-518e-9e67-c0b31ad9c4f0</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Connector_Generic" part="Conn_01x02">
+      <description>Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x02</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_01x03">
+      <description>Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x03</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_01x04">
+      <description>Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x04</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_01x06">
+      <description>Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x06</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+        <pin num="5" name="Pin_5" type="passive"/>
+        <pin num="6" name="Pin_6" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C">
+      <description>Unpolarized capacitor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C_Polarized">
+      <description>Polarized capacitor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>CP_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C_Polarized</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Polarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Connector_Generic">
+      <uri>/usr/share/kicad/symbols//Connector_Generic.kicad_sym</uri>
+    </library>
+    <library logical="Device">
+      <uri>/usr/share/kicad/symbols//Device.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="GND" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="J101" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J102" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J103" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J104" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J105" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J106" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J107" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J108" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J109" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J110" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J90" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J91" pin="2" pinfunction="Pin_2" pintype="passive"/>
+    </net>
+    <net code="2" name="PWM_EAR_L" class="Default">
+      <node ref="J107" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="Pin_1" pintype="passive"/>
+    </net>
+    <net code="3" name="PWM_EAR_R" class="Default">
+      <node ref="J108" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="J3" pin="2" pinfunction="Pin_2" pintype="passive"/>
+    </net>
+    <net code="4" name="PWM_FL_COXA" class="Default">
+      <node ref="J101" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="Pin_1" pintype="passive"/>
+    </net>
+    <net code="5" name="PWM_FL_FEMUR" class="Default">
+      <node ref="J102" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="Pin_2" pintype="passive"/>
+    </net>
+    <net code="6" name="PWM_FL_TIBIA" class="Default">
+      <node ref="J103" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="J2" pin="3" pinfunction="Pin_3" pintype="passive"/>
+    </net>
+    <net code="7" name="PWM_FR_COXA" class="Default">
+      <node ref="J104" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="J2" pin="4" pinfunction="Pin_4" pintype="passive"/>
+    </net>
+    <net code="8" name="PWM_FR_FEMUR" class="Default">
+      <node ref="J105" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="J2" pin="5" pinfunction="Pin_5" pintype="passive"/>
+    </net>
+    <net code="9" name="PWM_FR_TIBIA" class="Default">
+      <node ref="J106" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="J2" pin="6" pinfunction="Pin_6" pintype="passive"/>
+    </net>
+    <net code="10" name="PWM_HEAD" class="Default">
+      <node ref="J109" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="J3" pin="3" pinfunction="Pin_3" pintype="passive"/>
+    </net>
+    <net code="11" name="PWM_NECK" class="Default">
+      <node ref="J110" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="J3" pin="4" pinfunction="Pin_4" pintype="passive"/>
+    </net>
+    <net code="12" name="VAUX" class="Default">
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="J107" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J108" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J109" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J110" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J91" pin="1" pinfunction="Pin_1" pintype="passive"/>
+    </net>
+    <net code="13" name="VLEG" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="J101" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J102" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J103" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J104" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J105" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J106" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J90" pin="1" pinfunction="Pin_1" pintype="passive"/>
+    </net>
+  </nets>
+</export>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#f4f7fb"/><g font-family="Noto Sans CJK KR,DejaVu Sans,sans-serif">
+<text x="48" y="58" font-size="20" fill="#52667c" font-weight="600" text-anchor="start">REV C / SERVO DISTRIBUTION</text>
+<text x="48" y="108" font-size="36" fill="#152435" font-weight="700" text-anchor="start">서보 하나는 원래의 3핀 플러그 하나로 연결한다.</text>
+<text x="48" y="145" font-size="21" fill="#52667c" font-weight="400" text-anchor="start">예시: FL_COXA. 전기적 연결도이며 실제 축척 도면은 아니다.</text>
+<rect x="48" y="202" width="342" height="205" rx="16" fill="#ffffff" stroke="#cbd5df" stroke-width="2"/>
+<text x="70" y="242" font-size="25" fill="#152435" font-weight="700" text-anchor="start">메인 컨트롤러 / Rev B</text>
+<text x="70" y="279" font-size="22" fill="#152435" font-weight="400" text-anchor="start">PCA9685 U11 · CH0</text>
+<text x="70" y="314" font-size="22" fill="#7654c4" font-weight="600" text-anchor="start">100 Ω → J2 pin 1</text>
+<text x="70" y="365" font-size="19" fill="#52667c" font-weight="400" text-anchor="start">기존 회로와 채널 매핑 유지.</text>
+<rect x="484" y="202" width="526" height="478" rx="16" fill="#eaf5ef" stroke="#6cab87" stroke-width="2"/>
+<text x="506" y="240" font-size="25" fill="#185f3b" font-weight="700" text-anchor="start">앞쪽 분배 PCB</text>
+<text x="506" y="274" font-size="20" fill="#185f3b" font-weight="400" text-anchor="start">J2.1 → J101.3 / FL_COXA</text>
+<path d="M 390,310 H 854" fill="none" stroke="#7654c4" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="407" y="296" font-size="17" fill="#7654c4" font-weight="600" text-anchor="start">6P GH</text>
+<text x="522" y="342" font-size="21" fill="#7654c4" font-weight="600" text-anchor="start">3.3 V PWM 제어 신호</text>
+<text x="400" y="382" font-size="18" fill="#52667c" font-weight="400" text-anchor="start">양끝 완성된 1:1 케이블</text>
+<rect x="48" y="490" width="342" height="197" rx="16" fill="#fff4e6" stroke="#d7aa6b" stroke-width="2"/>
+<text x="70" y="530" font-size="24" fill="#85531c" font-weight="700" text-anchor="start">외부 다리용 벅 컨버터</text>
+<text x="70" y="565" font-size="19" fill="#152435" font-weight="400" text-anchor="start">출력 = 서보 정격에 맞춘 전압</text>
+<text x="70" y="598" font-size="22" fill="#d24a42" font-weight="700" text-anchor="start">OUT +</text>
+<text x="70" y="654" font-size="22" fill="#343c49" font-weight="700" text-anchor="start">OUT − / GND</text>
+<path d="M 268,590 H 598 V 400 H 854" fill="none" stroke="#d24a42" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 282,650 H 716 V 490 H 854" fill="none" stroke="#343c49" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="608" y="428" font-size="21" fill="#d24a42" font-weight="700" text-anchor="start">VLEG</text>
+<text x="735" y="543" font-size="21" fill="#343c49" font-weight="700" text-anchor="start">GND</text>
+<text x="506" y="622" font-size="21" fill="#185f3b" font-weight="400" text-anchor="start">J90: 로컬 구동 전원 입력</text>
+<text x="1084" y="698" font-size="18" fill="#185f3b" font-weight="400" text-anchor="start">HEAD V+: 별도 J91 입력 사용 (그림 밖).</text>
+<rect x="828" y="286" width="112" height="231" rx="8" fill="#243649" stroke="#243649" stroke-width="2"/>
+<circle cx="854" cy="310" r="8" fill="#f4d675"/>
+<text x="879" y="317" font-size="21" fill="#ffffff" font-weight="700" text-anchor="start">3</text>
+<path d="M 941,310 H 1120" fill="none" stroke="#e79a35" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="965" y="295" font-size="20" fill="#e79a35" font-weight="700" text-anchor="start">PWM</text>
+<circle cx="854" cy="400" r="8" fill="#f4d675"/>
+<text x="879" y="407" font-size="21" fill="#ffffff" font-weight="700" text-anchor="start">2</text>
+<path d="M 941,400 H 1120" fill="none" stroke="#df554d" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="965" y="385" font-size="20" fill="#df554d" font-weight="700" text-anchor="start">V+</text>
+<rect x="846" y="482" width="16" height="16" fill="#f4d675"/>
+<text x="879" y="497" font-size="21" fill="#ffffff" font-weight="700" text-anchor="start">1</text>
+<path d="M 941,490 H 1120" fill="none" stroke="#8b6246" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="965" y="475" font-size="20" fill="#8b6246" font-weight="700" text-anchor="start">GND</text>
+<text x="818" y="566" font-size="23" fill="#185f3b" font-weight="700" text-anchor="start">J101 · FL_C</text>
+<text x="816" y="594" font-size="17" fill="#185f3b" font-weight="400" text-anchor="start">GND는 바깥쪽</text>
+<rect x="1120" y="286" width="156" height="231" rx="9" fill="#303743" stroke="#303743" stroke-width="2"/>
+<rect x="1134" y="300" width="20" height="20" rx="2" fill="#111820" stroke="#d8dde4"/>
+<text x="1171" y="317" font-size="21" fill="#ffffff" font-weight="700" text-anchor="start">3</text>
+<path d="M 1276,310 H 1370" fill="none" stroke="#e79a35" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1134" y="390" width="20" height="20" rx="2" fill="#111820" stroke="#d8dde4"/>
+<text x="1171" y="407" font-size="21" fill="#ffffff" font-weight="700" text-anchor="start">2</text>
+<path d="M 1276,400 H 1370" fill="none" stroke="#df554d" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="1134" y="480" width="20" height="20" rx="2" fill="#111820" stroke="#d8dde4"/>
+<text x="1171" y="497" font-size="21" fill="#ffffff" font-weight="700" text-anchor="start">1</text>
+<path d="M 1276,490 H 1370" fill="none" stroke="#8b6246" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1084" y="229" font-size="23" fill="#152435" font-weight="700" text-anchor="start">원래의 3핀 플러그</text>
+<text x="1084" y="262" font-size="20" fill="#52667c" font-weight="400" text-anchor="start">세 접점을 모두 사용한다.</text>
+<rect x="1370" y="273" width="180" height="260" rx="12" fill="#455363" stroke="#455363" stroke-width="2"/>
+<rect x="1408" y="248" width="105" height="48" rx="7" fill="#d1d8df" stroke="#d1d8df" stroke-width="2"/>
+<text x="1460" y="578" font-size="22" fill="#152435" font-weight="700" text-anchor="middle">SPT5435LV</text>
+<text x="1460" y="608" font-size="21" fill="#52667c" font-weight="400" text-anchor="middle">다리 서보</text>
+<text x="1084" y="650" font-size="18" fill="#52667c" font-weight="400" text-anchor="start">갈색 / 빨강 / 주황: 실물 리드선을 확인.</text>
+<path d="M 180,407 V 446 H 24 V 714 H 282 V 650" fill="none" stroke="#596775" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 7"/>
+<circle cx="282" cy="650" r="6" fill="#343c49"/>
+<text x="48" y="766" font-size="21" fill="#334a60" font-weight="400" text-anchor="start">공통 GND는 기존 전원 하네스로 연결한다. GH 케이블에는 PWM만 흐른다.</text>
+<rect x="48" y="800" width="1502" height="68" rx="10" fill="#e6edf5" stroke="#cbd5df" stroke-width="2"/>
+<text x="70" y="828" font-size="21" fill="#152435" font-weight="600" text-anchor="start">구동 V+ ≠ 3.3 V PWM. 모터 전류는 로컬 벅으로 돌아가며 Pi 헤더를 통과하지 않는다.</text>
+<text x="70" y="853" font-size="18" fill="#52667c" font-weight="400" text-anchor="start">베어 헤더는 역삽입을 막지 못한다. GND / V+ / PWM 확인 후, 예전에 뺀 접점은 원위치에 복구한다.</text>
+</g></svg>

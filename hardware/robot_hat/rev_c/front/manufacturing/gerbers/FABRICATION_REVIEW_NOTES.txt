@@ -1,0 +1,14 @@
+SERVO DISTRIBUTION REV C / FRONT / ENGINEERING REVIEW ONLY
+Native PCB SHA256: cc47eb65c86021eb4bcd320324611ef94db54ee8c023b302c10bea842c0e87c8
+4 copper layers; FR4 1.6 mm; outer copper 2 oz, inner copper 1 oz.
+Use the plotted outline and separate plated/non-plated Excellon files.
+No impedance-controlled routing is required for these low-speed passive links.
+Confirm finished stackup, copper thickness, soldermask, panelization and stencil.
+Servo headers and Phoenix power terminals are THROUGH-HOLE operations.
+The included top-SMT BOM/CPL excludes those parts. Purchase/assembly not ordered.
+Verify positive capacitor orientation and connector pin 1 in the assembly preview.
+Do not apply battery voltage. External protected/regulated SERVO supplies only.
+VLEG and VAUX remain separate. Head servo models and supply ratings are unresolved.
+Inspect actual factory plugs, cable polarity, enclosure fit and current capacity.
+CAD checks do not certify thermal or simultaneous-servo performance.
+See ../../docs/MANUFACTURING.md and ../../validation/VALIDATION.md.

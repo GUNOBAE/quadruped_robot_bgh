@@ -1,0 +1,98 @@
+[
+  {
+    "ref": "J4",
+    "uuid": "bbcd8ded-eb8a-5af4-80a3-324bd0575fd7",
+    "path": "/9cf8569b-5e95-558c-8bf2-f3da1b5dc916/bbcd8ded-eb8a-5af4-80a3-324bd0575fd7",
+    "sheet_file": "servo_rear_rev_c.kicad_sch"
+  },
+  {
+    "ref": "J90",
+    "uuid": "220442a1-84e0-5fd6-903b-c054fd1916d2",
+    "path": "/9cf8569b-5e95-558c-8bf2-f3da1b5dc916/220442a1-84e0-5fd6-903b-c054fd1916d2",
+    "sheet_file": "servo_rear_rev_c.kicad_sch"
+  },
+  {
+    "ref": "J91",
+    "uuid": "00185b30-5504-5f55-a370-e6279344d4a5",
+    "path": "/9cf8569b-5e95-558c-8bf2-f3da1b5dc916/00185b30-5504-5f55-a370-e6279344d4a5",
+    "sheet_file": "servo_rear_rev_c.kicad_sch"
+  },
+  {
+    "ref": "C1",
+    "uuid": "fecd16ea-6ca9-5db1-b305-da4c766b51bf",
+    "path": "/9cf8569b-5e95-558c-8bf2-f3da1b5dc916/fecd16ea-6ca9-5db1-b305-da4c766b51bf",
+    "sheet_file": "servo_rear_rev_c.kicad_sch"
+  },
+  {
+    "ref": "C2",
+    "uuid": "bc0635e6-cbf9-55ee-a1cc-1937bc0b3ac6",
+    "path": "/9cf8569b-5e95-558c-8bf2-f3da1b5dc916/bc0635e6-cbf9-55ee-a1cc-1937bc0b3ac6",
+    "sheet_file": "servo_rear_rev_c.kicad_sch"
+  },
+  {
+    "ref": "C3",
+    "uuid": "68c4f1fd-0b27-51b9-be81-7f4b2b5f8eb5",
+    "path": "/9cf8569b-5e95-558c-8bf2-f3da1b5dc916/68c4f1fd-0b27-51b9-be81-7f4b2b5f8eb5",
+    "sheet_file": "servo_rear_rev_c.kicad_sch"
+  },
+  {
+    "ref": "C4",
+    "uuid": "9b977203-af84-5f26-8f10-2d9d22e3c931",
+    "path": "/9cf8569b-5e95-558c-8bf2-f3da1b5dc916/9b977203-af84-5f26-8f10-2d9d22e3c931",
+    "sheet_file": "servo_rear_rev_c.kicad_sch"
+  },
+  {
+    "ref": "C5",
+    "uuid": "1875442c-e130-58f9-b2d5-10099bd64051",
+    "path": "/9cf8569b-5e95-558c-8bf2-f3da1b5dc916/1875442c-e130-58f9-b2d5-10099bd64051",
+    "sheet_file": "servo_rear_rev_c.kicad_sch"
+  },
+  {
+    "ref": "C6",
+    "uuid": "5a258043-28e3-5adf-98ec-0f077e625013",
+    "path": "/9cf8569b-5e95-558c-8bf2-f3da1b5dc916/5a258043-28e3-5adf-98ec-0f077e625013",
+    "sheet_file": "servo_rear_rev_c.kicad_sch"
+  },
+  {
+    "ref": "J201",
+    "uuid": "8f61a04a-be26-5f00-ba10-d667bd69c7a0",
+    "path": "/9cf8569b-5e95-558c-8bf2-f3da1b5dc916/8f61a04a-be26-5f00-ba10-d667bd69c7a0",
+    "sheet_file": "servo_rear_rev_c.kicad_sch"
+  },
+  {
+    "ref": "J202",
+    "uuid": "f21a5f87-8891-566f-9af9-9ce3f1ea8fbf",
+    "path": "/9cf8569b-5e95-558c-8bf2-f3da1b5dc916/f21a5f87-8891-566f-9af9-9ce3f1ea8fbf",
+    "sheet_file": "servo_rear_rev_c.kicad_sch"
+  },
+  {
+    "ref": "J203",
+    "uuid": "9d72d9f4-c7a7-5ee8-a632-465ec70d49d8",
+    "path": "/9cf8569b-5e95-558c-8bf2-f3da1b5dc916/9d72d9f4-c7a7-5ee8-a632-465ec70d49d8",
+    "sheet_file": "servo_rear_rev_c.kicad_sch"
+  },
+  {
+    "ref": "J204",
+    "uuid": "9d8d3e34-20c6-546e-a8cf-ecbcf3404f7e",
+    "path": "/9cf8569b-5e95-558c-8bf2-f3da1b5dc916/9d8d3e34-20c6-546e-a8cf-ecbcf3404f7e",
+    "sheet_file": "servo_rear_rev_c.kicad_sch"
+  },
+  {
+    "ref": "J205",
+    "uuid": "58e435ce-3e45-579e-8778-073737fb18e7",
+    "path": "/9cf8569b-5e95-558c-8bf2-f3da1b5dc916/58e435ce-3e45-579e-8778-073737fb18e7",
+    "sheet_file": "servo_rear_rev_c.kicad_sch"
+  },
+  {
+    "ref": "J206",
+    "uuid": "d1fde2b9-ee47-5d56-b665-9a500ac8c9e6",
+    "path": "/9cf8569b-5e95-558c-8bf2-f3da1b5dc916/d1fde2b9-ee47-5d56-b665-9a500ac8c9e6",
+    "sheet_file": "servo_rear_rev_c.kicad_sch"
+  },
+  {
+    "ref": "J207",
+    "uuid": "9f1da995-2f0d-5b95-bd1c-329694548206",
+    "path": "/9cf8569b-5e95-558c-8bf2-f3da1b5dc916/9f1da995-2f0d-5b95-bd1c-329694548206",
+    "sheet_file": "servo_rear_rev_c.kicad_sch"
+  }
+]

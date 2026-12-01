@@ -1,0 +1,38 @@
+{
+  "status": "pass",
+  "compared": "Footprints/pads/nets; tracks/vias; zone outlines and filled polygons; texts/outline; UUIDs excluded",
+  "boards": {
+    "front": {
+      "geometrically_identical": true,
+      "checks": {
+        "footprints": true,
+        "tracks": true,
+        "zones": true,
+        "drawings": true
+      },
+      "counts": {
+        "footprints": 26,
+        "tracks": 79,
+        "zones": 18,
+        "drawings": 136
+      },
+      "source_geometry_sha256": "740e595d601e79802adcf86968267426507615ae45f7565a2133b03857348c41"
+    },
+    "rear": {
+      "geometrically_identical": true,
+      "checks": {
+        "footprints": true,
+        "tracks": true,
+        "zones": true,
+        "drawings": true
+      },
+      "counts": {
+        "footprints": 22,
+        "tracks": 68,
+        "zones": 18,
+        "drawings": 102
+      },
+      "source_geometry_sha256": "39097cbeea4f081b7b28803d3fe3b3061b6de846d1326b31b5eed2a5b89e9a4b"
+    }
+  }
+}

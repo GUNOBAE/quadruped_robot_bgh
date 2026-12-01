@@ -1,0 +1,364 @@
+{
+  "main_rev_b_unchanged": true,
+  "main_pcb_sha256": "eeeceb920d5cfa37a9331faa7a6eb1a2f85b8ad674011e4e6a4a34e542653ec3",
+  "electrical_pins_checked": 100,
+  "servo_ports_checked": 17,
+  "boards": {
+    "front": {
+      "electrical_pins_checked": 56,
+      "servo_ports": 10,
+      "all_source_xml_pcb_pins_match": true,
+      "rev_b_upstream_map_matches": true,
+      "positive_rails_have_distinct_nets": true,
+      "all_ports_gnd_vplus_pwm": true,
+      "all_ports_same_orientation": true,
+      "header_pitch_mm": 2.54,
+      "port_spacing_mm": 5.08,
+      "native_pcb_sha256": "cc47eb65c86021eb4bcd320324611ef94db54ee8c023b302c10bea842c0e87c8",
+      "ports": [
+        {
+          "ref": "J101",
+          "joint": "FL_COXA",
+          "pads_mm": {
+            "1": [
+              109.5,
+              138.0
+            ],
+            "2": [
+              109.5,
+              135.46
+            ],
+            "3": [
+              109.5,
+              132.92
+            ]
+          },
+          "upstream": "J2.1"
+        },
+        {
+          "ref": "J102",
+          "joint": "FL_FEMUR",
+          "pads_mm": {
+            "1": [
+              114.58,
+              138.0
+            ],
+            "2": [
+              114.58,
+              135.46
+            ],
+            "3": [
+              114.58,
+              132.92
+            ]
+          },
+          "upstream": "J2.2"
+        },
+        {
+          "ref": "J103",
+          "joint": "FL_TIBIA",
+          "pads_mm": {
+            "1": [
+              119.66,
+              138.0
+            ],
+            "2": [
+              119.66,
+              135.46
+            ],
+            "3": [
+              119.66,
+              132.92
+            ]
+          },
+          "upstream": "J2.3"
+        },
+        {
+          "ref": "J104",
+          "joint": "FR_COXA",
+          "pads_mm": {
+            "1": [
+              124.74,
+              138.0
+            ],
+            "2": [
+              124.74,
+              135.46
+            ],
+            "3": [
+              124.74,
+              132.92
+            ]
+          },
+          "upstream": "J2.4"
+        },
+        {
+          "ref": "J105",
+          "joint": "FR_FEMUR",
+          "pads_mm": {
+            "1": [
+              129.82,
+              138.0
+            ],
+            "2": [
+              129.82,
+              135.46
+            ],
+            "3": [
+              129.82,
+              132.92
+            ]
+          },
+          "upstream": "J2.5"
+        },
+        {
+          "ref": "J106",
+          "joint": "FR_TIBIA",
+          "pads_mm": {
+            "1": [
+              134.9,
+              138.0
+            ],
+            "2": [
+              134.9,
+              135.46
+            ],
+            "3": [
+              134.9,
+              132.92
+            ]
+          },
+          "upstream": "J2.6"
+        },
+        {
+          "ref": "J107",
+          "joint": "EAR_L",
+          "pads_mm": {
+            "1": [
+              139.98,
+              138.0
+            ],
+            "2": [
+              139.98,
+              135.46
+            ],
+            "3": [
+              139.98,
+              132.92
+            ]
+          },
+          "upstream": "J3.1"
+        },
+        {
+          "ref": "J108",
+          "joint": "EAR_R",
+          "pads_mm": {
+            "1": [
+              145.06,
+              138.0
+            ],
+            "2": [
+              145.06,
+              135.46
+            ],
+            "3": [
+              145.06,
+              132.92
+            ]
+          },
+          "upstream": "J3.2"
+        },
+        {
+          "ref": "J109",
+          "joint": "HEAD",
+          "pads_mm": {
+            "1": [
+              150.14,
+              138.0
+            ],
+            "2": [
+              150.14,
+              135.46
+            ],
+            "3": [
+              150.14,
+              132.92
+            ]
+          },
+          "upstream": "J3.3"
+        },
+        {
+          "ref": "J110",
+          "joint": "NECK",
+          "pads_mm": {
+            "1": [
+              155.22,
+              138.0
+            ],
+            "2": [
+              155.22,
+              135.46
+            ],
+            "3": [
+              155.22,
+              132.92
+            ]
+          },
+          "upstream": "J3.4"
+        }
+      ]
+    },
+    "rear": {
+      "electrical_pins_checked": 44,
+      "servo_ports": 7,
+      "all_source_xml_pcb_pins_match": true,
+      "rev_b_upstream_map_matches": true,
+      "positive_rails_have_distinct_nets": true,
+      "all_ports_gnd_vplus_pwm": true,
+      "all_ports_same_orientation": true,
+      "header_pitch_mm": 2.54,
+      "port_spacing_mm": 5.08,
+      "native_pcb_sha256": "6d045be4f9fcbb37df0bd62a0e0fb50d6ba41e9e8d6d8467b4ee5a6639f574e4",
+      "ports": [
+        {
+          "ref": "J201",
+          "joint": "RL_COXA",
+          "pads_mm": {
+            "1": [
+              109.5,
+              138.0
+            ],
+            "2": [
+              109.5,
+              135.46
+            ],
+            "3": [
+              109.5,
+              132.92
+            ]
+          },
+          "upstream": "J4.1"
+        },
+        {
+          "ref": "J202",
+          "joint": "RL_FEMUR",
+          "pads_mm": {
+            "1": [
+              114.58,
+              138.0
+            ],
+            "2": [
+              114.58,
+              135.46
+            ],
+            "3": [
+              114.58,
+              132.92
+            ]
+          },
+          "upstream": "J4.2"
+        },
+        {
+          "ref": "J203",
+          "joint": "RL_TIBIA",
+          "pads_mm": {
+            "1": [
+              119.66,
+              138.0
+            ],
+            "2": [
+              119.66,
+              135.46
+            ],
+            "3": [
+              119.66,
+              132.92
+            ]
+          },
+          "upstream": "J4.3"
+        },
+        {
+          "ref": "J204",
+          "joint": "RR_COXA",
+          "pads_mm": {
+            "1": [
+              124.74,
+              138.0
+            ],
+            "2": [
+              124.74,
+              135.46
+            ],
+            "3": [
+              124.74,
+              132.92
+            ]
+          },
+          "upstream": "J4.4"
+        },
+        {
+          "ref": "J205",
+          "joint": "RR_FEMUR",
+          "pads_mm": {
+            "1": [
+              129.82,
+              138.0
+            ],
+            "2": [
+              129.82,
+              135.46
+            ],
+            "3": [
+              129.82,
+              132.92
+            ]
+          },
+          "upstream": "J4.5"
+        },
+        {
+          "ref": "J206",
+          "joint": "RR_TIBIA",
+          "pads_mm": {
+            "1": [
+              134.9,
+              138.0
+            ],
+            "2": [
+              134.9,
+              135.46
+            ],
+            "3": [
+              134.9,
+              132.92
+            ]
+          },
+          "upstream": "J4.6"
+        },
+        {
+          "ref": "J207",
+          "joint": "TAIL",
+          "pads_mm": {
+            "1": [
+              139.98,
+              138.0
+            ],
+            "2": [
+              139.98,
+              135.46
+            ],
+            "3": [
+              139.98,
+              132.92
+            ]
+          },
+          "upstream": "J4.7"
+        }
+      ]
+    }
+  },
+  "limits": [
+    "Net assignment is not proof of thermal rating.",
+    "Read final DRC for geometric connectivity and clearances.",
+    "Factory plug dimensions, polarity, supplied voltage and current limits require actual hardware checks."
+  ]
+}

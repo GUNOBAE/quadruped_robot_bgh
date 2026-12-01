@@ -2,11 +2,13 @@
 
 **English** · [한국어](README_KR.md)
 
-A Raspberry Pi quadruped with 12 leg servos, a moving head, ears and tail, two displays, a camera, and audio. The current work replaces the prototype's module-to-module wiring with a custom controller board while retaining the existing servo power distribution.
+A Raspberry Pi quadruped with 12 leg servos, a moving head, ears and tail, two displays, a camera, and audio. The electronics work consolidates control and sensing on a custom controller and replaces the hand-built servo breakout harness with named plug-in ports.
 
-**Current focus: Robot Controller Rev B — a four-layer Raspberry Pi 5 add-on board designed in KiCad.**
+**Current focus: [Servo Distribution Rev C](hardware/robot_hat/rev_c/README.md) — ten front ports and seven rear ports for intact factory servo plugs, used with the existing Rev B controller.**
 
-**CAD status:** routing is complete, ERC reports zero violations, and PCB DRC reports zero errors and zero unconnected items. Nine retained warnings are documented in [Validation](hardware/robot_hat/rev_b/validation/VALIDATION.md). Prototype fabrication, assembly, and bench validation are the next stage.
+Rev C keeps the main controller PCB and channel map unchanged. Three fully assembled GH cables connect it to two new local power-distribution boards. Each servo plugs into a named **GND / V+ / PWM** header. Leg and auxiliary drive supplies are separate; the four head servo models and final power settings remain to be confirmed. Native KiCad files, wiring diagrams, and the precise prototype/release status are in the [Rev C project](hardware/robot_hat/rev_c/README.md).
+
+**Rev B controller CAD status:** routing is complete, ERC reports zero violations, and PCB DRC reports zero errors and zero unconnected items. Nine retained warnings are documented in [Validation](hardware/robot_hat/rev_b/validation/VALIDATION.md). These results apply to Rev B; [Rev C validation](hardware/robot_hat/rev_c/validation/VALIDATION.md) is recorded separately. Neither CAD checks nor rendering establish physical fabrication or bench validation.
 
 **Design files:** [KiCad project](hardware/robot_hat/rev_b/kicad/robot_hat_rev_b.kicad_pro) · [Schematic PDF](hardware/robot_hat/rev_b/manufacturing/schematic.pdf) · [Gerber ZIP](hardware/robot_hat/rev_b/manufacturing/robot_hat_rev_b_gerbers.zip) · [BOM / CPL](hardware/robot_hat/rev_b/manufacturing/) · [Validation](hardware/robot_hat/rev_b/validation/VALIDATION.md)
 
@@ -20,6 +22,8 @@ A Raspberry Pi quadruped with 12 leg servos, a moving head, ears and tail, two d
 
 | Read or inspect | Location |
 | --- | --- |
+| Factory-plug servo connection redesign | [Servo Distribution Rev C](hardware/robot_hat/rev_c/README.md) |
+| Servo models, connector evidence, and voltage uncertainties | [Servo identification](hardware/robot_hat/rev_c/docs/SERVO_IDENTIFICATION.md) |
 | Hardware project and revision status | [Robot Controller Rev B](hardware/robot_hat/rev_b/README.md) |
 | Power and communication architecture | [Architecture](hardware/robot_hat/rev_b/docs/ARCHITECTURE.md) |
 | Raspberry Pi and external connector assignments | [Pinout](hardware/robot_hat/rev_b/docs/PINOUT.md) |
@@ -30,7 +34,7 @@ A Raspberry Pi quadruped with 12 leg servos, a moving head, ears and tail, two d
 
 ## What is being built
 
-The board consolidates control, sensing, low-voltage power conversion, and peripheral connections. Servo power stays on the existing external 6 V converters.
+The main board consolidates control, sensing, low-voltage power conversion, and peripheral connections. Rev C distributes servo power locally beside external converters. The existing nominal 6 V units are candidates for the leg rails; auxiliary rails are selected against the actual head and tail models rather than automatically sharing 6 V.
 
 | Function | Rev B design |
 | --- | --- |
